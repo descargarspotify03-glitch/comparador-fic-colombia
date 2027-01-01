@@ -1,0 +1,124 @@
+name: Actualizar datos y sitio
+
+on:
+  schedule:
+    # Ejecutar rentabilidades y sitio a diario a las 03:00 UTC
+    - cron: '0 3 * * *'
+    # Ejecutar actualización de fichas el primer día de cada mes a las 04:00 UTC
+    - cron: '0 4 1 * *'
+  workflow_dispatch:
+    # Permite ejecutarManual desde la pestaña Actions
+    inputs:
+      tanda:
+        description: 'Tanda específica (1-5) o "todas"'
+        required: false
+        default: 'todas'
+
+jobs:
+  update-rentabilidades:
+    runs-on: ubuntu-latest
+    name: Actualizar rentabilidades y sitio
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Descargar rentabilidades diarias
+        run: python scripts/descargar_rentabilidades.py
+        # Sin llamadas a IA: solo consultas SoQL, reintentos y archivos JSON.
+
+      - name: Construir sitio
+        run: python scripts/construir_sitio.py
+        # Genera data/site.json y data/site/site.json con los datos actuales.
+
+      - name: Commit y push si hay cambios
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          if git diff --quiet; then
+            echo "No changes in data/ ou site/; nothing to commit"
+          else
+            git add -A
+            git commit -m "Actualización automática $(date +%Y-%m-%d)"
+            git push origin HEAD:${{ github.ref }}
+          fi
+
+  deploy-pages:
+    needs: update-rentabilidades
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Upload artifact for GitHub Pages
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: site/
+
+      - name: Deploy to GitHub Pages
+        uses: actions/deploy-pages@v4
+        # Deploys the site/ folder to the configured GitHub Pages branch.
+
+  update-fichas:
+    runs-on: ubuntu-latest
+    name: Actualizar fichas por tandas
+    # El cron está en la definición 'on' arriba (primer día del mes).
+    # workflow_dispatch permite pasar un tanda específico.
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Definir tandas y procesar cada una
+        # Las tandas van de 1 a 5, cada una con 5 administradoras.
+        # Si se proporciona --viaje por workflow_dispatch, usa ese valor.
+        run: |
+          TANDAS=${{ github.event.inputs.tanda || '1 2 3 4 5' }}
+          echo "Procesando tandas: $TANDAS"
+          for tanda in $TANDAS; do
+            echo ">>> Tanda $tanda"
+            python scripts/descargar_fichas.py --tanda "$tanda"
+            # El script conserva el último dato válido y marca "sin dato" si falla.
+          done
+
+      - name: Normalizar nombre de archivo de Caja Social
+        # Si los scripts generaron archivos con comillas en el nombre, los normalizamos.
+        run: |
+          # Buscar archivos en data/fichas/ con comillas en el nombre y renombrarlos quitándolas.
+          # Esto evita problemas de ruta en lecturas posteriores.
+          find data/fichas -type f -name '*'\"'*' 2>/dev/null | while IFS= read -r f; do
+            nuevo=$(echo "$f" | tr -d '"')
+            if [ "$f" != "$nuevo" ]; then
+              mv "$f" "$nuevo"
+              echo "Renombrado: $(basename '$f') -> $(basename '$nuevo')"
+            fi
+          done
+
+      - name: Actualizar PENDIENTES.md
+        # Agrega una línea de fecha de revisión si el archivo existe.
+        run: |
+          if [ -f PENDIENTES.md ]; then
+            echo "- Revisado de fichas $(date +%Y-%m-%d)" >> PENDIENTES.md
+          else
+            echo "# Pendientes de la actualización de fichas técnicas" > PENDIENTES.md
+            echo "- Revisado de fichas $(date +%Y-%m-%d)" >> PENDIENTES.md
+          fi
