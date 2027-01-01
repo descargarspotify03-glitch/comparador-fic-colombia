@@ -1,0 +1,23 @@
+[
+  {
+    "fecha": "2027-01-01T22:16:05Z",
+    "tipo": "descarga_pdf",
+    "origen": "Bbva Asset Management S.A. Sociedad Fiduciaria",
+    "detalle": "PDF no descargado: https://www.bbva.com.co/content/dam/public-web/colombia/documents/home/prefooter/valores/market-money/fichas-tecnicas/fichaTecnica-Nov-2026.pdf (https://www.bbva.com.co/content/dam/public-web/colombia/documents/home/prefooter/valores/market-money/fichas-tecnicas/fichaTecnica-Nov-2026.pdf: HTTP Error 403: Forbidden)",
+    "accion": "se conservó el último dato válido"
+  },
+  {
+    "fecha": "2027-01-01T22:16:04Z",
+    "tipo": "descarga_pdf",
+    "origen": "Acciones Y Valores S.A. Comisionistas De Bolsa",
+    "detalle": "PDF no descargado: https://www.accivalores.com/edocman/fondos/nacion/ficha-tecnica/2024-ficha-nacion/FIC_ACCIVAL_Acciones_Dina%C3%A1mico_058735_OFFICIAL.pdf (https://www.accivalores.com/edocman/fondos/nacion/ficha-tecnica/2024-ficha-nacion/FIC_ACCIVAL_Acciones_Dina%C3%A1mico_058735_OFFICIAL.pdf: HTTP Error 403: Forbidden)",
+    "accion": "se conservó el último dato válido"
+  },
+  {
+    "fecha": "2027-01-01T22:16:03Z",
+    "tipo": "descarga_fichas",
+    "origen": "Accion Sociedad Fiduciaria S.A. Sigla Acción Fiduciaria",
+    "detalle": "https://www.accion.com.cm/cmsa/wp-content/uploads/: <urlopen error [Errno -2] Name or service not known>",
+    "accion": "se conservó el último dato válido"
+  }
+]

@@ -3,15 +3,59 @@
   "administradora": "Alianza Fiduciaria S.A.",
   "etiqueta": "Alianza Fiduciaria S.A.",
   "tanda": 1,
-  "sitio_oficial": null,
-  "paginas_fichas": [],
+  "sitio_oficial": "https://www.avalfiduciaria.com",
+  "paginas_fichas": [
+    "https://www.avalfiduciaria.com/repositorio/Avalfiduciaria/fichas-tecnicas/"
+  ],
   "notas": "",
-  "actualizado": "2027-01-01T18:10:41Z",
-  "estado": "sin_fichas",
-  "fichas_encontradas": 0,
-  "fichas_leidas": 0,
+  "actualizado": "2027-01-01T22:16:04Z",
+  "estado": "ok",
+  "fichas_encontradas": 1,
+  "fichas_leidas": 1,
   "fallos": 0,
-  "pdfs": [],
+  "pdfs": [
+    {
+      "url": "https://www.avalfiduciaria.com/repositorio/Avalfiduciaria/fichas-tecnicas/abril-2026/fici-renta-mas-130584-official.pdf",
+      "contexto": "pdf_directo",
+      "fecha_descarga": "2027-01-01",
+      "fecha_dato": "2026-05-07",
+      "estado": "ok",
+      "campos": {
+        "comision": {
+          "valor": null,
+          "texto": "sin dato",
+          "evidencia": null,
+          "estado": "sin dato"
+        },
+        "categoria": {
+          "valor": null,
+          "texto": "sin dato",
+          "evidencia": null,
+          "estado": "sin dato"
+        },
+        "riesgo": {
+          "valor": null,
+          "texto": "sin dato",
+          "evidencia": null,
+          "estado": "sin dato"
+        },
+        "plazo": {
+          "valor": "5 años",
+          "texto": "5 años",
+          "evidencia": "Remuneración efectiva 1,62% 0,68% 6.16. Pacto de permanencia N/A N/A 6.16. Días de gracia N/A N/A 6.16. Sanción retiro anticipado N/A N/A 6.17. Gastos totales 2,44% 1,02% 9. Evolución del valor del fondo 9.1 Evolución de 100.000 COP invertidos hace 5 años 50.0",
+          "estado": "ok"
+        },
+        "inversion_minima": {
+          "valor": null,
+          "texto": "sin dato",
+          "evidencia": null,
+          "estado": "sin dato"
+        },
+        "_url": "https://www.avalfiduciaria.com/repositorio/Avalfiduciaria/fichas-tecnicas/abril-2026/fici-renta-mas-130584-official.pdf",
+        "_fecha_dato": "2026-05-07"
+      }
+    }
+  ],
   "resumen": {
     "comision": {
       "valor": null,
@@ -38,12 +82,12 @@
       "fecha_dato": null
     },
     "plazo": {
-      "valor": null,
-      "texto": "sin dato",
-      "evidencia": null,
-      "estado": "sin dato",
-      "url": null,
-      "fecha_dato": null
+      "valor": "5 años",
+      "texto": "5 años",
+      "evidencia": "Remuneración efectiva 1,62% 0,68% 6.16. Pacto de permanencia N/A N/A 6.16. Días de gracia N/A N/A 6.16. Sanción retiro anticipado N/A N/A 6.17. Gastos totales 2,44% 1,02% 9. Evolución del valor del fondo 9.1 Evolución de 100.000 COP invertidos hace 5 años 50.0",
+      "estado": "ok",
+      "url": "https://www.avalfiduciaria.com/repositorio/Avalfiduciaria/fichas-tecnicas/abril-2026/fici-renta-mas-130584-official.pdf",
+      "fecha_dato": "2026-05-07"
     },
     "inversion_minima": {
       "valor": null,

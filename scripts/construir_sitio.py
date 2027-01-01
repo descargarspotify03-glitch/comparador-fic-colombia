@@ -107,10 +107,28 @@ def vincular_fichas_a_fondos(fondos: list[dict], fichas_por_admin: dict[str, dic
                 fondo["_match_score"] = mejor_score
 
 
+def dedup_fondos(ultimo: list[dict]) -> list[dict]:
+    """Remove duplicates by composite key (codigo_entidad, nombre_entidad, codigo_negocio, tipo_participacion, principal_compartimento),
+    keeping the most recent corte. If same date, keep first occurrence."""
+    seen: dict[tuple, dict] = {}
+    for entry in ultimo:
+        key = (entry["codigo_entidad"], entry["nombre_entidad"], entry["codigo_negocio"], entry["tipo_participacion"], entry["principal_compartimento"])
+        if key not in seen:
+            seen[key] = entry
+        else:
+            existing = seen[key]
+            if entry["fecha_corte"] > existing["fecha_corte"]:
+                seen[key] = entry
+            # If same fecha_corte, keep first (already in seen)
+    return list(seen.values())
+
+
 def main() -> int:
     cfg = leer_json(CONFIG / "administradoras.json", {})
     mapa_admins = admin_por_nombre(cfg)
     ultimo = leer_json(DATA / "ultimo.json", [])
+    # Apply deduplication
+    ultimo = dedup_fondos(ultimo)
     catalogo = leer_json(DATA / "catalogo.json", {})
     estado_diario = leer_json(DATA / "estado_diario.json", {})
     estado_fichas = leer_json(DATA / "estado_fichas.json", {})

@@ -1,0 +1,101 @@
+{
+  "id": "t1-6_\"caja_social\"",
+  "administradora": "\"Caja Social\"",
+  "etiqueta": "\"Caja Social\"",
+  "tanda": 1,
+  "sitio_oficial": "https://www.fiduciariacajasocial.com",
+  "paginas_fichas": [
+    "https://www.fiduciariacajasocial.com/content/dam/colmena/home/nuestros-productos/fondos-de-inversion/rentafacil/fichas-tecnica/"
+  ],
+  "notas": "",
+  "actualizado": "2027-01-01T22:15:53Z",
+  "estado": "ok",
+  "fichas_encontradas": 1,
+  "fichas_leidas": 1,
+  "fallos": 0,
+  "pdfs": [
+    {
+      "url": "https://www.fiduciariacajasocial.com/content/dam/colmena/home/nuestros-productos/fondos-de-inversion/rentafacil/fichas-tecnica/2025/Ficha-Tecnica-Rentafacil-diciembre.pdf",
+      "contexto": "pdf_directo",
+      "fecha_descarga": "2027-01-01",
+      "fecha_dato": "2026-01-07",
+      "estado": "ok",
+      "campos": {
+        "comision": {
+          "valor": null,
+          "texto": "sin dato",
+          "evidencia": null,
+          "estado": "sin dato"
+        },
+        "categoria": {
+          "valor": null,
+          "texto": "sin dato",
+          "evidencia": null,
+          "estado": "sin dato"
+        },
+        "riesgo": {
+          "valor": "bajo",
+          "texto": "Bajo",
+          "evidencia": "nibles para inversión de acuerdo con el nivel de riesgo bajo que caracteriza a este FIC. • Todo lo anterior, dentro del marco establecido en la política de cupos y límites aprobados por la Fiduciaria. 10.2 Plazo Promedio de las Inversi",
+          "estado": "ok"
+        },
+        "plazo": {
+          "valor": "180 días",
+          "texto": "180 días",
+          "evidencia": "n del Fondo de Inversion Colectiva 6.9. Tiempo de preaviso para retiro(días) COMISIONES (1) Rentabilidad Bruta Diaria 7.2. Fecha ultima calificación: 10. Información de Plazos y Maduración AñosPlazo 1 a 180 días Mas de 5 años 11. Rentabilidad y Volatilidad h",
+          "estado": "ok"
+        },
+        "inversion_minima": {
+          "valor": 1990.0,
+          "texto": "$1990",
+          "evidencia": "e Inversión TIPOS DE PARTICIPACIÓN 6.8. Saldo Mínimo: 6 de junio de 1990 2,089,072.91 37,811,584.853856 6.5. Valor Unidad (COP): 7.3. Entidad Calificadora 181 a 365 días 7. Calificación del Fondo de Inversion Col",
+          "estado": "ok"
+        },
+        "_url": "https://www.fiduciariacajasocial.com/content/dam/colmena/home/nuestros-productos/fondos-de-inversion/rentafacil/fichas-tecnica/2025/Ficha-Tecnica-Rentafacil-diciembre.pdf",
+        "_fecha_dato": "2026-01-07"
+      }
+    }
+  ],
+  "resumen": {
+    "comision": {
+      "valor": null,
+      "texto": "sin dato",
+      "evidencia": null,
+      "estado": "sin dato",
+      "url": null,
+      "fecha_dato": null
+    },
+    "categoria": {
+      "valor": null,
+      "texto": "sin dato",
+      "evidencia": null,
+      "estado": "sin dato",
+      "url": null,
+      "fecha_dato": null
+    },
+    "riesgo": {
+      "valor": "bajo",
+      "texto": "Bajo",
+      "evidencia": "nibles para inversión de acuerdo con el nivel de riesgo bajo que caracteriza a este FIC. • Todo lo anterior, dentro del marco establecido en la política de cupos y límites aprobados por la Fiduciaria. 10.2 Plazo Promedio de las Inversi",
+      "estado": "ok",
+      "url": "https://www.fiduciariacajasocial.com/content/dam/colmena/home/nuestros-productos/fondos-de-inversion/rentafacil/fichas-tecnica/2025/Ficha-Tecnica-Rentafacil-diciembre.pdf",
+      "fecha_dato": "2026-01-07"
+    },
+    "plazo": {
+      "valor": "180 días",
+      "texto": "180 días",
+      "evidencia": "n del Fondo de Inversion Colectiva 6.9. Tiempo de preaviso para retiro(días) COMISIONES (1) Rentabilidad Bruta Diaria 7.2. Fecha ultima calificación: 10. Información de Plazos y Maduración AñosPlazo 1 a 180 días Mas de 5 años 11. Rentabilidad y Volatilidad h",
+      "estado": "ok",
+      "url": "https://www.fiduciariacajasocial.com/content/dam/colmena/home/nuestros-productos/fondos-de-inversion/rentafacil/fichas-tecnica/2025/Ficha-Tecnica-Rentafacil-diciembre.pdf",
+      "fecha_dato": "2026-01-07"
+    },
+    "inversion_minima": {
+      "valor": 1990.0,
+      "texto": "$1990",
+      "evidencia": "e Inversión TIPOS DE PARTICIPACIÓN 6.8. Saldo Mínimo: 6 de junio de 1990 2,089,072.91 37,811,584.853856 6.5. Valor Unidad (COP): 7.3. Entidad Calificadora 181 a 365 días 7. Calificación del Fondo de Inversion Col",
+      "estado": "ok",
+      "url": "https://www.fiduciariacajasocial.com/content/dam/colmena/home/nuestros-productos/fondos-de-inversion/rentafacil/fichas-tecnica/2025/Ficha-Tecnica-Rentafacil-diciembre.pdf",
+      "fecha_dato": "2026-01-07"
+    }
+  }
+}

@@ -1,26 +1,26 @@
 {
   "tandas": {
     "1": {
-      "ejecutado": "2027-01-01T18:10:41Z",
+      "ejecutado": "2027-01-01T22:16:05Z",
       "administradoras": [
         {
           "id": "t1-6_\"caja_social\"",
           "tanda": 1,
-          "estado": "sin_fichas",
-          "fichas_leidas": 0,
+          "estado": "ok",
+          "fichas_leidas": 1,
           "fallos": 0,
           "resumen": {
             "comision": "sin dato",
             "categoria": "sin dato",
-            "riesgo": "sin dato",
-            "plazo": "sin dato",
-            "inversion_minima": "sin dato"
+            "riesgo": "Bajo",
+            "plazo": "180 días",
+            "inversion_minima": "$1990"
           }
         },
         {
           "id": "t1-33_accion_sociedad_fiduciaria_s.a._sigla_ac",
           "tanda": 1,
-          "estado": "sin_fichas",
+          "estado": "fallo",
           "fichas_leidas": 0,
           "fallos": 0,
           "resumen": {
@@ -34,9 +34,9 @@
         {
           "id": "t1-3_acciones_y_valores_s.a._comisionistas_de",
           "tanda": 1,
-          "estado": "sin_fichas",
+          "estado": "con_fallos",
           "fichas_leidas": 0,
-          "fallos": 0,
+          "fallos": 1,
           "resumen": {
             "comision": "sin dato",
             "categoria": "sin dato",
@@ -48,23 +48,23 @@
         {
           "id": "t1-16_alianza_fiduciaria_s.a.",
           "tanda": 1,
-          "estado": "sin_fichas",
-          "fichas_leidas": 0,
+          "estado": "ok",
+          "fichas_leidas": 1,
           "fallos": 0,
           "resumen": {
             "comision": "sin dato",
             "categoria": "sin dato",
             "riesgo": "sin dato",
-            "plazo": "sin dato",
+            "plazo": "5 años",
             "inversion_minima": "sin dato"
           }
         },
         {
           "id": "t1-3_bbva_asset_management_s.a._sociedad_fidu",
           "tanda": 1,
-          "estado": "sin_fichas",
+          "estado": "con_fallos",
           "fichas_leidas": 0,
-          "fallos": 0,
+          "fallos": 1,
           "resumen": {
             "comision": "sin dato",
             "categoria": "sin dato",
@@ -76,5 +76,5 @@
       ]
     }
   },
-  "actualizado": "2027-01-01T18:10:41Z"
+  "actualizado": "2027-01-01T22:16:05Z"
 }

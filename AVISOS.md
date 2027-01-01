@@ -1,0 +1,6 @@
+# Avisos de ejecución
+
+Registro de fallas y reintentos agotados.
+- **2027-01-01T22:16:03Z** | `descarga_fichas` | Accion Sociedad Fiduciaria S.A. Sigla Acción Fiduciaria | https://www.accion.com.cm/cmsa/wp-content/uploads/: <urlopen error [Errno -2] Name or service not known> | se conservó el último dato válido
+- **2027-01-01T22:16:04Z** | `descarga_pdf` | Acciones Y Valores S.A. Comisionistas De Bolsa | PDF no descargado: https://www.accivalores.com/edocman/fondos/nacion/ficha-tecnica/2024-ficha-nacion/FIC_ACCIVAL_Acciones_Dina%C3%A1mico_058735_OFFICIAL.pdf (https://www.accivalores.com/edocman/fondos/nacion/ficha-tecnica/2024-ficha-nacion/FIC_ACCIVAL_Acciones_Dina%C3%A1mico_058735_OFFICIAL.pdf: HTTP Error 403: Forbidden) | se conservó el último dato válido
+- **2027-01-01T22:16:05Z** | `descarga_pdf` | Bbva Asset Management S.A. Sociedad Fiduciaria | PDF no descargado: https://www.bbva.com.co/content/dam/public-web/colombia/documents/home/prefooter/valores/market-money/fichas-tecnicas/fichaTecnica-Nov-2026.pdf (https://www.bbva.com.co/content/dam/public-web/colombia/documents/home/prefooter/valores/market-money/fichas-tecnicas/fichaTecnica-Nov-2026.pdf: HTTP Error 403: Forbidden) | se conservó el último dato válido

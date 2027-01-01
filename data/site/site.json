@@ -2,13 +2,35 @@
   "meta": {
     "fecha_corte": "2026-12-29",
     "actualizado_diario": "2027-01-01T20:18:12Z",
-    "actualizado_fichas": "2027-01-01T18:10:41Z",
+    "actualizado_fichas": "2027-01-01T22:16:05Z",
     "fuente": "https://www.datos.gov.co/Finanzas-e-inversiones/Rentabilidades-de-los-Fondos-de-Inversi-n-Colectiva-F/qhpu-8ixx",
-    "total_fondos": 854,
+    "total_fondos": 852,
     "total_administradoras": 26,
     "total_entidades_historicas": 46,
-    "con_ficha_asociada": 0,
-    "avisos": []
+    "con_ficha_asociada": 7,
+    "avisos": [
+      {
+        "fecha": "2027-01-01T22:16:05Z",
+        "tipo": "descarga_pdf",
+        "origen": "Bbva Asset Management S.A. Sociedad Fiduciaria",
+        "detalle": "PDF no descargado: https://www.bbva.com.co/content/dam/public-web/colombia/documents/home/prefooter/valores/market-money/fichas-tecnicas/fichaTecnica-Nov-2026.pdf (https://www.bbva.com.co/content/dam/public-web/colombia/documents/home/prefooter/valores/market-money/fichas-tecnicas/fichaTecnica-Nov-2026.pdf: HTTP Error 403: Forbidden)",
+        "accion": "se conservó el último dato válido"
+      },
+      {
+        "fecha": "2027-01-01T22:16:04Z",
+        "tipo": "descarga_pdf",
+        "origen": "Acciones Y Valores S.A. Comisionistas De Bolsa",
+        "detalle": "PDF no descargado: https://www.accivalores.com/edocman/fondos/nacion/ficha-tecnica/2024-ficha-nacion/FIC_ACCIVAL_Acciones_Dina%C3%A1mico_058735_OFFICIAL.pdf (https://www.accivalores.com/edocman/fondos/nacion/ficha-tecnica/2024-ficha-nacion/FIC_ACCIVAL_Acciones_Dina%C3%A1mico_058735_OFFICIAL.pdf: HTTP Error 403: Forbidden)",
+        "accion": "se conservó el último dato válido"
+      },
+      {
+        "fecha": "2027-01-01T22:16:03Z",
+        "tipo": "descarga_fichas",
+        "origen": "Accion Sociedad Fiduciaria S.A. Sigla Acción Fiduciaria",
+        "detalle": "https://www.accion.com.cm/cmsa/wp-content/uploads/: <urlopen error [Errno -2] Name or service not known>",
+        "accion": "se conservó el último dato válido"
+      }
+    ]
   },
   "campos_ficha": [
     "comision",
@@ -1733,30 +1755,33 @@
           "estado": "sin dato"
         },
         "riesgo": {
-          "valor": null,
-          "texto": "sin dato",
-          "url": null,
-          "fecha_dato": null,
-          "estado": "sin dato"
+          "valor": "bajo",
+          "texto": "Bajo",
+          "evidencia": "nibles para inversión de acuerdo con el nivel de riesgo bajo que caracteriza a este FIC. • Todo lo anterior, dentro del marco establecido en la política de cupos y límites aprobados por la Fiduciaria. 10.2 Plazo Promedio de las Inversi",
+          "estado": "ok",
+          "url": "https://www.fiduciariacajasocial.com/content/dam/colmena/home/nuestros-productos/fondos-de-inversion/rentafacil/fichas-tecnica/2025/Ficha-Tecnica-Rentafacil-diciembre.pdf",
+          "fecha_dato": "2026-01-07"
         },
         "plazo": {
-          "valor": null,
-          "texto": "sin dato",
-          "url": null,
-          "fecha_dato": null,
-          "estado": "sin dato"
+          "valor": "180 días",
+          "texto": "180 días",
+          "evidencia": "n del Fondo de Inversion Colectiva 6.9. Tiempo de preaviso para retiro(días) COMISIONES (1) Rentabilidad Bruta Diaria 7.2. Fecha ultima calificación: 10. Información de Plazos y Maduración AñosPlazo 1 a 180 días Mas de 5 años 11. Rentabilidad y Volatilidad h",
+          "estado": "ok",
+          "url": "https://www.fiduciariacajasocial.com/content/dam/colmena/home/nuestros-productos/fondos-de-inversion/rentafacil/fichas-tecnica/2025/Ficha-Tecnica-Rentafacil-diciembre.pdf",
+          "fecha_dato": "2026-01-07"
         },
         "inversion_minima": {
-          "valor": null,
-          "texto": "sin dato",
-          "url": null,
-          "fecha_dato": null,
-          "estado": "sin dato"
+          "valor": 1990.0,
+          "texto": "$1990",
+          "evidencia": "e Inversión TIPOS DE PARTICIPACIÓN 6.8. Saldo Mínimo: 6 de junio de 1990 2,089,072.91 37,811,584.853856 6.5. Valor Unidad (COP): 7.3. Entidad Calificadora 181 a 365 días 7. Calificación del Fondo de Inversion Col",
+          "estado": "ok",
+          "url": "https://www.fiduciariacajasocial.com/content/dam/colmena/home/nuestros-productos/fondos-de-inversion/rentafacil/fichas-tecnica/2025/Ficha-Tecnica-Rentafacil-diciembre.pdf",
+          "fecha_dato": "2026-01-07"
         }
       },
       "_admin_id": "t1-6_\"caja_social\"",
-      "ficha_url": null,
-      "ficha_fecha": null
+      "ficha_url": "https://www.fiduciariacajasocial.com/content/dam/colmena/home/nuestros-productos/fondos-de-inversion/rentafacil/fichas-tecnica/2025/Ficha-Tecnica-Rentafacil-diciembre.pdf",
+      "ficha_fecha": "2026-01-07"
     },
     {
       "id": "6-\"Caja Social\"-10779-503",
@@ -1793,30 +1818,33 @@
           "estado": "sin dato"
         },
         "riesgo": {
-          "valor": null,
-          "texto": "sin dato",
-          "url": null,
-          "fecha_dato": null,
-          "estado": "sin dato"
+          "valor": "bajo",
+          "texto": "Bajo",
+          "evidencia": "nibles para inversión de acuerdo con el nivel de riesgo bajo que caracteriza a este FIC. • Todo lo anterior, dentro del marco establecido en la política de cupos y límites aprobados por la Fiduciaria. 10.2 Plazo Promedio de las Inversi",
+          "estado": "ok",
+          "url": "https://www.fiduciariacajasocial.com/content/dam/colmena/home/nuestros-productos/fondos-de-inversion/rentafacil/fichas-tecnica/2025/Ficha-Tecnica-Rentafacil-diciembre.pdf",
+          "fecha_dato": "2026-01-07"
         },
         "plazo": {
-          "valor": null,
-          "texto": "sin dato",
-          "url": null,
-          "fecha_dato": null,
-          "estado": "sin dato"
+          "valor": "180 días",
+          "texto": "180 días",
+          "evidencia": "n del Fondo de Inversion Colectiva 6.9. Tiempo de preaviso para retiro(días) COMISIONES (1) Rentabilidad Bruta Diaria 7.2. Fecha ultima calificación: 10. Información de Plazos y Maduración AñosPlazo 1 a 180 días Mas de 5 años 11. Rentabilidad y Volatilidad h",
+          "estado": "ok",
+          "url": "https://www.fiduciariacajasocial.com/content/dam/colmena/home/nuestros-productos/fondos-de-inversion/rentafacil/fichas-tecnica/2025/Ficha-Tecnica-Rentafacil-diciembre.pdf",
+          "fecha_dato": "2026-01-07"
         },
         "inversion_minima": {
-          "valor": null,
-          "texto": "sin dato",
-          "url": null,
-          "fecha_dato": null,
-          "estado": "sin dato"
+          "valor": 1990.0,
+          "texto": "$1990",
+          "evidencia": "e Inversión TIPOS DE PARTICIPACIÓN 6.8. Saldo Mínimo: 6 de junio de 1990 2,089,072.91 37,811,584.853856 6.5. Valor Unidad (COP): 7.3. Entidad Calificadora 181 a 365 días 7. Calificación del Fondo de Inversion Col",
+          "estado": "ok",
+          "url": "https://www.fiduciariacajasocial.com/content/dam/colmena/home/nuestros-productos/fondos-de-inversion/rentafacil/fichas-tecnica/2025/Ficha-Tecnica-Rentafacil-diciembre.pdf",
+          "fecha_dato": "2026-01-07"
         }
       },
       "_admin_id": "t1-6_\"caja_social\"",
-      "ficha_url": null,
-      "ficha_fecha": null
+      "ficha_url": "https://www.fiduciariacajasocial.com/content/dam/colmena/home/nuestros-productos/fondos-de-inversion/rentafacil/fichas-tecnica/2025/Ficha-Tecnica-Rentafacil-diciembre.pdf",
+      "ficha_fecha": "2026-01-07"
     },
     {
       "id": "6-\"Caja Social\"-10779-504",
@@ -1853,30 +1881,33 @@
           "estado": "sin dato"
         },
         "riesgo": {
-          "valor": null,
-          "texto": "sin dato",
-          "url": null,
-          "fecha_dato": null,
-          "estado": "sin dato"
+          "valor": "bajo",
+          "texto": "Bajo",
+          "evidencia": "nibles para inversión de acuerdo con el nivel de riesgo bajo que caracteriza a este FIC. • Todo lo anterior, dentro del marco establecido en la política de cupos y límites aprobados por la Fiduciaria. 10.2 Plazo Promedio de las Inversi",
+          "estado": "ok",
+          "url": "https://www.fiduciariacajasocial.com/content/dam/colmena/home/nuestros-productos/fondos-de-inversion/rentafacil/fichas-tecnica/2025/Ficha-Tecnica-Rentafacil-diciembre.pdf",
+          "fecha_dato": "2026-01-07"
         },
         "plazo": {
-          "valor": null,
-          "texto": "sin dato",
-          "url": null,
-          "fecha_dato": null,
-          "estado": "sin dato"
+          "valor": "180 días",
+          "texto": "180 días",
+          "evidencia": "n del Fondo de Inversion Colectiva 6.9. Tiempo de preaviso para retiro(días) COMISIONES (1) Rentabilidad Bruta Diaria 7.2. Fecha ultima calificación: 10. Información de Plazos y Maduración AñosPlazo 1 a 180 días Mas de 5 años 11. Rentabilidad y Volatilidad h",
+          "estado": "ok",
+          "url": "https://www.fiduciariacajasocial.com/content/dam/colmena/home/nuestros-productos/fondos-de-inversion/rentafacil/fichas-tecnica/2025/Ficha-Tecnica-Rentafacil-diciembre.pdf",
+          "fecha_dato": "2026-01-07"
         },
         "inversion_minima": {
-          "valor": null,
-          "texto": "sin dato",
-          "url": null,
-          "fecha_dato": null,
-          "estado": "sin dato"
+          "valor": 1990.0,
+          "texto": "$1990",
+          "evidencia": "e Inversión TIPOS DE PARTICIPACIÓN 6.8. Saldo Mínimo: 6 de junio de 1990 2,089,072.91 37,811,584.853856 6.5. Valor Unidad (COP): 7.3. Entidad Calificadora 181 a 365 días 7. Calificación del Fondo de Inversion Col",
+          "estado": "ok",
+          "url": "https://www.fiduciariacajasocial.com/content/dam/colmena/home/nuestros-productos/fondos-de-inversion/rentafacil/fichas-tecnica/2025/Ficha-Tecnica-Rentafacil-diciembre.pdf",
+          "fecha_dato": "2026-01-07"
         }
       },
       "_admin_id": "t1-6_\"caja_social\"",
-      "ficha_url": null,
-      "ficha_fecha": null
+      "ficha_url": "https://www.fiduciariacajasocial.com/content/dam/colmena/home/nuestros-productos/fondos-de-inversion/rentafacil/fichas-tecnica/2025/Ficha-Tecnica-Rentafacil-diciembre.pdf",
+      "ficha_fecha": "2026-01-07"
     },
     {
       "id": "6-\"Caja Social\"-10779-505",
@@ -1913,30 +1944,33 @@
           "estado": "sin dato"
         },
         "riesgo": {
-          "valor": null,
-          "texto": "sin dato",
-          "url": null,
-          "fecha_dato": null,
-          "estado": "sin dato"
+          "valor": "bajo",
+          "texto": "Bajo",
+          "evidencia": "nibles para inversión de acuerdo con el nivel de riesgo bajo que caracteriza a este FIC. • Todo lo anterior, dentro del marco establecido en la política de cupos y límites aprobados por la Fiduciaria. 10.2 Plazo Promedio de las Inversi",
+          "estado": "ok",
+          "url": "https://www.fiduciariacajasocial.com/content/dam/colmena/home/nuestros-productos/fondos-de-inversion/rentafacil/fichas-tecnica/2025/Ficha-Tecnica-Rentafacil-diciembre.pdf",
+          "fecha_dato": "2026-01-07"
         },
         "plazo": {
-          "valor": null,
-          "texto": "sin dato",
-          "url": null,
-          "fecha_dato": null,
-          "estado": "sin dato"
+          "valor": "180 días",
+          "texto": "180 días",
+          "evidencia": "n del Fondo de Inversion Colectiva 6.9. Tiempo de preaviso para retiro(días) COMISIONES (1) Rentabilidad Bruta Diaria 7.2. Fecha ultima calificación: 10. Información de Plazos y Maduración AñosPlazo 1 a 180 días Mas de 5 años 11. Rentabilidad y Volatilidad h",
+          "estado": "ok",
+          "url": "https://www.fiduciariacajasocial.com/content/dam/colmena/home/nuestros-productos/fondos-de-inversion/rentafacil/fichas-tecnica/2025/Ficha-Tecnica-Rentafacil-diciembre.pdf",
+          "fecha_dato": "2026-01-07"
         },
         "inversion_minima": {
-          "valor": null,
-          "texto": "sin dato",
-          "url": null,
-          "fecha_dato": null,
-          "estado": "sin dato"
+          "valor": 1990.0,
+          "texto": "$1990",
+          "evidencia": "e Inversión TIPOS DE PARTICIPACIÓN 6.8. Saldo Mínimo: 6 de junio de 1990 2,089,072.91 37,811,584.853856 6.5. Valor Unidad (COP): 7.3. Entidad Calificadora 181 a 365 días 7. Calificación del Fondo de Inversion Col",
+          "estado": "ok",
+          "url": "https://www.fiduciariacajasocial.com/content/dam/colmena/home/nuestros-productos/fondos-de-inversion/rentafacil/fichas-tecnica/2025/Ficha-Tecnica-Rentafacil-diciembre.pdf",
+          "fecha_dato": "2026-01-07"
         }
       },
       "_admin_id": "t1-6_\"caja_social\"",
-      "ficha_url": null,
-      "ficha_fecha": null
+      "ficha_url": "https://www.fiduciariacajasocial.com/content/dam/colmena/home/nuestros-productos/fondos-de-inversion/rentafacil/fichas-tecnica/2025/Ficha-Tecnica-Rentafacil-diciembre.pdf",
+      "ficha_fecha": "2026-01-07"
     },
     {
       "id": "6-\"Caja Social\"-10779-506",
@@ -1973,30 +2007,33 @@
           "estado": "sin dato"
         },
         "riesgo": {
-          "valor": null,
-          "texto": "sin dato",
-          "url": null,
-          "fecha_dato": null,
-          "estado": "sin dato"
+          "valor": "bajo",
+          "texto": "Bajo",
+          "evidencia": "nibles para inversión de acuerdo con el nivel de riesgo bajo que caracteriza a este FIC. • Todo lo anterior, dentro del marco establecido en la política de cupos y límites aprobados por la Fiduciaria. 10.2 Plazo Promedio de las Inversi",
+          "estado": "ok",
+          "url": "https://www.fiduciariacajasocial.com/content/dam/colmena/home/nuestros-productos/fondos-de-inversion/rentafacil/fichas-tecnica/2025/Ficha-Tecnica-Rentafacil-diciembre.pdf",
+          "fecha_dato": "2026-01-07"
         },
         "plazo": {
-          "valor": null,
-          "texto": "sin dato",
-          "url": null,
-          "fecha_dato": null,
-          "estado": "sin dato"
+          "valor": "180 días",
+          "texto": "180 días",
+          "evidencia": "n del Fondo de Inversion Colectiva 6.9. Tiempo de preaviso para retiro(días) COMISIONES (1) Rentabilidad Bruta Diaria 7.2. Fecha ultima calificación: 10. Información de Plazos y Maduración AñosPlazo 1 a 180 días Mas de 5 años 11. Rentabilidad y Volatilidad h",
+          "estado": "ok",
+          "url": "https://www.fiduciariacajasocial.com/content/dam/colmena/home/nuestros-productos/fondos-de-inversion/rentafacil/fichas-tecnica/2025/Ficha-Tecnica-Rentafacil-diciembre.pdf",
+          "fecha_dato": "2026-01-07"
         },
         "inversion_minima": {
-          "valor": null,
-          "texto": "sin dato",
-          "url": null,
-          "fecha_dato": null,
-          "estado": "sin dato"
+          "valor": 1990.0,
+          "texto": "$1990",
+          "evidencia": "e Inversión TIPOS DE PARTICIPACIÓN 6.8. Saldo Mínimo: 6 de junio de 1990 2,089,072.91 37,811,584.853856 6.5. Valor Unidad (COP): 7.3. Entidad Calificadora 181 a 365 días 7. Calificación del Fondo de Inversion Col",
+          "estado": "ok",
+          "url": "https://www.fiduciariacajasocial.com/content/dam/colmena/home/nuestros-productos/fondos-de-inversion/rentafacil/fichas-tecnica/2025/Ficha-Tecnica-Rentafacil-diciembre.pdf",
+          "fecha_dato": "2026-01-07"
         }
       },
       "_admin_id": "t1-6_\"caja_social\"",
-      "ficha_url": null,
-      "ficha_fecha": null
+      "ficha_url": "https://www.fiduciariacajasocial.com/content/dam/colmena/home/nuestros-productos/fondos-de-inversion/rentafacil/fichas-tecnica/2025/Ficha-Tecnica-Rentafacil-diciembre.pdf",
+      "ficha_fecha": "2026-01-07"
     },
     {
       "id": "6-\"Caja Social\"-10779-507",
@@ -2033,30 +2070,33 @@
           "estado": "sin dato"
         },
         "riesgo": {
-          "valor": null,
-          "texto": "sin dato",
-          "url": null,
-          "fecha_dato": null,
-          "estado": "sin dato"
+          "valor": "bajo",
+          "texto": "Bajo",
+          "evidencia": "nibles para inversión de acuerdo con el nivel de riesgo bajo que caracteriza a este FIC. • Todo lo anterior, dentro del marco establecido en la política de cupos y límites aprobados por la Fiduciaria. 10.2 Plazo Promedio de las Inversi",
+          "estado": "ok",
+          "url": "https://www.fiduciariacajasocial.com/content/dam/colmena/home/nuestros-productos/fondos-de-inversion/rentafacil/fichas-tecnica/2025/Ficha-Tecnica-Rentafacil-diciembre.pdf",
+          "fecha_dato": "2026-01-07"
         },
         "plazo": {
-          "valor": null,
-          "texto": "sin dato",
-          "url": null,
-          "fecha_dato": null,
-          "estado": "sin dato"
+          "valor": "180 días",
+          "texto": "180 días",
+          "evidencia": "n del Fondo de Inversion Colectiva 6.9. Tiempo de preaviso para retiro(días) COMISIONES (1) Rentabilidad Bruta Diaria 7.2. Fecha ultima calificación: 10. Información de Plazos y Maduración AñosPlazo 1 a 180 días Mas de 5 años 11. Rentabilidad y Volatilidad h",
+          "estado": "ok",
+          "url": "https://www.fiduciariacajasocial.com/content/dam/colmena/home/nuestros-productos/fondos-de-inversion/rentafacil/fichas-tecnica/2025/Ficha-Tecnica-Rentafacil-diciembre.pdf",
+          "fecha_dato": "2026-01-07"
         },
         "inversion_minima": {
-          "valor": null,
-          "texto": "sin dato",
-          "url": null,
-          "fecha_dato": null,
-          "estado": "sin dato"
+          "valor": 1990.0,
+          "texto": "$1990",
+          "evidencia": "e Inversión TIPOS DE PARTICIPACIÓN 6.8. Saldo Mínimo: 6 de junio de 1990 2,089,072.91 37,811,584.853856 6.5. Valor Unidad (COP): 7.3. Entidad Calificadora 181 a 365 días 7. Calificación del Fondo de Inversion Col",
+          "estado": "ok",
+          "url": "https://www.fiduciariacajasocial.com/content/dam/colmena/home/nuestros-productos/fondos-de-inversion/rentafacil/fichas-tecnica/2025/Ficha-Tecnica-Rentafacil-diciembre.pdf",
+          "fecha_dato": "2026-01-07"
         }
       },
       "_admin_id": "t1-6_\"caja_social\"",
-      "ficha_url": null,
-      "ficha_fecha": null
+      "ficha_url": "https://www.fiduciariacajasocial.com/content/dam/colmena/home/nuestros-productos/fondos-de-inversion/rentafacil/fichas-tecnica/2025/Ficha-Tecnica-Rentafacil-diciembre.pdf",
+      "ficha_fecha": "2026-01-07"
     },
     {
       "id": "6-\"Caja Social\"-10779-508",
@@ -2093,30 +2133,33 @@
           "estado": "sin dato"
         },
         "riesgo": {
-          "valor": null,
-          "texto": "sin dato",
-          "url": null,
-          "fecha_dato": null,
-          "estado": "sin dato"
+          "valor": "bajo",
+          "texto": "Bajo",
+          "evidencia": "nibles para inversión de acuerdo con el nivel de riesgo bajo que caracteriza a este FIC. • Todo lo anterior, dentro del marco establecido en la política de cupos y límites aprobados por la Fiduciaria. 10.2 Plazo Promedio de las Inversi",
+          "estado": "ok",
+          "url": "https://www.fiduciariacajasocial.com/content/dam/colmena/home/nuestros-productos/fondos-de-inversion/rentafacil/fichas-tecnica/2025/Ficha-Tecnica-Rentafacil-diciembre.pdf",
+          "fecha_dato": "2026-01-07"
         },
         "plazo": {
-          "valor": null,
-          "texto": "sin dato",
-          "url": null,
-          "fecha_dato": null,
-          "estado": "sin dato"
+          "valor": "180 días",
+          "texto": "180 días",
+          "evidencia": "n del Fondo de Inversion Colectiva 6.9. Tiempo de preaviso para retiro(días) COMISIONES (1) Rentabilidad Bruta Diaria 7.2. Fecha ultima calificación: 10. Información de Plazos y Maduración AñosPlazo 1 a 180 días Mas de 5 años 11. Rentabilidad y Volatilidad h",
+          "estado": "ok",
+          "url": "https://www.fiduciariacajasocial.com/content/dam/colmena/home/nuestros-productos/fondos-de-inversion/rentafacil/fichas-tecnica/2025/Ficha-Tecnica-Rentafacil-diciembre.pdf",
+          "fecha_dato": "2026-01-07"
         },
         "inversion_minima": {
-          "valor": null,
-          "texto": "sin dato",
-          "url": null,
-          "fecha_dato": null,
-          "estado": "sin dato"
+          "valor": 1990.0,
+          "texto": "$1990",
+          "evidencia": "e Inversión TIPOS DE PARTICIPACIÓN 6.8. Saldo Mínimo: 6 de junio de 1990 2,089,072.91 37,811,584.853856 6.5. Valor Unidad (COP): 7.3. Entidad Calificadora 181 a 365 días 7. Calificación del Fondo de Inversion Col",
+          "estado": "ok",
+          "url": "https://www.fiduciariacajasocial.com/content/dam/colmena/home/nuestros-productos/fondos-de-inversion/rentafacil/fichas-tecnica/2025/Ficha-Tecnica-Rentafacil-diciembre.pdf",
+          "fecha_dato": "2026-01-07"
         }
       },
       "_admin_id": "t1-6_\"caja_social\"",
-      "ficha_url": null,
-      "ficha_fecha": null
+      "ficha_url": "https://www.fiduciariacajasocial.com/content/dam/colmena/home/nuestros-productos/fondos-de-inversion/rentafacil/fichas-tecnica/2025/Ficha-Tecnica-Rentafacil-diciembre.pdf",
+      "ficha_fecha": "2026-01-07"
     },
     {
       "id": "16-Alianza Fiduciaria S.A.-10824-501",
@@ -10116,126 +10159,6 @@
       "valor_unidad": "27040.805255",
       "valor_fondo": "670047828.59",
       "numero_inversionistas": "11",
-      "fecha_corte": "2026-12-29",
-      "ficha": {
-        "comision": {
-          "valor": null,
-          "texto": "sin dato",
-          "url": null,
-          "fecha_dato": null,
-          "estado": "sin dato"
-        },
-        "categoria": {
-          "valor": null,
-          "texto": "sin dato",
-          "url": null,
-          "fecha_dato": null,
-          "estado": "sin dato"
-        },
-        "riesgo": {
-          "valor": null,
-          "texto": "sin dato",
-          "url": null,
-          "fecha_dato": null,
-          "estado": "sin dato"
-        },
-        "plazo": {
-          "valor": null,
-          "texto": "sin dato",
-          "url": null,
-          "fecha_dato": null,
-          "estado": "sin dato"
-        },
-        "inversion_minima": {
-          "valor": null,
-          "texto": "sin dato",
-          "url": null,
-          "fecha_dato": null,
-          "estado": "sin dato"
-        }
-      },
-      "_admin_id": null,
-      "ficha_url": null,
-      "ficha_fecha": null
-    },
-    {
-      "id": "58-Fiduciaria Sura S.A.-53970-800",
-      "entidad_api": "Fiduciaria Sura S.A.",
-      "administradora": "Fiduciaria Sura S.A.",
-      "admin_id": null,
-      "tanda": null,
-      "codigo_entidad": "58",
-      "codigo_negocio": "53970",
-      "nombre": "FONDO DE INVERSION COLECTIVA CERRADO SURA CREDITO PRIVADO COLOMBIA",
-      "subtipo": "FIC DE TIPO GENERAL",
-      "tipo_participacion": "800",
-      "rentabilidad_anual": "9.392845",
-      "rentabilidad_mensual": "6.640597",
-      "rentabilidad_semestral": "9.104723",
-      "rentabilidad_diaria": "-37.907607",
-      "valor_unidad": "27040.805255",
-      "valor_fondo": "670047828.59",
-      "numero_inversionistas": "11",
-      "fecha_corte": "2026-12-29",
-      "ficha": {
-        "comision": {
-          "valor": null,
-          "texto": "sin dato",
-          "url": null,
-          "fecha_dato": null,
-          "estado": "sin dato"
-        },
-        "categoria": {
-          "valor": null,
-          "texto": "sin dato",
-          "url": null,
-          "fecha_dato": null,
-          "estado": "sin dato"
-        },
-        "riesgo": {
-          "valor": null,
-          "texto": "sin dato",
-          "url": null,
-          "fecha_dato": null,
-          "estado": "sin dato"
-        },
-        "plazo": {
-          "valor": null,
-          "texto": "sin dato",
-          "url": null,
-          "fecha_dato": null,
-          "estado": "sin dato"
-        },
-        "inversion_minima": {
-          "valor": null,
-          "texto": "sin dato",
-          "url": null,
-          "fecha_dato": null,
-          "estado": "sin dato"
-        }
-      },
-      "_admin_id": null,
-      "ficha_url": null,
-      "ficha_fecha": null
-    },
-    {
-      "id": "58-Fiduciaria Sura S.A.-53970-801",
-      "entidad_api": "Fiduciaria Sura S.A.",
-      "administradora": "Fiduciaria Sura S.A.",
-      "admin_id": null,
-      "tanda": null,
-      "codigo_entidad": "58",
-      "codigo_negocio": "53970",
-      "nombre": "FONDO DE INVERSION COLECTIVA CERRADO SURA CREDITO PRIVADO COLOMBIA",
-      "subtipo": "FIC DE TIPO GENERAL",
-      "tipo_participacion": "801",
-      "rentabilidad_anual": "10.03435",
-      "rentabilidad_mensual": "7.266596",
-      "rentabilidad_semestral": "9.745146",
-      "rentabilidad_diaria": "-37.542572",
-      "valor_unidad": "16931.52099",
-      "valor_fondo": "25775691313.41",
-      "numero_inversionistas": "1",
       "fecha_corte": "2026-12-29",
       "ficha": {
         "comision": {
@@ -51271,13 +51194,15 @@
       "fondos_12m": 5,
       "en_config": true,
       "tanda": 1,
-      "sitio_oficial": null,
-      "paginas_fichas": [],
+      "sitio_oficial": "https://www.fiduciariacajasocial.com",
+      "paginas_fichas": [
+        "https://www.fiduciariacajasocial.com/content/dam/colmena/home/nuestros-productos/fondos-de-inversion/rentafacil/fichas-tecnica/"
+      ],
       "notas": "",
-      "estado_fichas": "sin_fichas",
-      "fichas_leidas": 0,
+      "estado_fichas": "ok",
+      "fichas_leidas": 1,
       "fallos": 0,
-      "actualizado_fichas": "2027-01-01T18:10:41Z",
+      "actualizado_fichas": "2027-01-01T22:15:53Z",
       "resumen": {
         "comision": {
           "valor": null,
@@ -51294,33 +51219,33 @@
           "estado": "sin dato"
         },
         "riesgo": {
-          "valor": null,
-          "texto": "sin dato",
-          "url": null,
-          "fecha_dato": null,
-          "estado": "sin dato"
+          "valor": "bajo",
+          "texto": "Bajo",
+          "evidencia": "nibles para inversión de acuerdo con el nivel de riesgo bajo que caracteriza a este FIC. • Todo lo anterior, dentro del marco establecido en la política de cupos y límites aprobados por la Fiduciaria. 10.2 Plazo Promedio de las Inversi",
+          "estado": "ok",
+          "url": "https://www.fiduciariacajasocial.com/content/dam/colmena/home/nuestros-productos/fondos-de-inversion/rentafacil/fichas-tecnica/2025/Ficha-Tecnica-Rentafacil-diciembre.pdf",
+          "fecha_dato": "2026-01-07"
         },
         "plazo": {
-          "valor": null,
-          "texto": "sin dato",
-          "url": null,
-          "fecha_dato": null,
-          "estado": "sin dato"
+          "valor": "180 días",
+          "texto": "180 días",
+          "evidencia": "n del Fondo de Inversion Colectiva 6.9. Tiempo de preaviso para retiro(días) COMISIONES (1) Rentabilidad Bruta Diaria 7.2. Fecha ultima calificación: 10. Información de Plazos y Maduración AñosPlazo 1 a 180 días Mas de 5 años 11. Rentabilidad y Volatilidad h",
+          "estado": "ok",
+          "url": "https://www.fiduciariacajasocial.com/content/dam/colmena/home/nuestros-productos/fondos-de-inversion/rentafacil/fichas-tecnica/2025/Ficha-Tecnica-Rentafacil-diciembre.pdf",
+          "fecha_dato": "2026-01-07"
         },
         "inversion_minima": {
-          "valor": null,
-          "texto": "sin dato",
-          "url": null,
-          "fecha_dato": null,
-          "estado": "sin dato"
+          "valor": 1990.0,
+          "texto": "$1990",
+          "evidencia": "e Inversión TIPOS DE PARTICIPACIÓN 6.8. Saldo Mínimo: 6 de junio de 1990 2,089,072.91 37,811,584.853856 6.5. Valor Unidad (COP): 7.3. Entidad Calificadora 181 a 365 días 7. Calificación del Fondo de Inversion Col",
+          "estado": "ok",
+          "url": "https://www.fiduciariacajasocial.com/content/dam/colmena/home/nuestros-productos/fondos-de-inversion/rentafacil/fichas-tecnica/2025/Ficha-Tecnica-Rentafacil-diciembre.pdf",
+          "fecha_dato": "2026-01-07"
         }
       },
       "faltantes": [
         "comision",
-        "categoria",
-        "riesgo",
-        "plazo",
-        "inversion_minima"
+        "categoria"
       ]
     },
     {
@@ -51334,8 +51259,10 @@
       "fondos_12m": 6,
       "en_config": true,
       "tanda": 1,
-      "sitio_oficial": null,
-      "paginas_fichas": [],
+      "sitio_oficial": "https://www.accion.com.co",
+      "paginas_fichas": [
+        "https://www.accion.com.cm/cmsa/wp-content/uploads/"
+      ],
       "notas": "",
       "estado_fichas": "sin_fichas",
       "fichas_leidas": 0,
@@ -51397,13 +51324,15 @@
       "fondos_12m": 18,
       "en_config": true,
       "tanda": 1,
-      "sitio_oficial": null,
-      "paginas_fichas": [],
+      "sitio_oficial": "https://www.accivalores.com",
+      "paginas_fichas": [
+        "https://www.accivalores.com/edocman/fondos/nacion/ficha-tecnica/"
+      ],
       "notas": "",
-      "estado_fichas": "sin_fichas",
+      "estado_fichas": "con_fallos",
       "fichas_leidas": 0,
-      "fallos": 0,
-      "actualizado_fichas": "2027-01-01T18:10:41Z",
+      "fallos": 1,
+      "actualizado_fichas": "2027-01-01T22:16:03Z",
       "resumen": {
         "comision": {
           "valor": null,
@@ -51460,13 +51389,15 @@
       "fondos_12m": 90,
       "en_config": true,
       "tanda": 1,
-      "sitio_oficial": null,
-      "paginas_fichas": [],
+      "sitio_oficial": "https://www.avalfiduciaria.com",
+      "paginas_fichas": [
+        "https://www.avalfiduciaria.com/repositorio/Avalfiduciaria/fichas-tecnicas/"
+      ],
       "notas": "",
-      "estado_fichas": "sin_fichas",
-      "fichas_leidas": 0,
+      "estado_fichas": "ok",
+      "fichas_leidas": 1,
       "fallos": 0,
-      "actualizado_fichas": "2027-01-01T18:10:41Z",
+      "actualizado_fichas": "2027-01-01T22:16:04Z",
       "resumen": {
         "comision": {
           "valor": null,
@@ -51490,11 +51421,12 @@
           "estado": "sin dato"
         },
         "plazo": {
-          "valor": null,
-          "texto": "sin dato",
-          "url": null,
-          "fecha_dato": null,
-          "estado": "sin dato"
+          "valor": "5 años",
+          "texto": "5 años",
+          "evidencia": "Remuneración efectiva 1,62% 0,68% 6.16. Pacto de permanencia N/A N/A 6.16. Días de gracia N/A N/A 6.16. Sanción retiro anticipado N/A N/A 6.17. Gastos totales 2,44% 1,02% 9. Evolución del valor del fondo 9.1 Evolución de 100.000 COP invertidos hace 5 años 50.0",
+          "estado": "ok",
+          "url": "https://www.avalfiduciaria.com/repositorio/Avalfiduciaria/fichas-tecnicas/abril-2026/fici-renta-mas-130584-official.pdf",
+          "fecha_dato": "2026-05-07"
         },
         "inversion_minima": {
           "valor": null,
@@ -51508,7 +51440,6 @@
         "comision",
         "categoria",
         "riesgo",
-        "plazo",
         "inversion_minima"
       ]
     },
@@ -51649,13 +51580,15 @@
       "fondos_12m": 13,
       "en_config": true,
       "tanda": 1,
-      "sitio_oficial": null,
-      "paginas_fichas": [],
+      "sitio_oficial": "https://www.bbvaassetmanagement.com",
+      "paginas_fichas": [
+        "https://www.bbva.com.co/content/dam/public-web/colombia/documents/home/prefooter/valores/market-money/fichas-tecnicas/"
+      ],
       "notas": "",
-      "estado_fichas": "sin_fichas",
+      "estado_fichas": "con_fallos",
       "fichas_leidas": 0,
-      "fallos": 0,
-      "actualizado_fichas": "2027-01-01T18:10:41Z",
+      "fallos": 1,
+      "actualizado_fichas": "2027-01-01T22:16:05Z",
       "resumen": {
         "comision": {
           "valor": null,
@@ -52842,7 +52775,7 @@
       "activa": true,
       "desde": "2016-01-01",
       "hasta": "2026-12-29",
-      "fondos_ultima_fecha": 28,
+      "fondos_ultima_fecha": 26,
       "fondos_12m": 11,
       "en_config": false,
       "tanda": null,

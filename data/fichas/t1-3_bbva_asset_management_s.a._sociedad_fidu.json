@@ -3,14 +3,16 @@
   "administradora": "Bbva Asset Management S.A. Sociedad Fiduciaria",
   "etiqueta": "Bbva Asset Management S.A. Soc",
   "tanda": 1,
-  "sitio_oficial": null,
-  "paginas_fichas": [],
+  "sitio_oficial": "https://www.bbvaassetmanagement.com",
+  "paginas_fichas": [
+    "https://www.bbva.com.co/content/dam/public-web/colombia/documents/home/prefooter/valores/market-money/fichas-tecnicas/"
+  ],
   "notas": "",
-  "actualizado": "2027-01-01T18:10:41Z",
-  "estado": "sin_fichas",
-  "fichas_encontradas": 0,
+  "actualizado": "2027-01-01T22:16:05Z",
+  "estado": "con_fallos",
+  "fichas_encontradas": 1,
   "fichas_leidas": 0,
-  "fallos": 0,
+  "fallos": 1,
   "pdfs": [],
   "resumen": {
     "comision": {
