@@ -96,7 +96,7 @@ jobs:
         # Las tandas van de 1 a 5, cada una con 5 administradoras.
         # Si se proporciona --viaje por workflow_dispatch, usa ese valor.
         run: |
-          TANDAS=${{ github.event.inputs.tanda || '1 2 3 4 5' }}
+          TANDAS="${{ inputs.tanda || 'todas' }}"
           echo "Procesando tandas: $TANDAS"
           if [ "$TANDAS" = "todas" ]; then
             python scripts/descargar_fichas.py --todas
