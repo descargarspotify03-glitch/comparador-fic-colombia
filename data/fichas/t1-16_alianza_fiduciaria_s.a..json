@@ -1,0 +1,57 @@
+{
+  "id": "t1-16_alianza_fiduciaria_s.a.",
+  "administradora": "Alianza Fiduciaria S.A.",
+  "etiqueta": "Alianza Fiduciaria S.A.",
+  "tanda": 1,
+  "sitio_oficial": null,
+  "paginas_fichas": [],
+  "notas": "",
+  "actualizado": "2027-01-01T18:10:41Z",
+  "estado": "sin_fichas",
+  "fichas_encontradas": 0,
+  "fichas_leidas": 0,
+  "fallos": 0,
+  "pdfs": [],
+  "resumen": {
+    "comision": {
+      "valor": null,
+      "texto": "sin dato",
+      "evidencia": null,
+      "estado": "sin dato",
+      "url": null,
+      "fecha_dato": null
+    },
+    "categoria": {
+      "valor": null,
+      "texto": "sin dato",
+      "evidencia": null,
+      "estado": "sin dato",
+      "url": null,
+      "fecha_dato": null
+    },
+    "riesgo": {
+      "valor": null,
+      "texto": "sin dato",
+      "evidencia": null,
+      "estado": "sin dato",
+      "url": null,
+      "fecha_dato": null
+    },
+    "plazo": {
+      "valor": null,
+      "texto": "sin dato",
+      "evidencia": null,
+      "estado": "sin dato",
+      "url": null,
+      "fecha_dato": null
+    },
+    "inversion_minima": {
+      "valor": null,
+      "texto": "sin dato",
+      "evidencia": null,
+      "estado": "sin dato",
+      "url": null,
+      "fecha_dato": null
+    }
+  }
+}
