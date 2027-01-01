@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Comparador de FIC de Colombia</title>
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <header class="cabecera">
+    <div class="contenedor">
+      <div class="titulo">
+        <h1>Comparador de FIC de Colombia</h1>
+        <p class="bajada">Rentabilidades oficiales de datos.gov.co cruzadas con las fichas técnicas de cada administradora.</p>
+      </div>
+      <nav class="navegacion">
+        <a class="activo" href="index.html">Comparador</a>
+        <a href="cobertura.html">Cobertura</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="contenedor">
+    <section class="estado" id="estado">
+      <div class="tarjetas" id="tarjetas"></div>
+      <p class="fuentes" id="fuentes"></p>
+    </section>
+
+    <section class="panel">
+      <h2>Filtros</h2>
+      <div class="atajos">
+        <button type="button" id="atajo-renta-fija" class="atajo">Renta fija · menor comisión · rentabilidad 1 año</button>
+        <button type="button" id="atajo-con-ficha" class="atajo">Solo fondos con ficha leída</button>
+        <button type="button" id="atajo-limpiar" class="atajo secundario">Limpiar filtros</button>
+      </div>
+      <div class="filtros">
+        <label>Buscar fondo o administradora
+          <input type="search" id="f-texto" placeholder="Ej. renta fija, Fiducuenta, Alianza...">
+        </label>
+        <label>Administradora
+          <select id="f-admin"><option value="">Todas</option></select>
+        </label>
+        <label>Categoría (de la ficha)
+          <select id="f-categoria"><option value="">Todas</option></select>
+        </label>
+        <label>Tipo de patrimonio (datos.gov.co)
+          <select id="f-subtipo"><option value="">Todos</option></select>
+        </label>
+        <label>Riesgo
+          <select id="f-riesgo"><option value="">Todos</option></select>
+        </label>
+        <label>Plazo
+          <select id="f-plazo"><option value="">Todos</option></select>
+        </label>
+        <label class="casilla"><input type="checkbox" id="f-solo-comision"> Solo con comisión legible</label>
+      </div>
+      <p class="nota">Los valores <em>sin dato</em> significan que no se pudo leer en la ficha oficial; nunca se inventan ni se copian de otro fondo. Pasa el cursor sobre un dato para ver el enlace y la fecha de la ficha.</p>
+    </section>
+
+    <section class="panel">
+      <div class="cabecera-tabla">
+        <h2>Resultados <span id="contador" class="contador"></span></h2>
+        <label>Ordenar por
+          <select id="f-orden">
+            <option value="ficha.comision-asc">Menor comisión</option>
+            <option value="ficha.comision-desc">Mayor comisión</option>
+            <option value="rentabilidad_anual-desc">Mayor rentabilidad a 1 año</option>
+            <option value="rentabilidad_anual-asc">Menor rentabilidad a 1 año</option>
+            <option value="nombre-asc">Nombre A–Z</option>
+            <option value="administradora-asc">Administradora A–Z</option>
+          </select>
+        </label>
+      </div>
+      <div class="tabla-scroll">
+        <table id="tabla">
+          <thead>
+            <tr>
+              <th>Administradora</th>
+              <th>Fondo</th>
+              <th>Categoría</th>
+              <th>Riesgo</th>
+              <th>Plazo</th>
+              <th class="num">Comisión</th>
+              <th class="num">Rentabilidad 1 año</th>
+              <th class="num">Rentabilidad mes</th>
+              <th class="num">Inversión mínima</th>
+              <th class="num">Valor unidad</th>
+              <th>Ficha</th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+      <p class="paginacion" id="paginacion"></p>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <div class="contenedor">
+      <p>Datos de rentabilidad: <a href="https://www.datos.gov.co/Finanzas-e-inversiones/Rentabilidades-de-los-Fondos-de-Inversi-n-Colectiva-F/qhpu-8ixx" target="_blank" rel="noopener">datos.gov.co (qhpu-8ixx)</a>. Fichas técnicas: sitios oficiales de cada administradora.</p>
+      <p>Esta página es informativa y no constituye recomendación de inversión. Revisa siempre el reglamento y la ficha vigente.</p>
+    </div>
+  </footer>
+  <script src="assets/app.js"></script>
+</body>
+</html>

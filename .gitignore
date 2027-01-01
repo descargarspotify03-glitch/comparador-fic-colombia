@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+data/cache_pdfs/
+data/rendimientos/20*.json
+!data/rendimientos/2026-12-30.json

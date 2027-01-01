@@ -1,0 +1,4827 @@
+{
+  "actualizado": "2027-01-01T16:33:16Z",
+  "fuente": "https://www.datos.gov.co/resource/qhpu-8ixx.json",
+  "ventana_fondos_desde": "2025-12-30",
+  "entidades": [
+    {
+      "codigo_entidad": "3",
+      "nombre_entidad": "Acciones Y Valores S.A. Comisionistas De Bolsa",
+      "desde": "2016-01-01T00:00:00.000",
+      "hasta": "2026-12-29T00:00:00.000",
+      "filas": "35867"
+    },
+    {
+      "codigo_entidad": "33",
+      "nombre_entidad": "Accion Sociedad Fiduciaria S.A. Sigla Acción Fiduciaria",
+      "desde": "2016-01-01T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000",
+      "filas": "18421"
+    },
+    {
+      "codigo_entidad": "16",
+      "nombre_entidad": "Alianza Fiduciaria S.A.",
+      "desde": "2016-01-01T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000",
+      "filas": "566753"
+    },
+    {
+      "codigo_entidad": "51",
+      "nombre_entidad": "Alianza Valores",
+      "desde": "2016-01-01T00:00:00.000",
+      "hasta": "2016-12-31T00:00:00.000",
+      "filas": "8028"
+    },
+    {
+      "codigo_entidad": "76",
+      "nombre_entidad": "Aval Casa De Bolsa S.A.",
+      "desde": "2016-01-01T00:00:00.000",
+      "hasta": "2018-03-31T00:00:00.000",
+      "filas": "4920"
+    },
+    {
+      "codigo_entidad": "3",
+      "nombre_entidad": "Bbva Asset Management S.A. Sociedad Fiduciaria",
+      "desde": "2016-01-01T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000",
+      "filas": "98672"
+    },
+    {
+      "codigo_entidad": "27",
+      "nombre_entidad": "Bbva Valores",
+      "desde": "2021-05-13T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000",
+      "filas": "4090"
+    },
+    {
+      "codigo_entidad": "14",
+      "nombre_entidad": "Btg Pactual",
+      "desde": "2016-01-01T00:00:00.000",
+      "hasta": "2026-12-29T00:00:00.000",
+      "filas": "185101"
+    },
+    {
+      "codigo_entidad": "6",
+      "nombre_entidad": "\"Caja Social\"",
+      "desde": "2016-01-01T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000",
+      "filas": "33338"
+    },
+    {
+      "codigo_entidad": "73",
+      "nombre_entidad": "Citivalores",
+      "desde": "2016-01-01T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000",
+      "filas": "5025"
+    },
+    {
+      "codigo_entidad": "26",
+      "nombre_entidad": "Corredores Davivienda S.A.Comisionista De Bolsa",
+      "desde": "2016-01-01T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000",
+      "filas": "175086"
+    },
+    {
+      "codigo_entidad": "28",
+      "nombre_entidad": "Credicorp Capital",
+      "desde": "2016-01-01T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000",
+      "filas": "175035"
+    },
+    {
+      "codigo_entidad": "59",
+      "nombre_entidad": "Credicorp Capital Fiduciaria S.A.",
+      "desde": "2016-01-01T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000",
+      "filas": "40293"
+    },
+    {
+      "codigo_entidad": "39",
+      "nombre_entidad": "Fiduagraria S.A.",
+      "desde": "2016-01-01T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000",
+      "filas": "68349"
+    },
+    {
+      "codigo_entidad": "20",
+      "nombre_entidad": "Fiduaval",
+      "desde": "2016-01-01T00:00:00.000",
+      "hasta": "2026-12-21T00:00:00.000",
+      "filas": "230218"
+    },
+    {
+      "codigo_entidad": "31",
+      "nombre_entidad": "Fiduciaria Bancolombia S.A. Sociedad Fiduciaria",
+      "desde": "2016-01-01T00:00:00.000",
+      "hasta": "2026-12-21T00:00:00.000",
+      "filas": "122624"
+    },
+    {
+      "codigo_entidad": "22",
+      "nombre_entidad": "Fiduciaria Bogotá S.A.",
+      "desde": "2016-01-01T00:00:00.000",
+      "hasta": "2025-12-31T00:00:00.000",
+      "filas": "106235"
+    },
+    {
+      "codigo_entidad": "38",
+      "nombre_entidad": "Fiduciaria Central S.A. Sigla Fiducentral S.A.",
+      "desde": "2016-01-01T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000",
+      "filas": "104994"
+    },
+    {
+      "codigo_entidad": "62",
+      "nombre_entidad": "Fiduciaria Coomeva S.A.",
+      "desde": "2017-08-08T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000",
+      "filas": "62500"
+    },
+    {
+      "codigo_entidad": "25",
+      "nombre_entidad": "Fiduciaria Davibank",
+      "desde": "2016-01-01T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000",
+      "filas": "38251"
+    },
+    {
+      "codigo_entidad": "42",
+      "nombre_entidad": "Fiduciaria Davivienda S.A. Pudiendo Utilizar La Sigla \"Fidudavivienda S.A.\"",
+      "desde": "2016-01-01T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000",
+      "filas": "54410"
+    },
+    {
+      "codigo_entidad": "57",
+      "nombre_entidad": "Fiduciaria Del País S.A. - Fidupais S.A.",
+      "desde": "2016-01-01T00:00:00.000",
+      "hasta": "2017-01-31T00:00:00.000",
+      "filas": "2391"
+    },
+    {
+      "codigo_entidad": "21",
+      "nombre_entidad": "Fiduciaria De Occidente S.A. - Fiduoccidente S.A.",
+      "desde": "2016-01-01T00:00:00.000",
+      "hasta": "2025-12-31T00:00:00.000",
+      "filas": "130236"
+    },
+    {
+      "codigo_entidad": "12",
+      "nombre_entidad": "Fiduciaria La Previsora S.A. Sigla Fiduprevisora S.A.",
+      "desde": "2016-01-01T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000",
+      "filas": "53836"
+    },
+    {
+      "codigo_entidad": "18",
+      "nombre_entidad": "Fiduciaria Popular S.A. - Fiduciar S.A.",
+      "desde": "2016-01-01T00:00:00.000",
+      "hasta": "2025-12-31T00:00:00.000",
+      "filas": "52976"
+    },
+    {
+      "codigo_entidad": "58",
+      "nombre_entidad": "Fiduciaria Sura S.A.",
+      "desde": "2016-01-01T00:00:00.000",
+      "hasta": "2026-12-29T00:00:00.000",
+      "filas": "63927"
+    },
+    {
+      "codigo_entidad": "40",
+      "nombre_entidad": "Fiducoldex",
+      "desde": "2016-01-01T00:00:00.000",
+      "hasta": "2026-12-28T00:00:00.000",
+      "filas": "46468"
+    },
+    {
+      "codigo_entidad": "68",
+      "nombre_entidad": "Global Securities S.A. Comisionista De Bolsa",
+      "desde": "2016-01-01T00:00:00.000",
+      "hasta": "2024-09-06T00:00:00.000",
+      "filas": "37184"
+    },
+    {
+      "codigo_entidad": "88",
+      "nombre_entidad": "Itaú Comisionista De Bolsa",
+      "desde": "2016-01-01T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000",
+      "filas": "19193"
+    },
+    {
+      "codigo_entidad": "23",
+      "nombre_entidad": "Itaú Fiduciaria",
+      "desde": "2016-01-01T00:00:00.000",
+      "hasta": "2024-11-18T00:00:00.000",
+      "filas": "37398"
+    },
+    {
+      "codigo_entidad": "97",
+      "nombre_entidad": "Larrain Vial Colombia S.A. Comisionista De Bolsa",
+      "desde": "2016-07-22T00:00:00.000",
+      "hasta": "2026-12-29T00:00:00.000",
+      "filas": "44853"
+    },
+    {
+      "codigo_entidad": "21",
+      "nombre_entidad": "Profesionales De Bolsa",
+      "desde": "2016-01-01T00:00:00.000",
+      "hasta": "2025-11-28T00:00:00.000",
+      "filas": "32515"
+    },
+    {
+      "codigo_entidad": "9",
+      "nombre_entidad": "Progresion Scb",
+      "desde": "2016-01-01T00:00:00.000",
+      "hasta": "2026-12-29T00:00:00.000",
+      "filas": "53790"
+    },
+    {
+      "codigo_entidad": "11",
+      "nombre_entidad": "Progresion Sociedad Administradora De Inversion S.A.",
+      "desde": "2016-01-01T00:00:00.000",
+      "hasta": "2022-07-31T00:00:00.000",
+      "filas": "27537"
+    },
+    {
+      "codigo_entidad": "63",
+      "nombre_entidad": "Renta4g Fiduciaria",
+      "desde": "2017-10-09T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000",
+      "filas": "35884"
+    },
+    {
+      "codigo_entidad": "9",
+      "nombre_entidad": "Seaf",
+      "desde": "2016-01-01T00:00:00.000",
+      "hasta": "2022-07-24T00:00:00.000",
+      "filas": "20454"
+    },
+    {
+      "codigo_entidad": "5",
+      "nombre_entidad": "Seguridad Compañia Administradora De Fondos De Inversion S.A.",
+      "desde": "2016-01-01T00:00:00.000",
+      "hasta": "2016-10-30T00:00:00.000",
+      "filas": "304"
+    },
+    {
+      "codigo_entidad": "34",
+      "nombre_entidad": "Servitrust Gnb Sudameris S.A.",
+      "desde": "2016-01-01T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000",
+      "filas": "16311"
+    },
+    {
+      "codigo_entidad": "91",
+      "nombre_entidad": "Servivalores Gnb Sudameris S.A. Comisionista De Bolsa. Antes Sumavalores",
+      "desde": "2016-01-01T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000",
+      "filas": "8846"
+    },
+    {
+      "codigo_entidad": "7",
+      "nombre_entidad": "Skandia Fiduciaria S.A.",
+      "desde": "2016-01-01T00:00:00.000",
+      "hasta": "2026-12-29T00:00:00.000",
+      "filas": "99346"
+    },
+    {
+      "codigo_entidad": "93",
+      "nombre_entidad": "Skandia Valores S.A.",
+      "desde": "2016-01-01T00:00:00.000",
+      "hasta": "2019-08-13T00:00:00.000",
+      "filas": "1320"
+    },
+    {
+      "codigo_entidad": "5",
+      "nombre_entidad": "Ualet S.A. Comisionista De Bolsa",
+      "desde": "2016-01-01T00:00:00.000",
+      "hasta": "2018-03-27T00:00:00.000",
+      "filas": "2673"
+    },
+    {
+      "codigo_entidad": "62",
+      "nombre_entidad": "Ultraserfinco S.A.",
+      "desde": "2016-01-01T00:00:00.000",
+      "hasta": "2020-06-26T00:00:00.000",
+      "filas": "53278"
+    },
+    {
+      "codigo_entidad": "10",
+      "nombre_entidad": "Valoralta S.A. Comisionista De Bolsa",
+      "desde": "2016-01-01T00:00:00.000",
+      "hasta": "2020-08-11T00:00:00.000",
+      "filas": "3923"
+    },
+    {
+      "codigo_entidad": "22",
+      "nombre_entidad": "Valores Bancolombia S.A. Comisionista De Bolsa",
+      "desde": "2016-01-01T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000",
+      "filas": "58557"
+    },
+    {
+      "codigo_entidad": "32",
+      "nombre_entidad": "Vinci Compass S.A.",
+      "desde": "2016-01-01T00:00:00.000",
+      "hasta": "2019-05-02T00:00:00.000",
+      "filas": "1217"
+    }
+  ],
+  "fondos": [
+    {
+      "codigo_entidad": "3",
+      "nombre_entidad": "Acciones Y Valores S.A. Comisionistas De Bolsa",
+      "codigo_negocio": "58695",
+      "nombre_patrimonio": "FONDO DE INVERSION COLECTIVA ACCIVAL VISTA",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-29T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "3",
+      "nombre_entidad": "Acciones Y Valores S.A. Comisionistas De Bolsa",
+      "codigo_negocio": "58735",
+      "nombre_patrimonio": "FONDO DE INVERSION COLECTIVA ABIERTO ACCIVAL ACCIONES DINAMICO",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-29T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "3",
+      "nombre_entidad": "Acciones Y Valores S.A. Comisionistas De Bolsa",
+      "codigo_negocio": "80428",
+      "nombre_patrimonio": "ACCIVAL RENTA FIJA 180",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-29T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "3",
+      "nombre_entidad": "Acciones Y Valores S.A. Comisionistas De Bolsa",
+      "codigo_negocio": "90278",
+      "nombre_patrimonio": "FONDO DE INVERSIÓN COLECTIVA INMOBILIARIO SIRENTA",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-29T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "3",
+      "nombre_entidad": "Acciones Y Valores S.A. Comisionistas De Bolsa",
+      "codigo_negocio": "99575",
+      "nombre_patrimonio": "FONDO MERCADO DE REDUCCIÓN DE EMISIONES - FORE",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-29T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "3",
+      "nombre_entidad": "Acciones Y Valores S.A. Comisionistas De Bolsa",
+      "codigo_negocio": "115124",
+      "nombre_patrimonio": "FIC ABIERTO ACCICUENTA CONSERVADOR",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-29T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "3",
+      "nombre_entidad": "Acciones Y Valores S.A. Comisionistas De Bolsa",
+      "codigo_negocio": "115127",
+      "nombre_patrimonio": "FIC ABIERTO ACCICUENTA MODERADO",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-29T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "3",
+      "nombre_entidad": "Acciones Y Valores S.A. Comisionistas De Bolsa",
+      "codigo_negocio": "115128",
+      "nombre_patrimonio": "FIC ABIERTO ACCICUENTA MAYOR RIESGO",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-29T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "3",
+      "nombre_entidad": "Acciones Y Valores S.A. Comisionistas De Bolsa",
+      "codigo_negocio": "119695",
+      "nombre_patrimonio": "FIC ABIERTO SIN PACTO DE PERMANENCIA ETF 500 US",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-29T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "3",
+      "nombre_entidad": "Acciones Y Valores S.A. Comisionistas De Bolsa",
+      "codigo_negocio": "123532",
+      "nombre_patrimonio": "FONDO DE INVERSION COLECTIVA ACCIONES USA VOO",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-29T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "3",
+      "nombre_entidad": "Acciones Y Valores S.A. Comisionistas De Bolsa",
+      "codigo_negocio": "123763",
+      "nombre_patrimonio": "FONDO DE INVERSION COLECTIVA ACCIVAL USD",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-29T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "3",
+      "nombre_entidad": "Acciones Y Valores S.A. Comisionistas De Bolsa",
+      "codigo_negocio": "127244",
+      "nombre_patrimonio": "FONDO DE INVERSION COLECTIVA ESTRUCTURADO ACCIONES BRASIL",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-29T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "3",
+      "nombre_entidad": "Acciones Y Valores S.A. Comisionistas De Bolsa",
+      "codigo_negocio": "127399",
+      "nombre_patrimonio": "FONDO DE INVERSION COLECTIVA ABIERTO ESTRATEGIA GLOBAL",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-29T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "3",
+      "nombre_entidad": "Acciones Y Valores S.A. Comisionistas De Bolsa",
+      "codigo_negocio": "127485",
+      "nombre_patrimonio": "FCP DEUDA PRIVADA INTERNACIONAL COMPARTIMIENTO 1",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-29T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "3",
+      "nombre_entidad": "Acciones Y Valores S.A. Comisionistas De Bolsa",
+      "codigo_negocio": "134932",
+      "nombre_patrimonio": "FONDO DE INVERSION COLECTIVA ESTRUCTURADO POTENCIAL USA",
+      "desde": "2026-03-17T00:00:00.000",
+      "hasta": "2026-12-29T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "3",
+      "nombre_entidad": "Acciones Y Valores S.A. Comisionistas De Bolsa",
+      "codigo_negocio": "135946",
+      "nombre_patrimonio": "FIC RENTA FIJA CERRADO 12M PLUS",
+      "desde": "2026-05-27T00:00:00.000",
+      "hasta": "2026-12-29T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "3",
+      "nombre_entidad": "Acciones Y Valores S.A. Comisionistas De Bolsa",
+      "codigo_negocio": "137413",
+      "nombre_patrimonio": "FIC CRIPTO ESTRUCTURADO",
+      "desde": "2026-09-02T00:00:00.000",
+      "hasta": "2026-12-29T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "3",
+      "nombre_entidad": "Acciones Y Valores S.A. Comisionistas De Bolsa",
+      "codigo_negocio": "137509",
+      "nombre_patrimonio": "FIC RENTA FIJA LATAM",
+      "desde": "2026-09-09T00:00:00.000",
+      "hasta": "2026-12-29T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "33",
+      "nombre_entidad": "Accion Sociedad Fiduciaria S.A. Sigla Acción Fiduciaria",
+      "codigo_negocio": "11014",
+      "nombre_patrimonio": "FONDO DE INVERSIÓN COLECTIVA ABIERTO SIN PACTO DE PERMANENCIA ACCION UNO",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "33",
+      "nombre_entidad": "Accion Sociedad Fiduciaria S.A. Sigla Acción Fiduciaria",
+      "codigo_negocio": "54573",
+      "nombre_patrimonio": "FONDO DE INVERSIÓN COLECTIVA ABIERTO SIN PACTO DE PERMANENCIA ARCO IRIS CONSERVADOR",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "33",
+      "nombre_entidad": "Accion Sociedad Fiduciaria S.A. Sigla Acción Fiduciaria",
+      "codigo_negocio": "54576",
+      "nombre_patrimonio": "FONDO DE INVERSION COLECTIVA ABIERTO CON PACTO DE PERMANENCIA ARCO IRIS TÍTULOS DEUDA PRIVADA",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "33",
+      "nombre_entidad": "Accion Sociedad Fiduciaria S.A. Sigla Acción Fiduciaria",
+      "codigo_negocio": "54577",
+      "nombre_patrimonio": "FONDO DE INVERSION COLECTIVA ABIERTO CON PACTO DE PERMANENCIA ARCO IRIS DEUDA PRIVADA",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "33",
+      "nombre_entidad": "Accion Sociedad Fiduciaria S.A. Sigla Acción Fiduciaria",
+      "codigo_negocio": "99740",
+      "nombre_patrimonio": "FONDO DE INVERSIÓN COLECTIVA ABIERTO SIN PACTO DE PERMANENCIA ACCION 1525",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "33",
+      "nombre_entidad": "Accion Sociedad Fiduciaria S.A. Sigla Acción Fiduciaria",
+      "codigo_negocio": "127111",
+      "nombre_patrimonio": "FONDO CAPITAL PRIVADO ACCIÓN MOMENTUM",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "16",
+      "nombre_entidad": "Alianza Fiduciaria S.A.",
+      "codigo_negocio": "10824",
+      "nombre_patrimonio": "FONDO ABIERTO CON PACTO DE PERMANENCIA CXC",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "16",
+      "nombre_entidad": "Alianza Fiduciaria S.A.",
+      "codigo_negocio": "10936",
+      "nombre_patrimonio": "FONDO ABIERTO ALIANZA",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "16",
+      "nombre_entidad": "Alianza Fiduciaria S.A.",
+      "codigo_negocio": "18462",
+      "nombre_patrimonio": "FONDO CASH CONSERVADOR ALIANZA 1525",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "16",
+      "nombre_entidad": "Alianza Fiduciaria S.A.",
+      "codigo_negocio": "27283",
+      "nombre_patrimonio": "FONDO DE INFRAESTRUCTURA BROOKFIELD COLOMBIA - COMPARTIMENTO II",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "16",
+      "nombre_entidad": "Alianza Fiduciaria S.A.",
+      "codigo_negocio": "28403",
+      "nombre_patrimonio": "FONDO DE CAPITAL PRIVADO OXO - PROPIEDADES SOSTENIBLES COMPARTIMENTO I. CARTAGENA. OXO - PROPIEDADE",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "16",
+      "nombre_entidad": "Alianza Fiduciaria S.A.",
+      "codigo_negocio": "28405",
+      "nombre_patrimonio": "FONDO DE CAPITAL PRIVADO OXO - PROPIEDADES SOSTENIBLES COMPARTIMENTO II. OXO - PROPIEDADES SOSTENIB",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-10-01T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "16",
+      "nombre_entidad": "Alianza Fiduciaria S.A.",
+      "codigo_negocio": "34163",
+      "nombre_patrimonio": "FONDO CERRADO INMOBILIARIO ALIANZA",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "16",
+      "nombre_entidad": "Alianza Fiduciaria S.A.",
+      "codigo_negocio": "34630",
+      "nombre_patrimonio": "FONDO DE INFRAESTRUCTURA BROOKFIELD COLOMBIA - SUBCOMPARTIMENTO LP",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "16",
+      "nombre_entidad": "Alianza Fiduciaria S.A.",
+      "codigo_negocio": "34644",
+      "nombre_patrimonio": "FONDO DE INFRAESTRUCTURA BROOKFIELD COLOMBIA - SUBCOMPARTIMENTO GP",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "16",
+      "nombre_entidad": "Alianza Fiduciaria S.A.",
+      "codigo_negocio": "38802",
+      "nombre_patrimonio": "FONDO DE CAPITAL PRIVADO OXO - PROPIEDADES SOSTENIBLES COMPARTIMENTO III. BARRANQUILLA. OXO - PROPI",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-10-01T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "16",
+      "nombre_entidad": "Alianza Fiduciaria S.A.",
+      "codigo_negocio": "50261",
+      "nombre_patrimonio": "FONDO DE CAPITAL PRIVADO INVERLINK ESTRUCTURAS INMOBILIARIAS COMPARTIMENTO UNO TIPO DE UNIDAD A",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "16",
+      "nombre_entidad": "Alianza Fiduciaria S.A.",
+      "codigo_negocio": "50272",
+      "nombre_patrimonio": "FONDO DE CAPITAL PRIVADO RUTA DEL SOL COMPARTIMENTO A1",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "16",
+      "nombre_entidad": "Alianza Fiduciaria S.A.",
+      "codigo_negocio": "50276",
+      "nombre_patrimonio": "FIC COMPARTIMENTO A SECCIÓN I ASHMORE DEL FONDO DE INFRAESTRUCTURA COLOMBIA ASHMORE - FCP",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "16",
+      "nombre_entidad": "Alianza Fiduciaria S.A.",
+      "codigo_negocio": "50277",
+      "nombre_patrimonio": "FONDO DE CAPITAL PRIVADO RUTA DEL SOL COMPARTIMENTO A2",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "16",
+      "nombre_entidad": "Alianza Fiduciaria S.A.",
+      "codigo_negocio": "50278",
+      "nombre_patrimonio": "FIC COMPARTIMENTO B SECCIÓN I ASHMORE DEL FONDO DE INFRAESTRUCTURA COLOMBIA ASHMORE - FCP",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "16",
+      "nombre_entidad": "Alianza Fiduciaria S.A.",
+      "codigo_negocio": "50280",
+      "nombre_patrimonio": "FONDO DE CAPITAL PRIVADO RUTA DEL SOL COMPARTIMENTO B2",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "16",
+      "nombre_entidad": "Alianza Fiduciaria S.A.",
+      "codigo_negocio": "50283",
+      "nombre_patrimonio": "FONDO DE CAPITAL PRIVADO TRG FCP LA I",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "16",
+      "nombre_entidad": "Alianza Fiduciaria S.A.",
+      "codigo_negocio": "50287",
+      "nombre_patrimonio": "FONDO DE CAPITAL PRIVADO RUTA DEL SOL COMPARTIMENTO B1",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "16",
+      "nombre_entidad": "Alianza Fiduciaria S.A.",
+      "codigo_negocio": "50304",
+      "nombre_patrimonio": "FONDO DE CAPITAL PRIVADO VALORAR FUTURO",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "16",
+      "nombre_entidad": "Alianza Fiduciaria S.A.",
+      "codigo_negocio": "50410",
+      "nombre_patrimonio": "FONDO DE CAPITAL PRIVADO TRIBECA NATURAL RESOURCES FUND COMP. A TRIBECA NATURAL RESOURCES",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "16",
+      "nombre_entidad": "Alianza Fiduciaria S.A.",
+      "codigo_negocio": "50411",
+      "nombre_patrimonio": "FONDO DE CAPITAL PRIVADO TRIBECA NATURAL RESOURCES FUND COMP. B TRIBECA NATURAL RESOURCES",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "16",
+      "nombre_entidad": "Alianza Fiduciaria S.A.",
+      "codigo_negocio": "50439",
+      "nombre_patrimonio": "COMPARTIMENTO ZONA FRANCA DEL FONDO DE CAPITAL PRIVADO INVERLINK ESTRUCTURAS INMOBILIARIAS",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "16",
+      "nombre_entidad": "Alianza Fiduciaria S.A.",
+      "codigo_negocio": "50518",
+      "nombre_patrimonio": "FONDO DE CO-INVERSIÓN CON EL FONDO DE INFRAESTRUCTURA ASHMORE I - FCP COMPARTIMENTO 3 - CODAD S.A",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "16",
+      "nombre_entidad": "Alianza Fiduciaria S.A.",
+      "codigo_negocio": "54582",
+      "nombre_patrimonio": "COMPARTIMENTO 6 DEL FONDO DE CO-INVERSIÓN CON EL FONDO DE INFRAESTRUCTURA ASHMORE I FCP",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "16",
+      "nombre_entidad": "Alianza Fiduciaria S.A.",
+      "codigo_negocio": "58247",
+      "nombre_patrimonio": "FONDO DE DEUDA SENIOR PARA INFRAESTRUCTURA EN COLOMBIA CAF ASHMORE I",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "16",
+      "nombre_entidad": "Alianza Fiduciaria S.A.",
+      "codigo_negocio": "64114",
+      "nombre_patrimonio": "FONDO ASHMORE ANDINO II - FCP COMPARTIMENTO A",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "16",
+      "nombre_entidad": "Alianza Fiduciaria S.A.",
+      "codigo_negocio": "64129",
+      "nombre_patrimonio": "FONDO ASHMORE ANDINO II - FCP COMPARTIMENTO B",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "16",
+      "nombre_entidad": "Alianza Fiduciaria S.A.",
+      "codigo_negocio": "65869",
+      "nombre_patrimonio": "FONDO DE CAPITAL PRIVADO YELLOWSTONE CAPITAL FUND I- COMPARTIMENTO AI",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "16",
+      "nombre_entidad": "Alianza Fiduciaria S.A.",
+      "codigo_negocio": "66289",
+      "nombre_patrimonio": "FCP SURA ASSET MANAGEMENT ? DESARROLLO INMOBILIARIO COMPARTIMENTO GENERAL",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "16",
+      "nombre_entidad": "Alianza Fiduciaria S.A.",
+      "codigo_negocio": "66652",
+      "nombre_patrimonio": "FONDO DE CAPITAL TERRANUM COMPARTIMENTO",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "16",
+      "nombre_entidad": "Alianza Fiduciaria S.A.",
+      "codigo_negocio": "66857",
+      "nombre_patrimonio": "FONDO DE CAPITAL PRIVADO LA MONTERA COMPARTIMENTO ALEJANDRIA",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "16",
+      "nombre_entidad": "Alianza Fiduciaria S.A.",
+      "codigo_negocio": "67403",
+      "nombre_patrimonio": "FONDO DE INVERSION COLECTIVA ABIERTO CON PACTO DE PERMANENCIA ALIANZA ACCIONES",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "16",
+      "nombre_entidad": "Alianza Fiduciaria S.A.",
+      "codigo_negocio": "67404",
+      "nombre_patrimonio": "FONDO DE INVERSION COLECTIVA ABIERTO CON PACTO PERMANENCIA ALIANZA RENTA FIJA 90",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "16",
+      "nombre_entidad": "Alianza Fiduciaria S.A.",
+      "codigo_negocio": "71323",
+      "nombre_patrimonio": "FCP FUTURO INMOBILIARIO COMPARTIMENTO II - VIVIENDA",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "16",
+      "nombre_entidad": "Alianza Fiduciaria S.A.",
+      "codigo_negocio": "73317",
+      "nombre_patrimonio": "FONDO DE CAPITAL PRIVADO ARMILLA CAPITAL-COMPARTIMENTO ALPES",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "16",
+      "nombre_entidad": "Alianza Fiduciaria S.A.",
+      "codigo_negocio": "73493",
+      "nombre_patrimonio": "FONDO DE CAPITAL PRIVADO YELLOWSTONE CAPITAL FUND I -COMPARTIMENTO PROSCENIO AII",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "16",
+      "nombre_entidad": "Alianza Fiduciaria S.A.",
+      "codigo_negocio": "75716",
+      "nombre_patrimonio": "FONDO DE CAPITAL PRIVADO ARMILLA CAPITAL - COMPARTIMENTO INMOBILIARIO COMERCIAL",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "16",
+      "nombre_entidad": "Alianza Fiduciaria S.A.",
+      "codigo_negocio": "75995",
+      "nombre_patrimonio": "FONDO DE CO-INVERSIÓN CON EL FONDO DE INFRAESTRUCTURA ASHMORE I FCP, COMPARTIMENTO I",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "16",
+      "nombre_entidad": "Alianza Fiduciaria S.A.",
+      "codigo_negocio": "89435",
+      "nombre_patrimonio": "FONDO DE CAPITAL PRIVADO INMOBILIARIO YELLOWSTONE REAL ESTATE OPPORTUNITY FUND II",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "16",
+      "nombre_entidad": "Alianza Fiduciaria S.A.",
+      "codigo_negocio": "89854",
+      "nombre_patrimonio": "FONDO DE CAPITAL PRIVADO YELLOWSTONE FUND I - COMPARTIMENTO BI",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "16",
+      "nombre_entidad": "Alianza Fiduciaria S.A.",
+      "codigo_negocio": "90256",
+      "nombre_patrimonio": "FONDO DE CAPITAL PRIVADO INMOBILIARIO SALUD COMPARTIMENTO 1",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "16",
+      "nombre_entidad": "Alianza Fiduciaria S.A.",
+      "codigo_negocio": "91394",
+      "nombre_patrimonio": "FONDO ABIERTO ALIANZA CON PACTO DE PERMANENCIA MÍNIMA DIVERSIFICACIÓN INMOBILIARIA COLOMBIA",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-02-25T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "16",
+      "nombre_entidad": "Alianza Fiduciaria S.A.",
+      "codigo_negocio": "94490",
+      "nombre_patrimonio": "FCP SURA . DEUDA PRIVADA - COMPARTIMENTO DEUDA",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "16",
+      "nombre_entidad": "Alianza Fiduciaria S.A.",
+      "codigo_negocio": "95663",
+      "nombre_patrimonio": "FONDO DE CAPITAL PRIVADO INMOBILIARIO PENNY LANE CAPITAL COMPARTIMENTO I",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "16",
+      "nombre_entidad": "Alianza Fiduciaria S.A.",
+      "codigo_negocio": "97466",
+      "nombre_patrimonio": "FONDO ABIERTO CON PACTO DE PERMANENCIA RENOVABLE ALTERNATIVOS ALIANZA",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "16",
+      "nombre_entidad": "Alianza Fiduciaria S.A.",
+      "codigo_negocio": "97588",
+      "nombre_patrimonio": "FONDO DE INVERSIÓN COLECTIVA CERRADO SENTENCIAS NACIÓN ALIANZA",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "16",
+      "nombre_entidad": "Alianza Fiduciaria S.A.",
+      "codigo_negocio": "99250",
+      "nombre_patrimonio": "COMPARTIMENTO NANTES INVERSIONES - FONDO DE CAPITAL PRIVADO LA MONTERA",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "16",
+      "nombre_entidad": "Alianza Fiduciaria S.A.",
+      "codigo_negocio": "99251",
+      "nombre_patrimonio": "COMPARTIMENTO ASIS INVEST - FONDO DE CAPITAL PRIVADO LA MONTERA",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "16",
+      "nombre_entidad": "Alianza Fiduciaria S.A.",
+      "codigo_negocio": "101366",
+      "nombre_patrimonio": "FONDO DE INVERSIÓN COLECTIVA ABIERTO CON PACTO DE PERMANENCIA RENOVABLE BALANCEADO MODERADO ALIANZ",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "16",
+      "nombre_entidad": "Alianza Fiduciaria S.A.",
+      "codigo_negocio": "102088",
+      "nombre_patrimonio": "FONDO DE CAPITAL PRIVADO BIOAVANTE COMPARTIMENTO VACUNAS I",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "16",
+      "nombre_entidad": "Alianza Fiduciaria S.A.",
+      "codigo_negocio": "102362",
+      "nombre_patrimonio": "FONDO ASHMORE ANDINO III - FCP COMPARTIMENTO A",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "16",
+      "nombre_entidad": "Alianza Fiduciaria S.A.",
+      "codigo_negocio": "102363",
+      "nombre_patrimonio": "FONDO ASHMORE ANDINO III - FCP COMPARTIMENTO B",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "16",
+      "nombre_entidad": "Alianza Fiduciaria S.A.",
+      "codigo_negocio": "102364",
+      "nombre_patrimonio": "FONDO ASHMORE ANDINO III - FCP COMPARTIMENTO C",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "16",
+      "nombre_entidad": "Alianza Fiduciaria S.A.",
+      "codigo_negocio": "102610",
+      "nombre_patrimonio": "FONDO CERRADO SENTENCIAS NACIÓN II ALIANZA",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "16",
+      "nombre_entidad": "Alianza Fiduciaria S.A.",
+      "codigo_negocio": "104027",
+      "nombre_patrimonio": "FONDO DE CAPITAL PRIVADO LIBRANZAS COLOMBIA",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "16",
+      "nombre_entidad": "Alianza Fiduciaria S.A.",
+      "codigo_negocio": "106232",
+      "nombre_patrimonio": "FONDO DE CAPITAL PRIVADO CREDITO LIBRANZAS",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-10-29T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "16",
+      "nombre_entidad": "Alianza Fiduciaria S.A.",
+      "codigo_negocio": "108387",
+      "nombre_patrimonio": "FONDO CERRADO ALIANZA ALTERNATIVOS LOCAL LARGO PLAZO",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "16",
+      "nombre_entidad": "Alianza Fiduciaria S.A.",
+      "codigo_negocio": "109445",
+      "nombre_patrimonio": "FONDO DE CAPITAL PRIVADO YELLOWSTONE CAPITAL FUND I - COMPARTIMENTO PROSCENIO AIII",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "16",
+      "nombre_entidad": "Alianza Fiduciaria S.A.",
+      "codigo_negocio": "110153",
+      "nombre_patrimonio": "COMPARTIMENTO FONDO INVERSA - FONDO DE CAPITAL PRIVADO LA MONTERA",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "16",
+      "nombre_entidad": "Alianza Fiduciaria S.A.",
+      "codigo_negocio": "113190",
+      "nombre_patrimonio": "FONDO DE CAPITAL PRIVADO YELLOWSTONE CAPITAL FUND I COMPARTIMENTO A IV MONTANEL",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "16",
+      "nombre_entidad": "Alianza Fiduciaria S.A.",
+      "codigo_negocio": "113579",
+      "nombre_patrimonio": "FONDO CERRADO ALIANZA ALTERNATIVOS LOCAL MEDIANO PLAZO",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "16",
+      "nombre_entidad": "Alianza Fiduciaria S.A.",
+      "codigo_negocio": "115478",
+      "nombre_patrimonio": "FONDO DE CAPITAL PRIVADO YELLOWSTONE FLAGSHIP OPPORTUNITY FUND IV",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "16",
+      "nombre_entidad": "Alianza Fiduciaria S.A.",
+      "codigo_negocio": "115723",
+      "nombre_patrimonio": "FONDO CERRADO ALIANZA SENTENCIAS NACIÓN NO 3",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "16",
+      "nombre_entidad": "Alianza Fiduciaria S.A.",
+      "codigo_negocio": "116926",
+      "nombre_patrimonio": "FONDO CERRADO ALIANZA ALTERNATIVOS LOCAL MEDIANO PLAZO 5 AÑOS",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "16",
+      "nombre_entidad": "Alianza Fiduciaria S.A.",
+      "codigo_negocio": "117568",
+      "nombre_patrimonio": "FONDO DE CAPITAL PRIVADO BONUS COMPARTIMIENTO INFRAESTRUCTURA I",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "16",
+      "nombre_entidad": "Alianza Fiduciaria S.A.",
+      "codigo_negocio": "117569",
+      "nombre_patrimonio": "FONDO CERRADO ALIANZA ALTERNATIVOS LOCAL LARGO PLAZO 7 AÑOS",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "16",
+      "nombre_entidad": "Alianza Fiduciaria S.A.",
+      "codigo_negocio": "117755",
+      "nombre_patrimonio": "FONDO DE CAPITAL PRIVADO ATLAS RENEWABLE ENERGY COLOMBIA COMP I",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "16",
+      "nombre_entidad": "Alianza Fiduciaria S.A.",
+      "codigo_negocio": "118816",
+      "nombre_patrimonio": "FONDO CERRADO ALIANZA SENTENCIAS NACIÓN NO 4",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "16",
+      "nombre_entidad": "Alianza Fiduciaria S.A.",
+      "codigo_negocio": "120187",
+      "nombre_patrimonio": "FONDO CERRADO ALIANZA SENTENCIAS NACIÓN NO 5",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "16",
+      "nombre_entidad": "Alianza Fiduciaria S.A.",
+      "codigo_negocio": "120541",
+      "nombre_patrimonio": "FONDO ALIANZA FACTORING 6 MESES",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "16",
+      "nombre_entidad": "Alianza Fiduciaria S.A.",
+      "codigo_negocio": "121414",
+      "nombre_patrimonio": "FONDO DE DEUDA SENIOR PARA INFRAESTRUCTURA CAF-AM ASHMORE II COMP I",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "16",
+      "nombre_entidad": "Alianza Fiduciaria S.A.",
+      "codigo_negocio": "121415",
+      "nombre_patrimonio": "COMPARTIMENTO II ATLAS RENEWABLE ENERGY COLOMBIA - FCP",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "16",
+      "nombre_entidad": "Alianza Fiduciaria S.A.",
+      "codigo_negocio": "121416",
+      "nombre_patrimonio": "FONDO CERRADO ALIANZA ALTERNATIVOS & EQUITY COLOMBIA 2 AÑOS",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-09-04T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "16",
+      "nombre_entidad": "Alianza Fiduciaria S.A.",
+      "codigo_negocio": "123018",
+      "nombre_patrimonio": "COMPARTIMENTO MADEIRA - FONDO DE CAPITAL PRIVADO LA MONTERA",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "16",
+      "nombre_entidad": "Alianza Fiduciaria S.A.",
+      "codigo_negocio": "123373",
+      "nombre_patrimonio": "FONDO DE CAPITAL PRIVADO BONUS - COMPARTIMENTO INFRAESTRUCTURA II",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "16",
+      "nombre_entidad": "Alianza Fiduciaria S.A.",
+      "codigo_negocio": "124187",
+      "nombre_patrimonio": "FONDO CERRADO ALIANZA RENTA FIJA HIGH YIELD",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "16",
+      "nombre_entidad": "Alianza Fiduciaria S.A.",
+      "codigo_negocio": "125045",
+      "nombre_patrimonio": "FONDO CERRADO ALIANZA ALTERNATIVOS LOCAL MEDIANO PLAZO NO 2",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "16",
+      "nombre_entidad": "Alianza Fiduciaria S.A.",
+      "codigo_negocio": "126297",
+      "nombre_patrimonio": "FONDO CERRADO ALIANZA SENTENCIAS NACIÓN NO 6",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "16",
+      "nombre_entidad": "Alianza Fiduciaria S.A.",
+      "codigo_negocio": "127998",
+      "nombre_patrimonio": "FONDO DE CAPITAL PRIVADO LA MONTERA COMPARTIMENTO FAROS",
+      "desde": "2026-01-29T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "16",
+      "nombre_entidad": "Alianza Fiduciaria S.A.",
+      "codigo_negocio": "128275",
+      "nombre_patrimonio": "FONDO DE CAPITAL PRIVADO ECRAS COMPARTIMENTO ECRAS I",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "16",
+      "nombre_entidad": "Alianza Fiduciaria S.A.",
+      "codigo_negocio": "128481",
+      "nombre_patrimonio": "FONDO DE CAPITAL PRIVADO MERIDIAN FUND - COMPARTIMENTO FONDO LATITUDE",
+      "desde": "2026-12-01T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "16",
+      "nombre_entidad": "Alianza Fiduciaria S.A.",
+      "codigo_negocio": "128484",
+      "nombre_patrimonio": "COMPARTIMENTO FONDO RENTA SELECTA - FONDO DE CAPITAL PRIVADO MERIDIAN FUND",
+      "desde": "2026-12-01T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "16",
+      "nombre_entidad": "Alianza Fiduciaria S.A.",
+      "codigo_negocio": "135658",
+      "nombre_patrimonio": "FONDO CERRADO ALIANZA RENTA FIJA ESTRUCTURADO MEDIANO PLAZO",
+      "desde": "2026-07-16T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "16",
+      "nombre_entidad": "Alianza Fiduciaria S.A.",
+      "codigo_negocio": "135885",
+      "nombre_patrimonio": "FONDO DE CAPITAL PRIVADO MOMENTUM - COMPARTIMENTO ACTIVOS DE RENTA",
+      "desde": "2026-09-03T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "16",
+      "nombre_entidad": "Alianza Fiduciaria S.A.",
+      "codigo_negocio": "135886",
+      "nombre_patrimonio": "FONDO DE CAPITAL PRIVADO MOMENTUM - COMPARTIMENTO ACTIVOS DE LIQUIDEZ",
+      "desde": "2026-09-03T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "16",
+      "nombre_entidad": "Alianza Fiduciaria S.A.",
+      "codigo_negocio": "137005",
+      "nombre_patrimonio": "FONDO CERRADO ALIANZA ESTRUCTURADO ALTERNATIVOS EQUITY MEDIANO PLAZO",
+      "desde": "2026-09-08T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "16",
+      "nombre_entidad": "Alianza Fiduciaria S.A.",
+      "codigo_negocio": "137662",
+      "nombre_patrimonio": "COMPARTIMENTO MANDALA 1 - FONDO DE CAPITAL PRIVADO MERIDIAN FUND",
+      "desde": "2026-12-29T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "16",
+      "nombre_entidad": "Alianza Fiduciaria S.A.",
+      "codigo_negocio": "137680",
+      "nombre_patrimonio": "COMPARTIMENTO FONDO LONGITUDE - FONDO DE CAPITAL PRIVADO MERIDIAN FUND",
+      "desde": "2026-12-01T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "16",
+      "nombre_entidad": "Alianza Fiduciaria S.A.",
+      "codigo_negocio": "138014",
+      "nombre_patrimonio": "FONDO CERRADO ALIANZA ALTERNATIVOS LOCAL MEDIANO PLAZO NO 3",
+      "desde": "2026-11-13T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "16",
+      "nombre_entidad": "Alianza Fiduciaria S.A.",
+      "codigo_negocio": "138715",
+      "nombre_patrimonio": "FONDO DE CAPITAL PRIVADO PLENTIA INVERSIONES COMPARTIMENTO VII BONDO",
+      "desde": "2026-12-21T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "3",
+      "nombre_entidad": "Bbva Asset Management S.A. Sociedad Fiduciaria",
+      "codigo_negocio": "8686",
+      "nombre_patrimonio": "FONDO DE INVERSIÓN COLECTIVA ABIERTO CON PACTO DE PERMANENCIA Y PARTICIPACIONES DIFERENCIALES BBVA",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "3",
+      "nombre_entidad": "Bbva Asset Management S.A. Sociedad Fiduciaria",
+      "codigo_negocio": "8734",
+      "nombre_patrimonio": "FONDO DE INVERSIÓN COLECTIVA ABIERTO BBVA EFECTIVO CON PARTICIPACIONES DIFERENCIALES",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "3",
+      "nombre_entidad": "Bbva Asset Management S.A. Sociedad Fiduciaria",
+      "codigo_negocio": "8742",
+      "nombre_patrimonio": "FIC ABIERTO BBVA FAM CON PARTICIPACIONES DIFERENCIALES",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "3",
+      "nombre_entidad": "Bbva Asset Management S.A. Sociedad Fiduciaria",
+      "codigo_negocio": "11962",
+      "nombre_patrimonio": "FONDO DE INVERSIÓN COLECTIVA ABIERTO BBVA PAÍS CON PARTICIPACIONES DIFERENCIALES",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "3",
+      "nombre_entidad": "Bbva Asset Management S.A. Sociedad Fiduciaria",
+      "codigo_negocio": "69368",
+      "nombre_patrimonio": "FONDO DE INVERSIÓN COLECTIVA ABIERTO CON PACTO DE PERMANENCIA BBVA AM ESTRATEGIA BALANCEADO GLOBAL",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "3",
+      "nombre_entidad": "Bbva Asset Management S.A. Sociedad Fiduciaria",
+      "codigo_negocio": "87342",
+      "nombre_patrimonio": "FONDO DE INVERSIÓN COLECTIVA ABIERTO BBVA DIGITAL CON PARTICIPACIONES DIFERENCIALES",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "3",
+      "nombre_entidad": "Bbva Asset Management S.A. Sociedad Fiduciaria",
+      "codigo_negocio": "95249",
+      "nombre_patrimonio": "FONDO DE INVERSIÓN COLECTIVA ABIERTO BBVA PÁRAMO",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "3",
+      "nombre_entidad": "Bbva Asset Management S.A. Sociedad Fiduciaria",
+      "codigo_negocio": "105784",
+      "nombre_patrimonio": "FIC MULTIESTRATEGIA EQUILIBRIO",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "3",
+      "nombre_entidad": "Bbva Asset Management S.A. Sociedad Fiduciaria",
+      "codigo_negocio": "105786",
+      "nombre_patrimonio": "FIC MULTIESTRATEGIA ESTABLE",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "3",
+      "nombre_entidad": "Bbva Asset Management S.A. Sociedad Fiduciaria",
+      "codigo_negocio": "105788",
+      "nombre_patrimonio": "FIC MULTIESTRATEGIA CRECIMIENTO",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "3",
+      "nombre_entidad": "Bbva Asset Management S.A. Sociedad Fiduciaria",
+      "codigo_negocio": "126453",
+      "nombre_patrimonio": "FIC CERRADO CON CAPITAL PROTEGIDO OPORTUNIDAD+ ACCIONES GLOBALES",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "3",
+      "nombre_entidad": "Bbva Asset Management S.A. Sociedad Fiduciaria",
+      "codigo_negocio": "127881",
+      "nombre_patrimonio": "FONDO DE INVERSIÓN COLECTIVA CERRADO BBVA AM FUTURO 3.0",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-11-26T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "3",
+      "nombre_entidad": "Bbva Asset Management S.A. Sociedad Fiduciaria",
+      "codigo_negocio": "134246",
+      "nombre_patrimonio": "FONDO DE INVERSION COLECTIVA CERRADO VISION + DOLAR",
+      "desde": "2026-03-03T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "27",
+      "nombre_entidad": "Bbva Valores",
+      "codigo_negocio": "98186",
+      "nombre_patrimonio": "FIC BBVA VALORES MONEY MARKET",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "14",
+      "nombre_entidad": "Btg Pactual",
+      "codigo_negocio": "58564",
+      "nombre_patrimonio": "FONDO DE INVERSIÓN COLECTIVA ABIERTO BTG PACTUAL LIQUIDEZ",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-29T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "14",
+      "nombre_entidad": "Btg Pactual",
+      "codigo_negocio": "58699",
+      "nombre_patrimonio": "FONDO DE INVERSIÓN COLECTIVA ABIERTO CON PACTO DE PERMANENCIA BTG PACTUAL ACCIONES COLOMBIA",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-29T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "14",
+      "nombre_entidad": "Btg Pactual",
+      "codigo_negocio": "58877",
+      "nombre_patrimonio": "FONDO DE INVERSION COLECTIVA ABIERTO CON PACTO DE PERMANENCIA BTG PACTUAL RENTA FIJA COLOMBIA",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-29T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "14",
+      "nombre_entidad": "Btg Pactual",
+      "codigo_negocio": "60200",
+      "nombre_patrimonio": "FONDO DE INVERSIÓN COLECTIVA CERRADO BTG PACTUAL CREDIVALORES I",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-03-16T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "14",
+      "nombre_entidad": "Btg Pactual",
+      "codigo_negocio": "60273",
+      "nombre_patrimonio": "FONDO DE INVERSIÓN COLECTIVA CERRADO BTG PACTUAL CRÉDITO",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-29T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "14",
+      "nombre_entidad": "Btg Pactual",
+      "codigo_negocio": "60348",
+      "nombre_patrimonio": "FONDO DE INVERSIÓN COLECTIVA INMOBILIARIO VISUM RENTAS INMOBILIARIAS",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-29T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "14",
+      "nombre_entidad": "Btg Pactual",
+      "codigo_negocio": "71258",
+      "nombre_patrimonio": "FONDO DE INVERSION COLECTIVA ABIERTO CON PACTO DE PERMANENCIA BTG PACTUAL ACCIONES INTERNACIONALES",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-29T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "14",
+      "nombre_entidad": "Btg Pactual",
+      "codigo_negocio": "71259",
+      "nombre_patrimonio": "FONDO DE INVERSIÓN COLECTIVA ABIERTO CON PACTO DE PERMANENCIA BTG PACTUAL RENTA FIJA INTERNACIONAL",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-29T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "14",
+      "nombre_entidad": "Btg Pactual",
+      "codigo_negocio": "85000",
+      "nombre_patrimonio": "FONDO DE CAPITAL PRIVADO BTG PACTUAL ACTIVOS ALTERNATIVOS COMPARTIMENTO SMPI",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-29T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "14",
+      "nombre_entidad": "Btg Pactual",
+      "codigo_negocio": "87268",
+      "nombre_patrimonio": "FONDO DE CAPITAL PRIVADO BTG PACTUAL ACTIVOS ALTERNATIVOS COMPARTIMENTO ACTIVOS CREDITICIOS I",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-29T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "14",
+      "nombre_entidad": "Btg Pactual",
+      "codigo_negocio": "93624",
+      "nombre_patrimonio": "BTG PACTUAL ACCIONES MERCADOS EMERGENTES",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-29T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "14",
+      "nombre_entidad": "Btg Pactual",
+      "codigo_negocio": "100095",
+      "nombre_patrimonio": "BTG PACTUAL DINAMICO",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-29T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "14",
+      "nombre_entidad": "Btg Pactual",
+      "codigo_negocio": "107024",
+      "nombre_patrimonio": "BTG PACTUAL LIQUIDEZ DOLARES",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-29T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "14",
+      "nombre_entidad": "Btg Pactual",
+      "codigo_negocio": "108638",
+      "nombre_patrimonio": "BTG PACTUAL ALTA DURACION COLOMBIA",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-29T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "14",
+      "nombre_entidad": "Btg Pactual",
+      "codigo_negocio": "121580",
+      "nombre_patrimonio": "FIC BTG PACTUAL MGC EFICIENTE USD",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-29T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "14",
+      "nombre_entidad": "Btg Pactual",
+      "codigo_negocio": "123256",
+      "nombre_patrimonio": "FONDO DE CAPITAL PRIVADO VISUM DESARROLLO LOGÍSTICO COLOMBIA COMPARTIMENTO VISUM DESARROLLO INMOBIL",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-29T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "14",
+      "nombre_entidad": "Btg Pactual",
+      "codigo_negocio": "125072",
+      "nombre_patrimonio": "FONDO DE CAPITAL PRIVADO BPAC COMPARTIMENTO BPAC S-I",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-29T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "14",
+      "nombre_entidad": "Btg Pactual",
+      "codigo_negocio": "126766",
+      "nombre_patrimonio": "FONDO DE CAPITAL PRIVADO BPAC COMPARTIMENTO BPAC AEC",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-29T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "14",
+      "nombre_entidad": "Btg Pactual",
+      "codigo_negocio": "126932",
+      "nombre_patrimonio": "FONDO DE INVERSIÓN COLECTIVA ABIERTO BTG PACTUAL SOLIDEZ",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-29T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "14",
+      "nombre_entidad": "Btg Pactual",
+      "codigo_negocio": "133954",
+      "nombre_patrimonio": "FONDO DE INVERSIÓN COLECTIVA ABIERTO CON PACTO DE PERMANENCIA BTG PACTUAL ORO",
+      "desde": "2026-01-21T00:00:00.000",
+      "hasta": "2026-12-29T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "14",
+      "nombre_entidad": "Btg Pactual",
+      "codigo_negocio": "137094",
+      "nombre_patrimonio": "FONDO BURSÁTIL BTG PACTUAL TEVA EQUITY COLOMBIA",
+      "desde": "2026-08-12T00:00:00.000",
+      "hasta": "2026-12-29T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "14",
+      "nombre_entidad": "Btg Pactual",
+      "codigo_negocio": "137281",
+      "nombre_patrimonio": "FONDO DE INVERSION ABIERTO CON PACTO DE PERMANENCIA BTG PACTUAL ACCIONES BRASIL",
+      "desde": "2026-08-26T00:00:00.000",
+      "hasta": "2026-12-29T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "14",
+      "nombre_entidad": "Btg Pactual",
+      "codigo_negocio": "138222",
+      "nombre_patrimonio": "FONDO DE INVERSION ABIERTO CON PACTO DE PERMANENCIA BTG PACTUAL BRASIL SOBERANO",
+      "desde": "2026-10-23T00:00:00.000",
+      "hasta": "2026-12-29T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "14",
+      "nombre_entidad": "Btg Pactual",
+      "codigo_negocio": "139111",
+      "nombre_patrimonio": "FONDO DE CAPITAL PRIVADO BTG PACTUAL ACTIVOS ALTERNATIVOS COMPARTIMENTO SPI",
+      "desde": "2026-12-16T00:00:00.000",
+      "hasta": "2026-12-29T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "14",
+      "nombre_entidad": "Btg Pactual",
+      "codigo_negocio": "139783",
+      "nombre_patrimonio": "FONDO DE CAPITAL PRIVADO ENERGIA COMPARTIMENTO ENERGIA I",
+      "desde": "2026-12-29T00:00:00.000",
+      "hasta": "2026-12-29T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "6",
+      "nombre_entidad": "\"Caja Social\"",
+      "codigo_negocio": "10779",
+      "nombre_patrimonio": "RENTAFACIL FONDO DE INVERSION COLECTIVA ABIERTO",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "6",
+      "nombre_entidad": "\"Caja Social\"",
+      "codigo_negocio": "61583",
+      "nombre_patrimonio": "UNIVERSITAS FONDO DE INVERSION COLECTIVA ABIERTO CON PACTO DE PERMANENCIA",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "6",
+      "nombre_entidad": "\"Caja Social\"",
+      "codigo_negocio": "61653",
+      "nombre_patrimonio": "RENDIR FONDO DE INVERSION COLECTIVA ABIERTO",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "6",
+      "nombre_entidad": "\"Caja Social\"",
+      "codigo_negocio": "120833",
+      "nombre_patrimonio": "CORTO PLAZO FONDO DE INVERSIÓN COLECTIVA ABIERTO CON PACTO DE PERMANENCIA",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "6",
+      "nombre_entidad": "\"Caja Social\"",
+      "codigo_negocio": "120909",
+      "nombre_patrimonio": "RETIRO FONDO DE INVERSIÓN COLECTIVA ABIERTO CON PACTO DE PERMANENCIA",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "73",
+      "nombre_entidad": "Citivalores",
+      "codigo_negocio": "60678",
+      "nombre_patrimonio": "FONDO BURSÁTIL ISHARES MSCI COLCAP",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "26",
+      "nombre_entidad": "Corredores Davivienda S.A.Comisionista De Bolsa",
+      "codigo_negocio": "58347",
+      "nombre_patrimonio": "FIC INTERÉS",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "26",
+      "nombre_entidad": "Corredores Davivienda S.A.Comisionista De Bolsa",
+      "codigo_negocio": "58703",
+      "nombre_patrimonio": "FONDO DE CAPITAL PRIVADO CORREDORES CAPITAL I",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "26",
+      "nombre_entidad": "Corredores Davivienda S.A.Comisionista De Bolsa",
+      "codigo_negocio": "58946",
+      "nombre_patrimonio": "FONDO DE CAPITAL PRIVADO ENERGETICO - COMPARTIMENTO A",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-02-11T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "26",
+      "nombre_entidad": "Corredores Davivienda S.A.Comisionista De Bolsa",
+      "codigo_negocio": "58948",
+      "nombre_patrimonio": "FONDO DE CAPITAL PRIVADO ENERGETICO - COMPARTIMENTO C",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-02-11T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "26",
+      "nombre_entidad": "Corredores Davivienda S.A.Comisionista De Bolsa",
+      "codigo_negocio": "58957",
+      "nombre_patrimonio": "FONDO DE CAPITAL PRIVADO INVERSOR COMPARTIMENTO A",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "26",
+      "nombre_entidad": "Corredores Davivienda S.A.Comisionista De Bolsa",
+      "codigo_negocio": "58958",
+      "nombre_patrimonio": "FONDO DE CAPITAL PRIVADO INVERSOR COMPARTIMENTO B",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "26",
+      "nombre_entidad": "Corredores Davivienda S.A.Comisionista De Bolsa",
+      "codigo_negocio": "59002",
+      "nombre_patrimonio": "FONDO DE CAPITAL PRIVADO ALTRA FCP II",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "26",
+      "nombre_entidad": "Corredores Davivienda S.A.Comisionista De Bolsa",
+      "codigo_negocio": "59008",
+      "nombre_patrimonio": "FONDO DE CAPITAL PRIVADO TC LATAM - COMPARTIMENTO A",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "26",
+      "nombre_entidad": "Corredores Davivienda S.A.Comisionista De Bolsa",
+      "codigo_negocio": "59009",
+      "nombre_patrimonio": "FONDO DE CAPITAL PRIVADO TC LATAM - COMPARTIMENTO B",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "26",
+      "nombre_entidad": "Corredores Davivienda S.A.Comisionista De Bolsa",
+      "codigo_negocio": "59012",
+      "nombre_patrimonio": "FONDO DE CAPITAL PRIVADO TC LATAM - COMPARTIMENTO C",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "26",
+      "nombre_entidad": "Corredores Davivienda S.A.Comisionista De Bolsa",
+      "codigo_negocio": "59014",
+      "nombre_patrimonio": "FONDO DE CAPITAL PRIVADO TC LATAM - COMPARTIMENTO D",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "26",
+      "nombre_entidad": "Corredores Davivienda S.A.Comisionista De Bolsa",
+      "codigo_negocio": "59076",
+      "nombre_patrimonio": "FIC RENTA FIJA MEDIANO PLAZO MULTIESCALA",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "26",
+      "nombre_entidad": "Corredores Davivienda S.A.Comisionista De Bolsa",
+      "codigo_negocio": "59078",
+      "nombre_patrimonio": "FONDO DE INVERSIÓN COLECTIVA DIVERSIFICADO MODERADO",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "26",
+      "nombre_entidad": "Corredores Davivienda S.A.Comisionista De Bolsa",
+      "codigo_negocio": "59079",
+      "nombre_patrimonio": "FIC ACCIONES GLOBALES",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "26",
+      "nombre_entidad": "Corredores Davivienda S.A.Comisionista De Bolsa",
+      "codigo_negocio": "59143",
+      "nombre_patrimonio": "FONDO DE CAPITAL PRIVADO TEKA COLOMBIA I COMPARTIMENTO GP",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "26",
+      "nombre_entidad": "Corredores Davivienda S.A.Comisionista De Bolsa",
+      "codigo_negocio": "59144",
+      "nombre_patrimonio": "FONDO DE CAPITAL PRIVADO TEKA COLOMBIA I COMPARTIMENTO LP",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "26",
+      "nombre_entidad": "Corredores Davivienda S.A.Comisionista De Bolsa",
+      "codigo_negocio": "65731",
+      "nombre_patrimonio": "FONDO DE CAPITAL PRIVADO TC LATAM - COMPARTIMENTO E TC LATAM",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "26",
+      "nombre_entidad": "Corredores Davivienda S.A.Comisionista De Bolsa",
+      "codigo_negocio": "65733",
+      "nombre_patrimonio": "FONDO DE CAPITAL PRIVADO TC LATAM - COMPARTIMENTO F TC LATAM",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "26",
+      "nombre_entidad": "Corredores Davivienda S.A.Comisionista De Bolsa",
+      "codigo_negocio": "65734",
+      "nombre_patrimonio": "FONDO DE CAPITAL PRIVADO TC LATAM - COMPARTIMENTO G TC LATAM",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "26",
+      "nombre_entidad": "Corredores Davivienda S.A.Comisionista De Bolsa",
+      "codigo_negocio": "66082",
+      "nombre_patrimonio": "FONDO DE INVERSIÓN COLECTIVA INMOBILIARIO DE RENTA DAVIVIENDA CORREDORES",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "26",
+      "nombre_entidad": "Corredores Davivienda S.A.Comisionista De Bolsa",
+      "codigo_negocio": "72899",
+      "nombre_patrimonio": "FONDO DE CAPITAL PRIVADO INMOBILIARIO GRUPO PEGASUS COLOMBIA FONDO I COMPARTIMENTO 1 PEGASUS VIVIEN",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "26",
+      "nombre_entidad": "Corredores Davivienda S.A.Comisionista De Bolsa",
+      "codigo_negocio": "72904",
+      "nombre_patrimonio": "FONDO DE CAPITAL PRIVADO PALADIN REALTY COLOMBIA COMPARTIMENTO A",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "26",
+      "nombre_entidad": "Corredores Davivienda S.A.Comisionista De Bolsa",
+      "codigo_negocio": "72905",
+      "nombre_patrimonio": "FONDO DE CAPITAL PRIVADO PALADIN REALTY COLOMBIA COMPARTIMENTO B",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "26",
+      "nombre_entidad": "Corredores Davivienda S.A.Comisionista De Bolsa",
+      "codigo_negocio": "72906",
+      "nombre_patrimonio": "FONDO DE CAPITAL PRIVADO PALADIN REALTY COLOMBIA COMPARTIMENTO C",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "26",
+      "nombre_entidad": "Corredores Davivienda S.A.Comisionista De Bolsa",
+      "codigo_negocio": "76407",
+      "nombre_patrimonio": "FONDO DE CAPITAL PRIVADO MALLPLAZA - COMPARTIMENTO UNO",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "26",
+      "nombre_entidad": "Corredores Davivienda S.A.Comisionista De Bolsa",
+      "codigo_negocio": "77049",
+      "nombre_patrimonio": "FONDO DE CAPITAL PRIVADO MALLPLAZA - COMPARTIMENTO AS",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "26",
+      "nombre_entidad": "Corredores Davivienda S.A.Comisionista De Bolsa",
+      "codigo_negocio": "77050",
+      "nombre_patrimonio": "FONDO DE CAPITAL PRIVADO MALLPLAZA - COMPARTIMENTO FARO INMOBILIARIO",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "26",
+      "nombre_entidad": "Corredores Davivienda S.A.Comisionista De Bolsa",
+      "codigo_negocio": "78886",
+      "nombre_patrimonio": "FONDO DE INVERSIÓN COLECTIVA RENTA FIJA LARGO PLAZO",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "26",
+      "nombre_entidad": "Corredores Davivienda S.A.Comisionista De Bolsa",
+      "codigo_negocio": "78888",
+      "nombre_patrimonio": "FONDO DE INVERSIÓN COLECTIVA DIVERSIFICADO INTERNACIONAL",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "26",
+      "nombre_entidad": "Corredores Davivienda S.A.Comisionista De Bolsa",
+      "codigo_negocio": "90025",
+      "nombre_patrimonio": "FONDO DE CAPITAL PRIVADO SUMATORIA DEUDA GLOBAL",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "26",
+      "nombre_entidad": "Corredores Davivienda S.A.Comisionista De Bolsa",
+      "codigo_negocio": "95356",
+      "nombre_patrimonio": "CERRADO FACTURAS 120",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "26",
+      "nombre_entidad": "Corredores Davivienda S.A.Comisionista De Bolsa",
+      "codigo_negocio": "102495",
+      "nombre_patrimonio": "FONDO DE CAPITAL PRIVADO TC LATAM ESTRUCTURAS INMOBILIARIAS COMPARTIMENTO I",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "26",
+      "nombre_entidad": "Corredores Davivienda S.A.Comisionista De Bolsa",
+      "codigo_negocio": "108266",
+      "nombre_patrimonio": "FONDO DE INVERSION COLECTIVA ABIERTO LIQUIDEZ DOLAR",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "26",
+      "nombre_entidad": "Corredores Davivienda S.A.Comisionista De Bolsa",
+      "codigo_negocio": "113658",
+      "nombre_patrimonio": "FONDO DE INVERSION COLECTIVA DIVERSIFICADO CONSERVADOR",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "26",
+      "nombre_entidad": "Corredores Davivienda S.A.Comisionista De Bolsa",
+      "codigo_negocio": "114910",
+      "nombre_patrimonio": "FONDO DE CAPITAL PRIVADO DAVIVIENDA CORREDORES - DEUDA COMPARTIMENTO DEUDA COLOMBIA I",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "26",
+      "nombre_entidad": "Corredores Davivienda S.A.Comisionista De Bolsa",
+      "codigo_negocio": "122444",
+      "nombre_patrimonio": "FONDO DE INVERSIÓN COLECTIVA FINCA RAÍZ INTERNACIONAL",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "26",
+      "nombre_entidad": "Corredores Davivienda S.A.Comisionista De Bolsa",
+      "codigo_negocio": "122582",
+      "nombre_patrimonio": "FONDO DE INVERSIÓN COLECTIVA CERRADO NOTA ESTRUCTURADA ORO CON CAPITAL PROTEGIDO",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "26",
+      "nombre_entidad": "Corredores Davivienda S.A.Comisionista De Bolsa",
+      "codigo_negocio": "122687",
+      "nombre_patrimonio": "FONDO DE CAPITAL PRIVADO GRUPO PEGASUS COLOMBIA FONDO II -COMPARTIMENTO IRIS",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "26",
+      "nombre_entidad": "Corredores Davivienda S.A.Comisionista De Bolsa",
+      "codigo_negocio": "125427",
+      "nombre_patrimonio": "FONDO DE INVERSIÓN COLECTIVA CERRADO CAPITAL PRIVADO INTERNACIONAL",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "26",
+      "nombre_entidad": "Corredores Davivienda S.A.Comisionista De Bolsa",
+      "codigo_negocio": "126370",
+      "nombre_patrimonio": "FONDO DE INVERSION COLECTIVA CERRADO EVOLUCION NOTA EUROPA 2027",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "26",
+      "nombre_entidad": "Corredores Davivienda S.A.Comisionista De Bolsa",
+      "codigo_negocio": "127889",
+      "nombre_patrimonio": "FONDO DE INVERSIÓN COLECTIVA CERRADO IMPULSO IA CAPITAL PROTEGIDO",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "26",
+      "nombre_entidad": "Corredores Davivienda S.A.Comisionista De Bolsa",
+      "codigo_negocio": "128072",
+      "nombre_patrimonio": "FONDO DE CAPITAL PRIVADO GRUPO PEGASUS COLOMBIA FONDO II -COMPARTIMENTO DESARROLLO URBANO PEGASUS",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "28",
+      "nombre_entidad": "Credicorp Capital",
+      "codigo_negocio": "58756",
+      "nombre_patrimonio": "CREDICORP CAPITAL ALTA LIQUIDEZ",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "28",
+      "nombre_entidad": "Credicorp Capital",
+      "codigo_negocio": "58883",
+      "nombre_patrimonio": "CREDICORP CAPITAL DEUDA CORPORATIVA",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "28",
+      "nombre_entidad": "Credicorp Capital",
+      "codigo_negocio": "58897",
+      "nombre_patrimonio": "CREDICORP CAPITAL RENTA FIJA COLOMBIA",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "28",
+      "nombre_entidad": "Credicorp Capital",
+      "codigo_negocio": "58918",
+      "nombre_patrimonio": "CREDICORP CAPITAL ACCIONES GLOBALES",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "28",
+      "nombre_entidad": "Credicorp Capital",
+      "codigo_negocio": "58921",
+      "nombre_patrimonio": "CREDICORP CAPITAL RENTA FIJA GLOBAL",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "28",
+      "nombre_entidad": "Credicorp Capital",
+      "codigo_negocio": "58927",
+      "nombre_patrimonio": "CREDICORP CAPITAL BALANCEADO III",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "28",
+      "nombre_entidad": "Credicorp Capital",
+      "codigo_negocio": "59105",
+      "nombre_patrimonio": "CREDICORP CAPITAL ACCIONES COLOMBIA",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "28",
+      "nombre_entidad": "Credicorp Capital",
+      "codigo_negocio": "59501",
+      "nombre_patrimonio": "INMOVAL FONDO INMOBILIARIO",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "28",
+      "nombre_entidad": "Credicorp Capital",
+      "codigo_negocio": "61112",
+      "nombre_patrimonio": "COMPARTIMENTO DEUDA PRIVADA INFRAESTRUCTURA I",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "28",
+      "nombre_entidad": "Credicorp Capital",
+      "codigo_negocio": "67066",
+      "nombre_patrimonio": "CREDICORP CAPITAL DEUDA CORPORATIVA LATAM",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "28",
+      "nombre_entidad": "Credicorp Capital",
+      "codigo_negocio": "71846",
+      "nombre_patrimonio": "FCP 4G CREDICORP CAPITAL - SURA AM COMP LIQUIDEZ I",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "28",
+      "nombre_entidad": "Credicorp Capital",
+      "codigo_negocio": "83314",
+      "nombre_patrimonio": "CREDICORP CAPITAL DERECHOS ECONOMICOS 2026",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "28",
+      "nombre_entidad": "Credicorp Capital",
+      "codigo_negocio": "93197",
+      "nombre_patrimonio": "CREDICORP CAPITAL VISTA",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "28",
+      "nombre_entidad": "Credicorp Capital",
+      "codigo_negocio": "93198",
+      "nombre_patrimonio": "CREDICORP CAPITAL DOLAR EFECTIVO",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "28",
+      "nombre_entidad": "Credicorp Capital",
+      "codigo_negocio": "93223",
+      "nombre_patrimonio": "CREDICORP CAPITAL BALANCEADO COLOMBIA",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "28",
+      "nombre_entidad": "Credicorp Capital",
+      "codigo_negocio": "93229",
+      "nombre_patrimonio": "CREDICORP CAPITAL FACTORING",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "28",
+      "nombre_entidad": "Credicorp Capital",
+      "codigo_negocio": "93231",
+      "nombre_patrimonio": "CREDICORP CAPITAL AGRONEGOCIOS - CACAO AGROFORESTAL",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "28",
+      "nombre_entidad": "Credicorp Capital",
+      "codigo_negocio": "93253",
+      "nombre_patrimonio": "CREDICORP CAPITAL REAL ESTATE 2011 - COMPARTIMENTO UNO EN LIQUIDACIÓN",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "28",
+      "nombre_entidad": "Credicorp Capital",
+      "codigo_negocio": "99106",
+      "nombre_patrimonio": "CREDICORP CAPITAL ACCIONES LATAM",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "28",
+      "nombre_entidad": "Credicorp Capital",
+      "codigo_negocio": "102266",
+      "nombre_patrimonio": "COMPARTIMENTO A - FCP DEUDA INFRAESTRUCTURA II SURA - CREDICORP CAPITAL",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "28",
+      "nombre_entidad": "Credicorp Capital",
+      "codigo_negocio": "110574",
+      "nombre_patrimonio": "CREDICORP CAPITAL INNOVACIÓN LATAM",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "28",
+      "nombre_entidad": "Credicorp Capital",
+      "codigo_negocio": "112716",
+      "nombre_patrimonio": "FCP CREDICORP CAPITAL DEUDA PRIVADA I",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "28",
+      "nombre_entidad": "Credicorp Capital",
+      "codigo_negocio": "113221",
+      "nombre_patrimonio": "COMPARTIMENTO B - FCP DEUDA INFRAESTRUCTURA II SURA - CREDICORP CAPITAL",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "28",
+      "nombre_entidad": "Credicorp Capital",
+      "codigo_negocio": "122754",
+      "nombre_patrimonio": "FCP DEUDA INFRAESTRUCTURA III CREDICORP CAPITAL SURA",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "28",
+      "nombre_entidad": "Credicorp Capital",
+      "codigo_negocio": "126291",
+      "nombre_patrimonio": "CREDICORP CAPITAL ESTRUCTURADO XI",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "28",
+      "nombre_entidad": "Credicorp Capital",
+      "codigo_negocio": "127865",
+      "nombre_patrimonio": "CREDICORP CAPITAL ESTRATEGIA ALTERNATIVOS CRÉDITO I",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-05-19T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "28",
+      "nombre_entidad": "Credicorp Capital",
+      "codigo_negocio": "134023",
+      "nombre_patrimonio": "CREDICORP CAPITAL ESTRUCTURADO XII",
+      "desde": "2026-01-27T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "28",
+      "nombre_entidad": "Credicorp Capital",
+      "codigo_negocio": "136442",
+      "nombre_patrimonio": "CREDICORP CAPITAL ESTRUCTURADO XIII",
+      "desde": "2026-06-25T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "28",
+      "nombre_entidad": "Credicorp Capital",
+      "codigo_negocio": "138717",
+      "nombre_patrimonio": "CREDICORP CAPITAL ESTRUCTURADO XIV",
+      "desde": "2026-11-25T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "59",
+      "nombre_entidad": "Credicorp Capital Fiduciaria S.A.",
+      "codigo_negocio": "29133",
+      "nombre_patrimonio": "FONDO DE INVERSIÓN COLECTIVA ABIERTO FIDUCREDICORP VISTA",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "59",
+      "nombre_entidad": "Credicorp Capital Fiduciaria S.A.",
+      "codigo_negocio": "80574",
+      "nombre_patrimonio": "FONDO DE CAPITAL PRIVADO ELIMARC CAPITAL - COMPARTIMENTO SAN PABLO",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "39",
+      "nombre_entidad": "Fiduagraria S.A.",
+      "codigo_negocio": "69536",
+      "nombre_patrimonio": "FONDO DE INVERSION COLECTIVA ABIERTO CONFIRENTA",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "39",
+      "nombre_entidad": "Fiduagraria S.A.",
+      "codigo_negocio": "69537",
+      "nombre_patrimonio": "FONDO DE INVERSION COLECTIVA ABIERTO FIC 600",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "39",
+      "nombre_entidad": "Fiduagraria S.A.",
+      "codigo_negocio": "82718",
+      "nombre_patrimonio": "FONDO DE INVERSIÓN COLECTIVA ABIERTO CON PACTO DE PERMANENCIA RENTAPAIS",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-10-26T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "39",
+      "nombre_entidad": "Fiduagraria S.A.",
+      "codigo_negocio": "123120",
+      "nombre_patrimonio": "FONDO DE INVERSIÓN COLECTIVA EVOLUCIÓN 1525",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "39",
+      "nombre_entidad": "Fiduagraria S.A.",
+      "codigo_negocio": "128628",
+      "nombre_patrimonio": "FONDO DE INVERSIÓN COLECTIVA SINERGIA",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "39",
+      "nombre_entidad": "Fiduagraria S.A.",
+      "codigo_negocio": "139054",
+      "nombre_patrimonio": "FONDO DE INVERSIÓN COLECTIVA HORIZONTE",
+      "desde": "2026-12-23T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "20",
+      "nombre_entidad": "Fiduaval",
+      "codigo_negocio": "9645",
+      "nombre_patrimonio": "F.I.C. CON PACTO DE PERMANENCIA CAPITAL PLUS",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-21T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "20",
+      "nombre_entidad": "Fiduaval",
+      "codigo_negocio": "13174",
+      "nombre_patrimonio": "F.I.C. A. MERCADO MONETARIO CONFIANZA PLUS",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-21T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "20",
+      "nombre_entidad": "Fiduaval",
+      "codigo_negocio": "21080",
+      "nombre_patrimonio": "F.C.P. KANDEO FUND I (COLOMBIA), FCP (KFIC)",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-21T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "20",
+      "nombre_entidad": "Fiduaval",
+      "codigo_negocio": "51615",
+      "nombre_patrimonio": "COMPARTIMENTO A FCP AVENIDA COLOMBIA PEF",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-21T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "20",
+      "nombre_entidad": "Fiduaval",
+      "codigo_negocio": "53954",
+      "nombre_patrimonio": "F.I.C. VALOR PLUS I",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-21T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "20",
+      "nombre_entidad": "Fiduaval",
+      "codigo_negocio": "67673",
+      "nombre_patrimonio": "COMPARTIMENTO C DEL FCP AVENIDA COLOMBIA PEF",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-21T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "20",
+      "nombre_entidad": "Fiduaval",
+      "codigo_negocio": "74174",
+      "nombre_patrimonio": "COMPARTIMENTO B FCP AVENIDA COLOMBIA PEF II",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-21T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "20",
+      "nombre_entidad": "Fiduaval",
+      "codigo_negocio": "76410",
+      "nombre_patrimonio": "F.I.C. ESTRATEGIA MODERADA",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-21T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "20",
+      "nombre_entidad": "Fiduaval",
+      "codigo_negocio": "76412",
+      "nombre_patrimonio": "F.I.C. DEUDA CORPORATIVA",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-21T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "20",
+      "nombre_entidad": "Fiduaval",
+      "codigo_negocio": "76413",
+      "nombre_patrimonio": "F.I.C. ABIERTA CON PACTO DE PERMANENCIA SOSTENIBLE GLOBAL",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-08-13T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "20",
+      "nombre_entidad": "Fiduaval",
+      "codigo_negocio": "76414",
+      "nombre_patrimonio": "F.I.C. ACCIONES PLUS",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-21T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "20",
+      "nombre_entidad": "Fiduaval",
+      "codigo_negocio": "86055",
+      "nombre_patrimonio": "FCP CATTLEYA - COMPARTIMENTO 1",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2025-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "20",
+      "nombre_entidad": "Fiduaval",
+      "codigo_negocio": "96938",
+      "nombre_patrimonio": "FONDO DE CAPITAL PRIVADO CATTLEYA COMPATIMENTO 3",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2025-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "20",
+      "nombre_entidad": "Fiduaval",
+      "codigo_negocio": "98414",
+      "nombre_patrimonio": "FCP. CATTLEYA COMPATIMENTO 4",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-21T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "20",
+      "nombre_entidad": "Fiduaval",
+      "codigo_negocio": "102465",
+      "nombre_patrimonio": "FCP STATUM COMPARTIMIENTO I",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-21T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "20",
+      "nombre_entidad": "Fiduaval",
+      "codigo_negocio": "103328",
+      "nombre_patrimonio": "FONDO DE CAPITAL PRIVADO VID COMPARTIMENTO I MISHPAT",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-21T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "20",
+      "nombre_entidad": "Fiduaval",
+      "codigo_negocio": "103927",
+      "nombre_patrimonio": "F.I.C. A. LIQUIDEZ 1525 PLUS",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-21T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "20",
+      "nombre_entidad": "Fiduaval",
+      "codigo_negocio": "105375",
+      "nombre_patrimonio": "FONDO DE INVERSIÓN COLECTIVA ABIERTO CON PACTO DE PERMANENCIA ALTERNATIVOS 180 PLUS",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-21T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "20",
+      "nombre_entidad": "Fiduaval",
+      "codigo_negocio": "105499",
+      "nombre_patrimonio": "FONDO DE CAPITAL PRIVADO INMOBILIARIO PLUS COMPARTIMENTO I",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-21T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "20",
+      "nombre_entidad": "Fiduaval",
+      "codigo_negocio": "106866",
+      "nombre_patrimonio": "COMPART. LIBRANZAS DEL FCP PRIVADO ALTERNATIVOS PLUS",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-21T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "20",
+      "nombre_entidad": "Fiduaval",
+      "codigo_negocio": "111307",
+      "nombre_patrimonio": "F.C.P. VID COMPARTIMENTO II JIDUSH",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-21T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "20",
+      "nombre_entidad": "Fiduaval",
+      "codigo_negocio": "113006",
+      "nombre_patrimonio": "FCP. CATTLEYA COMPATIMENTO 5",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-21T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "20",
+      "nombre_entidad": "Fiduaval",
+      "codigo_negocio": "115474",
+      "nombre_patrimonio": "COMPART. EDUCAPITAL 1 DEL FCP ALTERNATIVOS PLUS",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-21T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "20",
+      "nombre_entidad": "Fiduaval",
+      "codigo_negocio": "115981",
+      "nombre_patrimonio": "FCP VALIU - COMPARTIMENTO LOGISTICA",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-21T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "20",
+      "nombre_entidad": "Fiduaval",
+      "codigo_negocio": "118007",
+      "nombre_patrimonio": "FCP STATUM COMPARTIMENTO III ? BPAC",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-21T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "20",
+      "nombre_entidad": "Fiduaval",
+      "codigo_negocio": "119329",
+      "nombre_patrimonio": "FCP. STATUM COMPARTIMENTO II",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-21T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "20",
+      "nombre_entidad": "Fiduaval",
+      "codigo_negocio": "121579",
+      "nombre_patrimonio": "FCP. STATUM - COMPARTIMENTO IV - BPAC",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-21T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "20",
+      "nombre_entidad": "Fiduaval",
+      "codigo_negocio": "121928",
+      "nombre_patrimonio": "FCP. CAPITAL PRIVADO NEXT UTILITY VENTURES COMPARTIMENTO I.",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-21T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "20",
+      "nombre_entidad": "Fiduaval",
+      "codigo_negocio": "121932",
+      "nombre_patrimonio": "FCP. NEXT UTILITY VENTURES COMP. 2",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-21T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "20",
+      "nombre_entidad": "Fiduaval",
+      "codigo_negocio": "124208",
+      "nombre_patrimonio": "FCP ALTERNATIVOS PLUS - COMP. EVOLUCION",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-21T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "20",
+      "nombre_entidad": "Fiduaval",
+      "codigo_negocio": "128009",
+      "nombre_patrimonio": "FONDO DE CAPITAL PRIVADO ALTERNATIVOS PLUS - COMPARTIMENTO INTEGRA PLUS",
+      "desde": "2026-02-24T00:00:00.000",
+      "hasta": "2026-12-21T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "20",
+      "nombre_entidad": "Fiduaval",
+      "codigo_negocio": "128953",
+      "nombre_patrimonio": "FONDO DE INVERSIÓN COLECTIVA ABIERTO SIN PACTO DE PERMANENCIA OCCIRENTA",
+      "desde": "2026-01-01T00:00:00.000",
+      "hasta": "2026-12-21T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "20",
+      "nombre_entidad": "Fiduaval",
+      "codigo_negocio": "128954",
+      "nombre_patrimonio": "FONDO DE INVERSIÓN COLECTIVA ABIERTO SIN PACTO DE PERMANENCIA AVANZA RENTA FIJA",
+      "desde": "2026-01-01T00:00:00.000",
+      "hasta": "2026-12-21T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "20",
+      "nombre_entidad": "Fiduaval",
+      "codigo_negocio": "128955",
+      "nombre_patrimonio": "FONDO DE INVERSIÓN COLECTIVA ABIERTO CON PACTO DE PERMANENCIA META CRECIMIENTO",
+      "desde": "2026-01-01T00:00:00.000",
+      "hasta": "2026-12-21T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "20",
+      "nombre_entidad": "Fiduaval",
+      "codigo_negocio": "128956",
+      "nombre_patrimonio": "FONDO DE INVERSIÓN COLECTIVA ABIERTO SIN PACTO DE PERMANENCIA OCCITESOROS",
+      "desde": "2026-01-01T00:00:00.000",
+      "hasta": "2026-12-21T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "20",
+      "nombre_entidad": "Fiduaval",
+      "codigo_negocio": "128979",
+      "nombre_patrimonio": "FONDO DE INVERSION COLECTIVA ABIERTO FIDUGOB",
+      "desde": "2026-01-01T00:00:00.000",
+      "hasta": "2026-12-21T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "20",
+      "nombre_entidad": "Fiduaval",
+      "codigo_negocio": "128988",
+      "nombre_patrimonio": "FONDO DE INVERSIÓN COLECTIVA ABIERTO RENTAR",
+      "desde": "2026-01-01T00:00:00.000",
+      "hasta": "2026-12-21T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "20",
+      "nombre_entidad": "Fiduaval",
+      "codigo_negocio": "128989",
+      "nombre_patrimonio": "FONDO DE INVERSIÓN COLECTIVA ABIERTO FIDULIQUIDEZ",
+      "desde": "2026-01-01T00:00:00.000",
+      "hasta": "2026-12-21T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "20",
+      "nombre_entidad": "Fiduaval",
+      "codigo_negocio": "129120",
+      "nombre_patrimonio": "FONDO DE INVERSION COLECTIVA ABIERTO SUMAR",
+      "desde": "2026-01-01T00:00:00.000",
+      "hasta": "2026-12-21T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "20",
+      "nombre_entidad": "Fiduaval",
+      "codigo_negocio": "129190",
+      "nombre_patrimonio": "FONDO DE INVERSIÓN COLECTIVA ABIERTO CON PACTO DE PERMANENCIA ÓPTIMO",
+      "desde": "2026-01-01T00:00:00.000",
+      "hasta": "2026-12-21T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "20",
+      "nombre_entidad": "Fiduaval",
+      "codigo_negocio": "129191",
+      "nombre_patrimonio": "FONDO DE INVERSIÓN COLECTIVA ABIERTO CON PACTO DE PERMANENCIA CUBRIR BALANCEADO INTERNACIONAL",
+      "desde": "2026-01-01T00:00:00.000",
+      "hasta": "2026-12-21T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "20",
+      "nombre_entidad": "Fiduaval",
+      "codigo_negocio": "129224",
+      "nombre_patrimonio": "FONDO DE INVERSION COLECTIVA ABIERTO RENTAR 30",
+      "desde": "2026-01-01T00:00:00.000",
+      "hasta": "2026-12-21T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "20",
+      "nombre_entidad": "Fiduaval",
+      "codigo_negocio": "129433",
+      "nombre_patrimonio": "FONDO BURSÁTIL GLOBAL X COLOMBIA SELECT DE S&P",
+      "desde": "2026-01-01T00:00:00.000",
+      "hasta": "2026-12-21T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "20",
+      "nombre_entidad": "Fiduaval",
+      "codigo_negocio": "129545",
+      "nombre_patrimonio": "FONDO NAZCA INVESTMENT",
+      "desde": "2026-01-01T00:00:00.000",
+      "hasta": "2026-12-21T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "20",
+      "nombre_entidad": "Fiduaval",
+      "codigo_negocio": "129593",
+      "nombre_patrimonio": "FONDO DE INVERSIÓN COLECTIVA ABIERTO CON PACTO DE PERMANENCIA ES+",
+      "desde": "2026-01-01T00:00:00.000",
+      "hasta": "2026-12-21T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "20",
+      "nombre_entidad": "Fiduaval",
+      "codigo_negocio": "129659",
+      "nombre_patrimonio": "FONDO DE INVERSION COLECTIVA CERRADA OCCIDECOL",
+      "desde": "2026-01-01T00:00:00.000",
+      "hasta": "2026-12-21T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "20",
+      "nombre_entidad": "Fiduaval",
+      "codigo_negocio": "129831",
+      "nombre_patrimonio": "FONDO DE CAPITAL AGROEMPRESAS COLOMBIA DE SEAF",
+      "desde": "2026-01-01T00:00:00.000",
+      "hasta": "2026-12-21T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "20",
+      "nombre_entidad": "Fiduaval",
+      "codigo_negocio": "129895",
+      "nombre_patrimonio": "FONDO DE INVERSIÓN COLECTIVA ABIERTO CON PACTO DE PERMANENCIA ALTARENTA",
+      "desde": "2026-01-01T00:00:00.000",
+      "hasta": "2026-12-21T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "20",
+      "nombre_entidad": "Fiduaval",
+      "codigo_negocio": "129937",
+      "nombre_patrimonio": "FONDO DE INVERSION COLECTIVA CERRADO ACCICOLF VANGUARDIA ACCIONES ORDINARIAS",
+      "desde": "2026-01-01T00:00:00.000",
+      "hasta": "2026-12-21T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "20",
+      "nombre_entidad": "Fiduaval",
+      "codigo_negocio": "129979",
+      "nombre_patrimonio": "FONDO DE INVERSION COLECTIVA ABIERTO CON PACTO DE PERMANENCIA RENTA FIJA DINAMICA",
+      "desde": "2026-01-01T00:00:00.000",
+      "hasta": "2026-12-21T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "20",
+      "nombre_entidad": "Fiduaval",
+      "codigo_negocio": "130189",
+      "nombre_patrimonio": "FCP COLOMBIAN INFRASTRUCTURE EQUITY FUND - CIEF",
+      "desde": "2026-01-01T00:00:00.000",
+      "hasta": "2026-12-21T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "20",
+      "nombre_entidad": "Fiduaval",
+      "codigo_negocio": "130402",
+      "nombre_patrimonio": "FONDO DE INVERSION COLECTIVA ABIERTO CON PACTO DE PERMANENCIA META PLANEADA",
+      "desde": "2026-01-01T00:00:00.000",
+      "hasta": "2026-12-21T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "20",
+      "nombre_entidad": "Fiduaval",
+      "codigo_negocio": "130403",
+      "nombre_patrimonio": "FONDO DE INVERSION COLECTIVA ABIERTO CON PACTO DE PERMANENCIA META DECIDIDA",
+      "desde": "2026-01-01T00:00:00.000",
+      "hasta": "2026-12-21T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "20",
+      "nombre_entidad": "Fiduaval",
+      "codigo_negocio": "130524",
+      "nombre_patrimonio": "FONDO DE INVERSION COLECTIVA ABIERTO SIN PACTO DE PERMANENCIA RENTA FIJA RECURRENTE",
+      "desde": "2026-01-01T00:00:00.000",
+      "hasta": "2026-12-21T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "20",
+      "nombre_entidad": "Fiduaval",
+      "codigo_negocio": "130584",
+      "nombre_patrimonio": "FONDO DE INVERSION COLECTIVA INMOBILIARIO RENTA MAS",
+      "desde": "2026-01-01T00:00:00.000",
+      "hasta": "2026-12-21T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "20",
+      "nombre_entidad": "Fiduaval",
+      "codigo_negocio": "130967",
+      "nombre_patrimonio": "FCP MAS EQUITY FUND III COLOMBIA",
+      "desde": "2026-01-01T00:00:00.000",
+      "hasta": "2026-12-21T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "20",
+      "nombre_entidad": "Fiduaval",
+      "codigo_negocio": "131340",
+      "nombre_patrimonio": "FONDO DE CAPITAL PRIVADO IMPACTA",
+      "desde": "2026-01-01T00:00:00.000",
+      "hasta": "2026-12-21T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "20",
+      "nombre_entidad": "Fiduaval",
+      "codigo_negocio": "131893",
+      "nombre_patrimonio": "FONDO BURSÁTIL GLOBAL X TES COLOMBIA COP GBI EM ID ETF",
+      "desde": "2026-01-01T00:00:00.000",
+      "hasta": "2026-12-21T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "20",
+      "nombre_entidad": "Fiduaval",
+      "codigo_negocio": "132140",
+      "nombre_patrimonio": "FCP COLOMBIAN INFRASTRUCTURE EQUITY FUND B (CIEF B)",
+      "desde": "2026-01-01T00:00:00.000",
+      "hasta": "2026-12-21T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "20",
+      "nombre_entidad": "Fiduaval",
+      "codigo_negocio": "132223",
+      "nombre_patrimonio": "FONDO DE INVERSIÓN COLECTIVA SIN PACTO DE PERMANENCIA INVERTIR+",
+      "desde": "2026-01-01T00:00:00.000",
+      "hasta": "2026-12-21T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "20",
+      "nombre_entidad": "Fiduaval",
+      "codigo_negocio": "132820",
+      "nombre_patrimonio": "FONDO DE INVERSIÓN COLECTIVA ABIERTO IMPULSO ALTA LIQUIDEZ",
+      "desde": "2026-01-01T00:00:00.000",
+      "hasta": "2026-12-21T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "20",
+      "nombre_entidad": "Fiduaval",
+      "codigo_negocio": "133525",
+      "nombre_patrimonio": "COMPARTIMENTO INMOBILIARIO TRIPLE A",
+      "desde": "2026-01-01T00:00:00.000",
+      "hasta": "2026-12-21T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "20",
+      "nombre_entidad": "Fiduaval",
+      "codigo_negocio": "133527",
+      "nombre_patrimonio": "FONDO DE CAPITAL NEXUS INMOBILIARIO - COMPARTIMENTO INMUEBLES BANCO DE BOGOTÁ",
+      "desde": "2026-01-01T00:00:00.000",
+      "hasta": "2026-12-21T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "20",
+      "nombre_entidad": "Fiduaval",
+      "codigo_negocio": "133528",
+      "nombre_patrimonio": "FCP NEXUS COMP INMUEBLES BANCO POPULAR",
+      "desde": "2026-01-01T00:00:00.000",
+      "hasta": "2026-12-21T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "20",
+      "nombre_entidad": "Fiduaval",
+      "codigo_negocio": "133529",
+      "nombre_patrimonio": "FCP NEXUS COMP INMUEBLES ALPOPULAR",
+      "desde": "2026-01-01T00:00:00.000",
+      "hasta": "2026-12-21T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "20",
+      "nombre_entidad": "Fiduaval",
+      "codigo_negocio": "133530",
+      "nombre_patrimonio": "FCP NEXUS COMP INMUEBLES OCCIDENTE",
+      "desde": "2026-01-01T00:00:00.000",
+      "hasta": "2026-12-21T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "20",
+      "nombre_entidad": "Fiduaval",
+      "codigo_negocio": "133531",
+      "nombre_patrimonio": "FCP NEXUS COMP NEXUS DESARROLLOS INMOBILIARIOS II",
+      "desde": "2026-01-01T00:00:00.000",
+      "hasta": "2026-12-21T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "20",
+      "nombre_entidad": "Fiduaval",
+      "codigo_negocio": "133532",
+      "nombre_patrimonio": "FCP NEXUS - COMPARTIMENTO INMUEBLES AV VILLAS - CORFICOLOMBIANA",
+      "desde": "2026-01-01T00:00:00.000",
+      "hasta": "2026-12-21T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "20",
+      "nombre_entidad": "Fiduaval",
+      "codigo_negocio": "133533",
+      "nombre_patrimonio": "FCP NEXUS - COMPARTIMENTO INMUEBLES ALMAVIVA",
+      "desde": "2026-01-01T00:00:00.000",
+      "hasta": "2026-12-21T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "20",
+      "nombre_entidad": "Fiduaval",
+      "codigo_negocio": "133534",
+      "nombre_patrimonio": "FONDO DE CAPITAL PRIVADO NEXUS INMOBILIARIO - COMPARTIMENTO ESTELAR",
+      "desde": "2026-01-01T00:00:00.000",
+      "hasta": "2026-12-21T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "20",
+      "nombre_entidad": "Fiduaval",
+      "codigo_negocio": "133536",
+      "nombre_patrimonio": "COMPARTIMENTO INMUEBLES I",
+      "desde": "2026-01-01T00:00:00.000",
+      "hasta": "2026-12-21T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "20",
+      "nombre_entidad": "Fiduaval",
+      "codigo_negocio": "133537",
+      "nombre_patrimonio": "FCP EWA II - COMPARTIMENTO 1",
+      "desde": "2026-01-01T00:00:00.000",
+      "hasta": "2026-12-21T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "20",
+      "nombre_entidad": "Fiduaval",
+      "codigo_negocio": "133538",
+      "nombre_patrimonio": "FCP EWA II - COMPARTIMENTO ESPECIAL",
+      "desde": "2026-01-01T00:00:00.000",
+      "hasta": "2026-12-21T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "20",
+      "nombre_entidad": "Fiduaval",
+      "codigo_negocio": "133539",
+      "nombre_patrimonio": "FCP MCL I",
+      "desde": "2026-01-01T00:00:00.000",
+      "hasta": "2026-12-21T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "20",
+      "nombre_entidad": "Fiduaval",
+      "codigo_negocio": "133540",
+      "nombre_patrimonio": "FCP MCL II",
+      "desde": "2026-01-01T00:00:00.000",
+      "hasta": "2026-12-21T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "20",
+      "nombre_entidad": "Fiduaval",
+      "codigo_negocio": "133541",
+      "nombre_patrimonio": "FCP MCL III",
+      "desde": "2026-01-01T00:00:00.000",
+      "hasta": "2026-12-21T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "20",
+      "nombre_entidad": "Fiduaval",
+      "codigo_negocio": "133542",
+      "nombre_patrimonio": "FCP MCL IV",
+      "desde": "2026-01-01T00:00:00.000",
+      "hasta": "2026-12-21T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "20",
+      "nombre_entidad": "Fiduaval",
+      "codigo_negocio": "133543",
+      "nombre_patrimonio": "COMPARTIMENTO INVERLINK ALTERNATIVOS I",
+      "desde": "2026-01-01T00:00:00.000",
+      "hasta": "2026-12-21T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "20",
+      "nombre_entidad": "Fiduaval",
+      "codigo_negocio": "133544",
+      "nombre_patrimonio": "COMPARTIMENTO INVERLINK ALTERNATIVOS IV",
+      "desde": "2026-01-01T00:00:00.000",
+      "hasta": "2026-12-21T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "20",
+      "nombre_entidad": "Fiduaval",
+      "codigo_negocio": "133545",
+      "nombre_patrimonio": "COMPARTIMENTO INVERLINK ALTERNATIVOS FINESA",
+      "desde": "2026-01-01T00:00:00.000",
+      "hasta": "2026-12-21T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "20",
+      "nombre_entidad": "Fiduaval",
+      "codigo_negocio": "133812",
+      "nombre_patrimonio": "FCP CORE COMP. EDIFICA GLOBAL II",
+      "desde": "2026-04-06T00:00:00.000",
+      "hasta": "2026-12-21T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "20",
+      "nombre_entidad": "Fiduaval",
+      "codigo_negocio": "136551",
+      "nombre_patrimonio": "COMPARTIMENTO INVERLINK ALTERNATIVOS V",
+      "desde": "2026-08-18T00:00:00.000",
+      "hasta": "2026-12-21T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "20",
+      "nombre_entidad": "Fiduaval",
+      "codigo_negocio": "136658",
+      "nombre_patrimonio": "COMPARTIMENTO INVERLINK ALTERNATIVOS II",
+      "desde": "2026-12-09T00:00:00.000",
+      "hasta": "2026-12-21T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "20",
+      "nombre_entidad": "Fiduaval",
+      "codigo_negocio": "138002",
+      "nombre_patrimonio": "FONDO DE INVERSIÓN COLECTIVA CERRADO RENTA FIJA 12M",
+      "desde": "2026-11-17T00:00:00.000",
+      "hasta": "2026-12-21T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "20",
+      "nombre_entidad": "Fiduaval",
+      "codigo_negocio": "138882",
+      "nombre_patrimonio": "FONDO DE CAPITAL PRIVADO ALTERNATIVOS PLUS",
+      "desde": "2026-12-18T00:00:00.000",
+      "hasta": "2026-12-21T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "31",
+      "nombre_entidad": "Fiduciaria Bancolombia S.A. Sociedad Fiduciaria",
+      "codigo_negocio": "2713",
+      "nombre_patrimonio": "FONDO DE CAPITAL PRIVADO FONDO INMOBILIARIO COLOMBIA",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-21T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "31",
+      "nombre_entidad": "Fiduciaria Bancolombia S.A. Sociedad Fiduciaria",
+      "codigo_negocio": "2852",
+      "nombre_patrimonio": "FONDO DE INVERSIÓN COLECTIVA ABIERTO FIDUCUENTA",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-21T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "31",
+      "nombre_entidad": "Fiduciaria Bancolombia S.A. Sociedad Fiduciaria",
+      "codigo_negocio": "2971",
+      "nombre_patrimonio": "FONDO DE INVERSION COLECTIVA ABIERTO CON PACTO DE PERMANENCIA FIDURENTA",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-21T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "31",
+      "nombre_entidad": "Fiduciaria Bancolombia S.A. Sociedad Fiduciaria",
+      "codigo_negocio": "3049",
+      "nombre_patrimonio": "FONDO DE INVERSION COLECTIVA ABIERTO CON PACTO DE PERMANENCIA PLAN SEMILLA",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-21T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "31",
+      "nombre_entidad": "Fiduciaria Bancolombia S.A. Sociedad Fiduciaria",
+      "codigo_negocio": "3078",
+      "nombre_patrimonio": "FONDO DE INVERSIÓN COLECTIVA ABIERTO RENTA BALANCEADO",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-21T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "31",
+      "nombre_entidad": "Fiduciaria Bancolombia S.A. Sociedad Fiduciaria",
+      "codigo_negocio": "3644",
+      "nombre_patrimonio": "FONDO DE INVERSIÓN COLECTIVA ABIERTO RENTA ACCIONES LATAM",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-21T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "31",
+      "nombre_entidad": "Fiduciaria Bancolombia S.A. Sociedad Fiduciaria",
+      "codigo_negocio": "3814",
+      "nombre_patrimonio": "FONDO DE INVERSIÓN COLECTIVA ABIERTO RENTA FIJA PLAZO",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-21T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "31",
+      "nombre_entidad": "Fiduciaria Bancolombia S.A. Sociedad Fiduciaria",
+      "codigo_negocio": "3895",
+      "nombre_patrimonio": "FONDO DE INVERSIÓN COLECTIVA ABIERTA SIN PACTO DE PERMANENCIA FIDUEXCEDENTES",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-21T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "31",
+      "nombre_entidad": "Fiduciaria Bancolombia S.A. Sociedad Fiduciaria",
+      "codigo_negocio": "28080",
+      "nombre_patrimonio": "FONDO DE CAPITAL PRIVADO NEXUS INFRAESTRUCTURA I FCP - COMPARTIMENTO B EN LIQUIDACION",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-09-22T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "31",
+      "nombre_entidad": "Fiduciaria Bancolombia S.A. Sociedad Fiduciaria",
+      "codigo_negocio": "28133",
+      "nombre_patrimonio": "FONDO DE CAPITAL PRIVADO NEXUS INFRAESTRUCTURA I FCP - COMPARTIMENTO A EN LIQUIDACION",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-09-22T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "31",
+      "nombre_entidad": "Fiduciaria Bancolombia S.A. Sociedad Fiduciaria",
+      "codigo_negocio": "32436",
+      "nombre_patrimonio": "FONDO DE CAPITAL PRIVADO AMERIGO VENTURES PACIFICO",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-21T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "31",
+      "nombre_entidad": "Fiduciaria Bancolombia S.A. Sociedad Fiduciaria",
+      "codigo_negocio": "67539",
+      "nombre_patrimonio": "FONDO DE CAPITAL PRIVADO PACTIA INMOBILIARIO",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-03-31T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "31",
+      "nombre_entidad": "Fiduciaria Bancolombia S.A. Sociedad Fiduciaria",
+      "codigo_negocio": "69940",
+      "nombre_patrimonio": "FCP DEUDA INFRAESTRUCTURA COLOMBIA",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-21T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "31",
+      "nombre_entidad": "Fiduciaria Bancolombia S.A. Sociedad Fiduciaria",
+      "codigo_negocio": "79146",
+      "nombre_patrimonio": "COMPARTIMENTO SENIOR LIVING I FCP SURA AM INMOBILIARIO",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-01-13T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "31",
+      "nombre_entidad": "Fiduciaria Bancolombia S.A. Sociedad Fiduciaria",
+      "codigo_negocio": "85697",
+      "nombre_patrimonio": "FONDO DE INVERSIÓN COLECTIVA INMOBILIARIO SURA AM RENTAS INMOBILIARIAS",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-21T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "31",
+      "nombre_entidad": "Fiduciaria Bancolombia S.A. Sociedad Fiduciaria",
+      "codigo_negocio": "92656",
+      "nombre_patrimonio": "FONDO DE CAPITAL PRIVADO CARTAMA - COMPARTIMENTO II INVERPALTAS EN LIQUIDACION",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-07-13T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "31",
+      "nombre_entidad": "Fiduciaria Bancolombia S.A. Sociedad Fiduciaria",
+      "codigo_negocio": "95754",
+      "nombre_patrimonio": "FCP CARTAMA - COMPARTIMENTO GLOBAL",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-21T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "31",
+      "nombre_entidad": "Fiduciaria Bancolombia S.A. Sociedad Fiduciaria",
+      "codigo_negocio": "103702",
+      "nombre_patrimonio": "FONDO BLACKROCK DEUDA INFRAESTRUCTURA COLOMBIA II",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-21T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "31",
+      "nombre_entidad": "Fiduciaria Bancolombia S.A. Sociedad Fiduciaria",
+      "codigo_negocio": "104377",
+      "nombre_patrimonio": "FIC CERRADO RENTA ALTERNATIVO GLOBAL",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-21T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "31",
+      "nombre_entidad": "Fiduciaria Bancolombia S.A. Sociedad Fiduciaria",
+      "codigo_negocio": "105973",
+      "nombre_patrimonio": "FIC CERRADO RENTA FIJA II",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-05-26T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "31",
+      "nombre_entidad": "Fiduciaria Bancolombia S.A. Sociedad Fiduciaria",
+      "codigo_negocio": "106310",
+      "nombre_patrimonio": "FCP POR COMPARTIMENTOS ODINSA INFRAESTRUCTURA COMPARTIMENTO A",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-21T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "31",
+      "nombre_entidad": "Fiduciaria Bancolombia S.A. Sociedad Fiduciaria",
+      "codigo_negocio": "106313",
+      "nombre_patrimonio": "FCP POR COMPARTIMENTOS ODINSA INFRAESTRUCTURA COMPARTIMENTO B",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-21T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "31",
+      "nombre_entidad": "Fiduciaria Bancolombia S.A. Sociedad Fiduciaria",
+      "codigo_negocio": "106315",
+      "nombre_patrimonio": "FCP POR COMPARTIMENTOS ODINSA INFRAESTRUCTURA COMPARTIMENTO C",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-21T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "31",
+      "nombre_entidad": "Fiduciaria Bancolombia S.A. Sociedad Fiduciaria",
+      "codigo_negocio": "114017",
+      "nombre_patrimonio": "FCP POR COMPARTIMENTOS ODINSA INFRAESTRUCTURA - COMPARTIMENTO D",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-21T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "31",
+      "nombre_entidad": "Fiduciaria Bancolombia S.A. Sociedad Fiduciaria",
+      "codigo_negocio": "127164",
+      "nombre_patrimonio": "FCP PATRIA CRÉDITO COP",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-21T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "31",
+      "nombre_entidad": "Fiduciaria Bancolombia S.A. Sociedad Fiduciaria",
+      "codigo_negocio": "127287",
+      "nombre_patrimonio": "COMPARTIMENTO INFRAESTRUCTURA DE FONDO DE CAPITAL PRIVADO PATRIA COLOMBIA",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-21T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "31",
+      "nombre_entidad": "Fiduciaria Bancolombia S.A. Sociedad Fiduciaria",
+      "codigo_negocio": "127290",
+      "nombre_patrimonio": "FCP FDO COLOMBIA COMPARTIMENTO CAPITAL PRIVADO",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-03-06T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "31",
+      "nombre_entidad": "Fiduciaria Bancolombia S.A. Sociedad Fiduciaria",
+      "codigo_negocio": "134840",
+      "nombre_patrimonio": "FONDO DE CAPITAL PRIVADO POR COMPARTIMENTOS PACTIA INMOBILIARIO - COMPARTIMENTO PACTIA INMOBILIARIO",
+      "desde": "2026-04-01T00:00:00.000",
+      "hasta": "2026-12-21T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "31",
+      "nombre_entidad": "Fiduciaria Bancolombia S.A. Sociedad Fiduciaria",
+      "codigo_negocio": "135406",
+      "nombre_patrimonio": "FONDO DE INVERSION COLECTIVA RENTA FIJA VIII",
+      "desde": "2026-04-28T00:00:00.000",
+      "hasta": "2026-12-21T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "31",
+      "nombre_entidad": "Fiduciaria Bancolombia S.A. Sociedad Fiduciaria",
+      "codigo_negocio": "136362",
+      "nombre_patrimonio": "COMPARTIMENTO ASEGURAMIENTO - SALUD DEL FONDO DE CAPITAL PRIVADO PATRIA COLOMBIA",
+      "desde": "2026-06-22T00:00:00.000",
+      "hasta": "2026-12-21T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "31",
+      "nombre_entidad": "Fiduciaria Bancolombia S.A. Sociedad Fiduciaria",
+      "codigo_negocio": "136598",
+      "nombre_patrimonio": "FIC CERRADO RENTA ESTRUCTURADA",
+      "desde": "2026-08-04T00:00:00.000",
+      "hasta": "2026-12-21T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "31",
+      "nombre_entidad": "Fiduciaria Bancolombia S.A. Sociedad Fiduciaria",
+      "codigo_negocio": "138007",
+      "nombre_patrimonio": "COMPARTIMENTO INMUEBLES CAFAM DEL FCP PATRIA SOLUCIONES INMOBILIARIAS",
+      "desde": "2026-10-26T00:00:00.000",
+      "hasta": "2026-12-21T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "31",
+      "nombre_entidad": "Fiduciaria Bancolombia S.A. Sociedad Fiduciaria",
+      "codigo_negocio": "138106",
+      "nombre_patrimonio": "FONDO DE CAPITAL PRIVADO POR COMPARTIMENTOS PACTIA INMOBILIARIO - COMPARTIMENTO B",
+      "desde": "2026-10-23T00:00:00.000",
+      "hasta": "2026-12-21T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "22",
+      "nombre_entidad": "Fiduciaria Bogotá S.A.",
+      "codigo_negocio": "10659",
+      "nombre_patrimonio": "FONDO DE INVERSION COLECTIVA ABIERTO FIDUGOB",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2025-12-31T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "22",
+      "nombre_entidad": "Fiduciaria Bogotá S.A.",
+      "codigo_negocio": "22969",
+      "nombre_patrimonio": "FONDO DE INVERSION COLECTIVA ABIERTO SUMAR",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2025-12-31T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "22",
+      "nombre_entidad": "Fiduciaria Bogotá S.A.",
+      "codigo_negocio": "29495",
+      "nombre_patrimonio": "FONDO DE INVERSIÓN COLECTIVA ABIERTO CON PACTO DE PERMANENCIA ÓPTIMO",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2025-12-31T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "22",
+      "nombre_entidad": "Fiduciaria Bogotá S.A.",
+      "codigo_negocio": "29497",
+      "nombre_patrimonio": "FONDO DE INVERSIÓN COLECTIVA ABIERTO CON PACTO DE PERMANENCIA CUBRIR BALANCEADO INTERNACIONAL",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2025-12-31T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "22",
+      "nombre_entidad": "Fiduciaria Bogotá S.A.",
+      "codigo_negocio": "43502",
+      "nombre_patrimonio": "FONDO BURSÁTIL GLOBAL X COLOMBIA SELECT DE S&P",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2025-12-31T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "22",
+      "nombre_entidad": "Fiduciaria Bogotá S.A.",
+      "codigo_negocio": "54077",
+      "nombre_patrimonio": "FONDO DE INVERSIÓN COLECTIVA ABIERTO CON PACTO DE PERMANENCIA ES+",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2025-12-31T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "22",
+      "nombre_entidad": "Fiduciaria Bogotá S.A.",
+      "codigo_negocio": "70843",
+      "nombre_patrimonio": "FONDO DE INVERSIÓN COLECTIVA ABIERTO CON PACTO DE PERMANENCIA ALTARENTA",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2025-12-31T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "22",
+      "nombre_entidad": "Fiduciaria Bogotá S.A.",
+      "codigo_negocio": "118898",
+      "nombre_patrimonio": "FONDO BURSÁTIL GLOBAL X TES COLOMBIA COP GBI EM ID ETF",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2025-12-31T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "22",
+      "nombre_entidad": "Fiduciaria Bogotá S.A.",
+      "codigo_negocio": "125575",
+      "nombre_patrimonio": "FONDO DE INVERSIÓN COLECTIVA ABIERTO IMPULSO ALTA LIQUIDEZ",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2025-12-31T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "38",
+      "nombre_entidad": "Fiduciaria Central S.A. Sigla Fiducentral S.A.",
+      "codigo_negocio": "11714",
+      "nombre_patrimonio": "FONDO ABIERTO FIDUCIARIA CENTRAL",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "38",
+      "nombre_entidad": "Fiduciaria Central S.A. Sigla Fiducentral S.A.",
+      "codigo_negocio": "36570",
+      "nombre_patrimonio": "FONDO ABIERTO 1525 FIDUCENTRAL",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "38",
+      "nombre_entidad": "Fiduciaria Central S.A. Sigla Fiducentral S.A.",
+      "codigo_negocio": "73579",
+      "nombre_patrimonio": "FCP - VALOR FORESTAL - CAUCHO 01 (EN LIQUIDACIÓN)",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "38",
+      "nombre_entidad": "Fiduciaria Central S.A. Sigla Fiducentral S.A.",
+      "codigo_negocio": "73581",
+      "nombre_patrimonio": "FCP VALOR FORESTAL CAUCHO 2 (EN LIQUIDACIÓN)",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "38",
+      "nombre_entidad": "Fiduciaria Central S.A. Sigla Fiducentral S.A.",
+      "codigo_negocio": "73583",
+      "nombre_patrimonio": "FCP - VALOR FORESTAL - CAUCHO 03(EN LIQUIDACIÓN)",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "38",
+      "nombre_entidad": "Fiduciaria Central S.A. Sigla Fiducentral S.A.",
+      "codigo_negocio": "73585",
+      "nombre_patrimonio": "FCP - VALOR FORESTAL - CAUCHO 04 (EN LIQUIDACIÓN)",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "38",
+      "nombre_entidad": "Fiduciaria Central S.A. Sigla Fiducentral S.A.",
+      "codigo_negocio": "73586",
+      "nombre_patrimonio": "FCP - VALOR FORESTAL - CAUCHO 05(EN LIQUIDACIÓN)",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "38",
+      "nombre_entidad": "Fiduciaria Central S.A. Sigla Fiducentral S.A.",
+      "codigo_negocio": "73587",
+      "nombre_patrimonio": "FCP - VALOR FORESTAL - CAUCHO 06(EN LIQUIDACIÓN)",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "38",
+      "nombre_entidad": "Fiduciaria Central S.A. Sigla Fiducentral S.A.",
+      "codigo_negocio": "73588",
+      "nombre_patrimonio": "FCP VALOR FORESTAL CAUCHO 7 (EN LIQUIDACIÓN)",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "38",
+      "nombre_entidad": "Fiduciaria Central S.A. Sigla Fiducentral S.A.",
+      "codigo_negocio": "73589",
+      "nombre_patrimonio": "FCP VALOR FORESTAL CAUCHO 8 (EN LIQUIDACIÓN)",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "38",
+      "nombre_entidad": "Fiduciaria Central S.A. Sigla Fiducentral S.A.",
+      "codigo_negocio": "73590",
+      "nombre_patrimonio": "FCP - VALOR FORESTAL - CAUCHO 09 (EN LIQUIDACIÓN)",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "38",
+      "nombre_entidad": "Fiduciaria Central S.A. Sigla Fiducentral S.A.",
+      "codigo_negocio": "73591",
+      "nombre_patrimonio": "FCP - VALOR FORESTAL - CAUCHO 10 (EN LIQUIDACIÓN)",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "38",
+      "nombre_entidad": "Fiduciaria Central S.A. Sigla Fiducentral S.A.",
+      "codigo_negocio": "73592",
+      "nombre_patrimonio": "FCP VALOR FORESTAL CAUCHO 11 (EN LIQUIDACIÓN)",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "38",
+      "nombre_entidad": "Fiduciaria Central S.A. Sigla Fiducentral S.A.",
+      "codigo_negocio": "73593",
+      "nombre_patrimonio": "FCP VALOR FORESTAL CACAO 01 (EN LIQUIDACIÓN)",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "38",
+      "nombre_entidad": "Fiduciaria Central S.A. Sigla Fiducentral S.A.",
+      "codigo_negocio": "77640",
+      "nombre_patrimonio": "FCP - VALOR INMOBILIARIO - TERMINALES LOGÍSTICOS DE COLOMBIA - BOGOTA",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "38",
+      "nombre_entidad": "Fiduciaria Central S.A. Sigla Fiducentral S.A.",
+      "codigo_negocio": "125474",
+      "nombre_patrimonio": "FONDO AXIOS",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "62",
+      "nombre_entidad": "Fiduciaria Coomeva S.A.",
+      "codigo_negocio": "71197",
+      "nombre_patrimonio": "FONDO DE INVERSIÓN COLECTIVA ABIERTO FIC AVANZAR VISTA",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "62",
+      "nombre_entidad": "Fiduciaria Coomeva S.A.",
+      "codigo_negocio": "76989",
+      "nombre_patrimonio": "FONDO DE INVERSION COLECTIVA ABIERTO CON PACTO DE PERMANENCIA AVANZAR 30 DIAS",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "62",
+      "nombre_entidad": "Fiduciaria Coomeva S.A.",
+      "codigo_negocio": "82379",
+      "nombre_patrimonio": "FIC ABIERTO CON PACTO DE PERMANENCIA AVANZAR 90 DIAS",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "25",
+      "nombre_entidad": "Fiduciaria Davibank",
+      "codigo_negocio": "11627",
+      "nombre_patrimonio": "FONDO DE INVERSION COLECTIVA ABIERTO RENDIR",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "25",
+      "nombre_entidad": "Fiduciaria Davibank",
+      "codigo_negocio": "17653",
+      "nombre_patrimonio": "FONDO DE INVERSION COLECTIVA ABIERTO 1525",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "25",
+      "nombre_entidad": "Fiduciaria Davibank",
+      "codigo_negocio": "75122",
+      "nombre_patrimonio": "COMPARTIMENTO A",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-10-19T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "25",
+      "nombre_entidad": "Fiduciaria Davibank",
+      "codigo_negocio": "115726",
+      "nombre_patrimonio": "FONDO DE INVERSIÓN COLECTIVA ABIERTO CON PACTO DE PERMANENCIA SCOTIA PORTAFOLIO GLOBAL MÁS CONSERVA",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "25",
+      "nombre_entidad": "Fiduciaria Davibank",
+      "codigo_negocio": "115734",
+      "nombre_patrimonio": "FONDO DE INVERSIÓN COLECTIVA ABIERTO CON PACTO DE PERMANENCIA SCOTIA DEUDA PÚBLICA COLOMBIA",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "25",
+      "nombre_entidad": "Fiduciaria Davibank",
+      "codigo_negocio": "115735",
+      "nombre_patrimonio": "FONDO DE INVERSIÓN COLECTIVA ABIERTO CON PACTO DE PERMANENCIA SCOTIA PORTAFOLIO GLOBAL CONSERVADOR",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "25",
+      "nombre_entidad": "Fiduciaria Davibank",
+      "codigo_negocio": "115736",
+      "nombre_patrimonio": "FONDO DE INVERSIÓN COLECTIVA ABIERTO CON PACTO DE PERMANENCIA SCOTIA PORTAFOLIO GLOBAL MODERADO",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "25",
+      "nombre_entidad": "Fiduciaria Davibank",
+      "codigo_negocio": "115738",
+      "nombre_patrimonio": "FONDO DE INVERSIÓN COLECTIVA ABIERTO CON PACTO DE PERMANENCIA SCOTIA PORTAFOLIO GLOBAL CRECIMIENTO",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "25",
+      "nombre_entidad": "Fiduciaria Davibank",
+      "codigo_negocio": "115741",
+      "nombre_patrimonio": "FONDO DE INVERSIÓN COLECTIVA ABIERTO CON PACTO DE PERMANENCIA SCOTIA PORTAFOLIO GLOBAL MÁS CRECIMIE",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "42",
+      "nombre_entidad": "Fiduciaria Davivienda S.A. Pudiendo Utilizar La Sigla \"Fidudavivienda S.A.\"",
+      "codigo_negocio": "9792",
+      "nombre_patrimonio": "FONDO DE INVERSION COLECTIVA DAVIPLUS RENTA FIJA PESOS",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "42",
+      "nombre_entidad": "Fiduciaria Davivienda S.A. Pudiendo Utilizar La Sigla \"Fidudavivienda S.A.\"",
+      "codigo_negocio": "10025",
+      "nombre_patrimonio": "FONDO DE INVERSION COLECTIVA CONSOLIDAR",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "42",
+      "nombre_entidad": "Fiduciaria Davivienda S.A. Pudiendo Utilizar La Sigla \"Fidudavivienda S.A.\"",
+      "codigo_negocio": "10026",
+      "nombre_patrimonio": "FONDO DE INVERSION COLECTIVA SUPERIOR",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "42",
+      "nombre_entidad": "Fiduciaria Davivienda S.A. Pudiendo Utilizar La Sigla \"Fidudavivienda S.A.\"",
+      "codigo_negocio": "32814",
+      "nombre_patrimonio": "FONDO DE INVERSION COLECTIVA CCA RENTALIQUIDA FIDUCAFE",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "42",
+      "nombre_entidad": "Fiduciaria Davivienda S.A. Pudiendo Utilizar La Sigla \"Fidudavivienda S.A.\"",
+      "codigo_negocio": "65875",
+      "nombre_patrimonio": "FIC FONDO DE SEGURIDAD BOLIVAR",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "21",
+      "nombre_entidad": "Fiduciaria De Occidente S.A. - Fiduoccidente S.A.",
+      "codigo_negocio": "9438",
+      "nombre_patrimonio": "FONDO DE INVERSIÓN COLECTIVA ABIERTO SIN PACTO DE PERMANENCIA OCCIRENTA",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2025-12-31T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "21",
+      "nombre_entidad": "Fiduciaria De Occidente S.A. - Fiduoccidente S.A.",
+      "codigo_negocio": "9448",
+      "nombre_patrimonio": "FONDO DE INVERSIÓN COLECTIVA ABIERTO SIN PACTO DE PERMANENCIA AVANZA RENTA FIJA",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2025-12-31T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "21",
+      "nombre_entidad": "Fiduciaria De Occidente S.A. - Fiduoccidente S.A.",
+      "codigo_negocio": "9452",
+      "nombre_patrimonio": "FONDO DE INVERSIÓN COLECTIVA ABIERTO CON PACTO DE PERMANENCIA META CRECIMIENTO",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2025-12-31T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "21",
+      "nombre_entidad": "Fiduciaria De Occidente S.A. - Fiduoccidente S.A.",
+      "codigo_negocio": "9453",
+      "nombre_patrimonio": "FONDO DE INVERSIÓN COLECTIVA ABIERTO SIN PACTO DE PERMANENCIA OCCITESOROS",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2025-12-31T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "21",
+      "nombre_entidad": "Fiduciaria De Occidente S.A. - Fiduoccidente S.A.",
+      "codigo_negocio": "51218",
+      "nombre_patrimonio": "COMPARTIMENTO INMOBILIARIO TRIPLE A",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2025-12-31T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "21",
+      "nombre_entidad": "Fiduciaria De Occidente S.A. - Fiduoccidente S.A.",
+      "codigo_negocio": "51325",
+      "nombre_patrimonio": "FONDO NAZCA INVESTMENT",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2025-12-31T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "21",
+      "nombre_entidad": "Fiduciaria De Occidente S.A. - Fiduoccidente S.A.",
+      "codigo_negocio": "58750",
+      "nombre_patrimonio": "FONDO DE INVERSION COLECTIVA CERRADA OCCIDECOL",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2025-12-31T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "21",
+      "nombre_entidad": "Fiduciaria De Occidente S.A. - Fiduoccidente S.A.",
+      "codigo_negocio": "66532",
+      "nombre_patrimonio": "COMPARTIMENTO INMUEBLES I",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2025-12-31T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "21",
+      "nombre_entidad": "Fiduciaria De Occidente S.A. - Fiduoccidente S.A.",
+      "codigo_negocio": "67598",
+      "nombre_patrimonio": "FONDO DE CAPITAL AGROEMPRESAS COLOMBIA DE SEAF",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2025-12-31T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "21",
+      "nombre_entidad": "Fiduciaria De Occidente S.A. - Fiduoccidente S.A.",
+      "codigo_negocio": "72409",
+      "nombre_patrimonio": "FONDO DE INVERSION COLECTIVA CERRADO ACCICOLF VANGUARDIA ACCIONES ORDINARIAS",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2025-12-31T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "21",
+      "nombre_entidad": "Fiduciaria De Occidente S.A. - Fiduoccidente S.A.",
+      "codigo_negocio": "73963",
+      "nombre_patrimonio": "FONDO DE INVERSION COLECTIVA ABIERTO CON PACTO DE PERMANENCIA RENTA FIJA DINAMICA",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2025-12-31T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "21",
+      "nombre_entidad": "Fiduciaria De Occidente S.A. - Fiduoccidente S.A.",
+      "codigo_negocio": "80042",
+      "nombre_patrimonio": "FONDO DE CAPITAL NEXUS INMOBILIARIO - COMPARTIMENTO INMUEBLES BANCO DE BOGOTÁ",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2025-12-31T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "21",
+      "nombre_entidad": "Fiduciaria De Occidente S.A. - Fiduoccidente S.A.",
+      "codigo_negocio": "81087",
+      "nombre_patrimonio": "FCP NEXUS COMP INMUEBLES BANCO POPULAR",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2025-12-31T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "21",
+      "nombre_entidad": "Fiduciaria De Occidente S.A. - Fiduoccidente S.A.",
+      "codigo_negocio": "81088",
+      "nombre_patrimonio": "FCP NEXUS COMP INMUEBLES ALPOPULAR",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2025-12-31T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "21",
+      "nombre_entidad": "Fiduciaria De Occidente S.A. - Fiduoccidente S.A.",
+      "codigo_negocio": "81931",
+      "nombre_patrimonio": "FCP COLOMBIAN INFRASTRUCTURE EQUITY FUND - CIEF",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2025-12-31T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "21",
+      "nombre_entidad": "Fiduciaria De Occidente S.A. - Fiduoccidente S.A.",
+      "codigo_negocio": "90300",
+      "nombre_patrimonio": "FONDO DE INVERSION COLECTIVA ABIERTO CON PACTO DE PERMANENCIA META PLANEADA",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2025-12-31T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "21",
+      "nombre_entidad": "Fiduciaria De Occidente S.A. - Fiduoccidente S.A.",
+      "codigo_negocio": "90303",
+      "nombre_patrimonio": "FONDO DE INVERSION COLECTIVA ABIERTO CON PACTO DE PERMANENCIA META DECIDIDA",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2025-12-31T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "21",
+      "nombre_entidad": "Fiduciaria De Occidente S.A. - Fiduoccidente S.A.",
+      "codigo_negocio": "91000",
+      "nombre_patrimonio": "FCP NEXUS COMP INMUEBLES OCCIDENTE",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2025-12-31T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "21",
+      "nombre_entidad": "Fiduciaria De Occidente S.A. - Fiduoccidente S.A.",
+      "codigo_negocio": "93761",
+      "nombre_patrimonio": "FONDO DE INVERSION COLECTIVA ABIERTO SIN PACTO DE PERMANENCIA RENTA FIJA RECURRENTE",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2025-12-31T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "21",
+      "nombre_entidad": "Fiduciaria De Occidente S.A. - Fiduoccidente S.A.",
+      "codigo_negocio": "95234",
+      "nombre_patrimonio": "FONDO DE INVERSION COLECTIVA INMOBILIARIO RENTA MAS",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2025-12-31T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "21",
+      "nombre_entidad": "Fiduciaria De Occidente S.A. - Fiduoccidente S.A.",
+      "codigo_negocio": "96710",
+      "nombre_patrimonio": "FCP NEXUS COMP NEXUS DESARROLLOS INMOBILIARIOS II",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2025-12-31T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "21",
+      "nombre_entidad": "Fiduciaria De Occidente S.A. - Fiduoccidente S.A.",
+      "codigo_negocio": "103946",
+      "nombre_patrimonio": "FCP MAS EQUITY FUND III COLOMBIA",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2025-12-31T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "21",
+      "nombre_entidad": "Fiduciaria De Occidente S.A. - Fiduoccidente S.A.",
+      "codigo_negocio": "105749",
+      "nombre_patrimonio": "FCP MCL I",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2025-12-31T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "21",
+      "nombre_entidad": "Fiduciaria De Occidente S.A. - Fiduoccidente S.A.",
+      "codigo_negocio": "105750",
+      "nombre_patrimonio": "FCP MCL II",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2025-12-31T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "21",
+      "nombre_entidad": "Fiduciaria De Occidente S.A. - Fiduoccidente S.A.",
+      "codigo_negocio": "105751",
+      "nombre_patrimonio": "FCP MCL III",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2025-12-31T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "21",
+      "nombre_entidad": "Fiduciaria De Occidente S.A. - Fiduoccidente S.A.",
+      "codigo_negocio": "105752",
+      "nombre_patrimonio": "FCP MCL IV",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2025-12-31T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "21",
+      "nombre_entidad": "Fiduciaria De Occidente S.A. - Fiduoccidente S.A.",
+      "codigo_negocio": "109469",
+      "nombre_patrimonio": "FONDO DE CAPITAL PRIVADO IMPACTA",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2025-12-31T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "21",
+      "nombre_entidad": "Fiduciaria De Occidente S.A. - Fiduoccidente S.A.",
+      "codigo_negocio": "109806",
+      "nombre_patrimonio": "FCP NEXUS - COMPARTIMENTO INMUEBLES AV VILLAS - CORFICOLOMBIANA",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2025-12-31T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "21",
+      "nombre_entidad": "Fiduciaria De Occidente S.A. - Fiduoccidente S.A.",
+      "codigo_negocio": "110489",
+      "nombre_patrimonio": "FCP NEXUS - COMPARTIMENTO INMUEBLES ALMAVIVA",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2025-12-31T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "21",
+      "nombre_entidad": "Fiduciaria De Occidente S.A. - Fiduoccidente S.A.",
+      "codigo_negocio": "110614",
+      "nombre_patrimonio": "FCP EWA II - COMPARTIMENTO 1",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2025-12-31T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "21",
+      "nombre_entidad": "Fiduciaria De Occidente S.A. - Fiduoccidente S.A.",
+      "codigo_negocio": "110618",
+      "nombre_patrimonio": "FCP EWA II - COMPARTIMENTO ESPECIAL",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2025-12-31T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "21",
+      "nombre_entidad": "Fiduciaria De Occidente S.A. - Fiduoccidente S.A.",
+      "codigo_negocio": "120941",
+      "nombre_patrimonio": "FCP COLOMBIAN INFRASTRUCTURE EQUITY FUND B (CIEF B)",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2025-12-31T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "21",
+      "nombre_entidad": "Fiduciaria De Occidente S.A. - Fiduoccidente S.A.",
+      "codigo_negocio": "121573",
+      "nombre_patrimonio": "FONDO DE INVERSIÓN COLECTIVA SIN PACTO DE PERMANENCIA INVERTIR+",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2025-12-31T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "21",
+      "nombre_entidad": "Fiduciaria De Occidente S.A. - Fiduoccidente S.A.",
+      "codigo_negocio": "122138",
+      "nombre_patrimonio": "COMPARTIMENTO INVERLINK ALTERNATIVOS I",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2025-12-31T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "21",
+      "nombre_entidad": "Fiduciaria De Occidente S.A. - Fiduoccidente S.A.",
+      "codigo_negocio": "124170",
+      "nombre_patrimonio": "COMPARTIMENTO INVERLINK ALTERNATIVOS IV",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2025-12-31T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "21",
+      "nombre_entidad": "Fiduciaria De Occidente S.A. - Fiduoccidente S.A.",
+      "codigo_negocio": "126362",
+      "nombre_patrimonio": "FCP NEXUS - COMPORTAMIENTO INMUEBLES ESTELAR",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2025-12-31T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "21",
+      "nombre_entidad": "Fiduciaria De Occidente S.A. - Fiduoccidente S.A.",
+      "codigo_negocio": "127936",
+      "nombre_patrimonio": "COMPARTIMENTO INVERLINK ALTERNATIVOS FINESA",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2025-12-31T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "12",
+      "nombre_entidad": "Fiduciaria La Previsora S.A. Sigla Fiduprevisora S.A.",
+      "codigo_negocio": "11403",
+      "nombre_patrimonio": "CARTERA COLECTIVA ABIERTA CON PACTO DE PERMANENCIA EFECTIVO A PLAZOS - CARTERA CON COMPARTIMENTOS",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "12",
+      "nombre_entidad": "Fiduciaria La Previsora S.A. Sigla Fiduprevisora S.A.",
+      "codigo_negocio": "11407",
+      "nombre_patrimonio": "CARTERA COLECTIVA ABIERTA DE ALTA LIQUIDEZ",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "12",
+      "nombre_entidad": "Fiduciaria La Previsora S.A. Sigla Fiduprevisora S.A.",
+      "codigo_negocio": "11427",
+      "nombre_patrimonio": "CARTERA COLECTIVA ABIERTA EFECTIVO A LA VISTA",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "12",
+      "nombre_entidad": "Fiduciaria La Previsora S.A. Sigla Fiduprevisora S.A.",
+      "codigo_negocio": "122272",
+      "nombre_patrimonio": "FONDO DE INVERSIÓN COLECTIVA FIDUPREVISORA SOSTENIBLE",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "18",
+      "nombre_entidad": "Fiduciaria Popular S.A. - Fiduciar S.A.",
+      "codigo_negocio": "11286",
+      "nombre_patrimonio": "FONDO DE INVERSIÓN COLECTIVA ABIERTO RENTAR",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2025-12-31T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "18",
+      "nombre_entidad": "Fiduciaria Popular S.A. - Fiduciar S.A.",
+      "codigo_negocio": "11356",
+      "nombre_patrimonio": "FONDO DE INVERSIÓN COLECTIVA ABIERTO FIDULIQUIDEZ",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2025-12-31T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "18",
+      "nombre_entidad": "Fiduciaria Popular S.A. - Fiduciar S.A.",
+      "codigo_negocio": "31508",
+      "nombre_patrimonio": "FONDO DE INVERSION COLECTIVA ABIERTO RENTAR 30",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2025-12-31T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "58",
+      "nombre_entidad": "Fiduciaria Sura S.A.",
+      "codigo_negocio": "53962",
+      "nombre_patrimonio": "FONDO DE INVERSION COLECTA ABIERTO CON PACTO DE PERMANENCIA SURA MULTIESTRATEGIA CREDITO COLOMBIA",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-29T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "58",
+      "nombre_entidad": "Fiduciaria Sura S.A.",
+      "codigo_negocio": "53970",
+      "nombre_patrimonio": "FONDO DE INVERSION COLECTIVA CERRADO SURA CREDITO PRIVADO COLOMBIA",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-29T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "58",
+      "nombre_entidad": "Fiduciaria Sura S.A.",
+      "codigo_negocio": "101471",
+      "nombre_patrimonio": "FIC SURA RENTA FIJA COLOMBIA",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-29T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "58",
+      "nombre_entidad": "Fiduciaria Sura S.A.",
+      "codigo_negocio": "106749",
+      "nombre_patrimonio": "FIC SURA CREDITO PRIVADO III",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-29T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "58",
+      "nombre_entidad": "Fiduciaria Sura S.A.",
+      "codigo_negocio": "108529",
+      "nombre_patrimonio": "FIC SURA ULTRACASH COLOMBIA",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-29T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "58",
+      "nombre_entidad": "Fiduciaria Sura S.A.",
+      "codigo_negocio": "117765",
+      "nombre_patrimonio": "FIC SURA CREDITO PRIVADO II",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-29T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "58",
+      "nombre_entidad": "Fiduciaria Sura S.A.",
+      "codigo_negocio": "121380",
+      "nombre_patrimonio": "FONDO DE INVERSION COLECTIVA CREDITO PRIVADO IV",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-29T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "58",
+      "nombre_entidad": "Fiduciaria Sura S.A.",
+      "codigo_negocio": "124437",
+      "nombre_patrimonio": "FONDO DE INVERSION COLECTIVA CERRADO DENOMINADO SURA CREDITO PRIVADO V",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-29T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "58",
+      "nombre_entidad": "Fiduciaria Sura S.A.",
+      "codigo_negocio": "135048",
+      "nombre_patrimonio": "FONDO DE INVERSION COLECTIVA CERRADO (FIC) SURA RENTA FIJA LOCAL",
+      "desde": "2026-05-22T00:00:00.000",
+      "hasta": "2026-12-29T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "58",
+      "nombre_entidad": "Fiduciaria Sura S.A.",
+      "codigo_negocio": "136429",
+      "nombre_patrimonio": "FONDO DE INVERSION COLECTIVA CERRADO SURA DEUDA ESTRUCTURADA COLOMBIA",
+      "desde": "2026-09-28T00:00:00.000",
+      "hasta": "2026-12-29T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "58",
+      "nombre_entidad": "Fiduciaria Sura S.A.",
+      "codigo_negocio": "136463",
+      "nombre_patrimonio": "FONDO DE INVERSION COLECTIVA CERRADO SURA CRÉDITO PRIVADO VI",
+      "desde": "2026-07-22T00:00:00.000",
+      "hasta": "2026-12-29T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "40",
+      "nombre_entidad": "Fiducoldex",
+      "codigo_negocio": "11149",
+      "nombre_patrimonio": "FONDO DE INVERSIÓN COLECTIVA FIDUCOLDEX",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-28T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "40",
+      "nombre_entidad": "Fiducoldex",
+      "codigo_negocio": "62633",
+      "nombre_patrimonio": "FIDUCOLDEX CAPITAL INTELIGENTE FONDO DE INVERSION COLECTIVA",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-28T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "40",
+      "nombre_entidad": "Fiducoldex",
+      "codigo_negocio": "86956",
+      "nombre_patrimonio": "FONDO CAPITAL PRIVADO BANCOLDEX - CAPITAL PARA EMPRENDER",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-28T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "40",
+      "nombre_entidad": "Fiducoldex",
+      "codigo_negocio": "100352",
+      "nombre_patrimonio": "COMPARTIMENTO BANCOLDEX CAPITAL",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-28T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "40",
+      "nombre_entidad": "Fiducoldex",
+      "codigo_negocio": "122552",
+      "nombre_patrimonio": "FCP BANCOLDEX CAPITAL FDF II COMPARTIMENTO MICRO VC",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-28T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "40",
+      "nombre_entidad": "Fiducoldex",
+      "codigo_negocio": "124209",
+      "nombre_patrimonio": "FIDUCOLDEX OBJETIVO FONDO DE INVERSIÓN COLECTIVA",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-28T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "40",
+      "nombre_entidad": "Fiducoldex",
+      "codigo_negocio": "124259",
+      "nombre_patrimonio": "FCP BANCOLDEX CAPITAL FDF II COMPARTIMENTO IMPULSO TERRITORIAL",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-28T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "40",
+      "nombre_entidad": "Fiducoldex",
+      "codigo_negocio": "138778",
+      "nombre_patrimonio": "FONDO DE CAPITAL PRIVADO DIANTHUS+ COMPARTIMENTO II",
+      "desde": "2026-12-28T00:00:00.000",
+      "hasta": "2026-12-28T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "88",
+      "nombre_entidad": "Itaú Comisionista De Bolsa",
+      "codigo_negocio": "119133",
+      "nombre_patrimonio": "FONDO DE INVERSION COLECTIVA ABIERTO ITAU MONEY MARKET",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "88",
+      "nombre_entidad": "Itaú Comisionista De Bolsa",
+      "codigo_negocio": "119143",
+      "nombre_patrimonio": "FONDO DE INVERSION COLECTIVA ABIERTO ITAU MEDIANO PLAZO",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "88",
+      "nombre_entidad": "Itaú Comisionista De Bolsa",
+      "codigo_negocio": "119144",
+      "nombre_patrimonio": "FONDO DE INVERSION COLECTIVA ABIERTO ITAU CORTO PLAZO",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "88",
+      "nombre_entidad": "Itaú Comisionista De Bolsa",
+      "codigo_negocio": "119158",
+      "nombre_patrimonio": "FONDO DE INVERSION COLECTIVA ABIERTO ITAU ACCIONES COLOMBIA",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "88",
+      "nombre_entidad": "Itaú Comisionista De Bolsa",
+      "codigo_negocio": "119160",
+      "nombre_patrimonio": "FONDO DE INVERSION COLECTIVA ITAÚ DOLAR RENTA FIJA",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "88",
+      "nombre_entidad": "Itaú Comisionista De Bolsa",
+      "codigo_negocio": "119170",
+      "nombre_patrimonio": "ITAÚ LATIN AMERICAN CORPORATE CREDIT",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "97",
+      "nombre_entidad": "Larrain Vial Colombia S.A. Comisionista De Bolsa",
+      "codigo_negocio": "72413",
+      "nombre_patrimonio": "FONDO DE CAPITAL PRIVADO FONDO PLENTIA INVERSIONES",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-29T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "97",
+      "nombre_entidad": "Larrain Vial Colombia S.A. Comisionista De Bolsa",
+      "codigo_negocio": "74094",
+      "nombre_patrimonio": "FONDO DE CAPITAL PRIVADO INMOBILIARIO POR COMPARTIMENTOS AZUR, COMPARTIMENTO BLOCPORT",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-29T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "97",
+      "nombre_entidad": "Larrain Vial Colombia S.A. Comisionista De Bolsa",
+      "codigo_negocio": "80665",
+      "nombre_patrimonio": "FONDO DE CAPITAL PRIVADO INMOBILIARIO POR COMPARTIMIENTOS AZUR - COMPARTIMIENTO NUEVA VISTA",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-29T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "97",
+      "nombre_entidad": "Larrain Vial Colombia S.A. Comisionista De Bolsa",
+      "codigo_negocio": "95589",
+      "nombre_patrimonio": "FONDO DE INVERSION COLECTIVA CERRADO ASHMORE ACCIONES COLOMBIA + LATAM",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-29T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "97",
+      "nombre_entidad": "Larrain Vial Colombia S.A. Comisionista De Bolsa",
+      "codigo_negocio": "96346",
+      "nombre_patrimonio": "FONDO DE CAPITAL PRIVADO PLENTIA INVERSIONES - COMPARTIMENTO II - INVERLOJA",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-29T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "97",
+      "nombre_entidad": "Larrain Vial Colombia S.A. Comisionista De Bolsa",
+      "codigo_negocio": "99187",
+      "nombre_patrimonio": "FONDO DE CAPITAL PRIVADO PLENTIA INVERSIONES - COMPARTIMENTO III RAIZ",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-29T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "97",
+      "nombre_entidad": "Larrain Vial Colombia S.A. Comisionista De Bolsa",
+      "codigo_negocio": "99377",
+      "nombre_patrimonio": "FONDO DE CAPITAL PRIVADO PLENTIA INVERSIONES COMPARTIMENTO IV ARGO",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-29T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "97",
+      "nombre_entidad": "Larrain Vial Colombia S.A. Comisionista De Bolsa",
+      "codigo_negocio": "99379",
+      "nombre_patrimonio": "FONDO DE CAPITAL PRIVADO PLENTIA INVERSIONES COMPARTIMENTO V PP3",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-29T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "97",
+      "nombre_entidad": "Larrain Vial Colombia S.A. Comisionista De Bolsa",
+      "codigo_negocio": "114822",
+      "nombre_patrimonio": "FONDO DE CAPITAL PRIVADO SMBC - LARRAINVIAL DEUDA - INFRAESTRUCTURA Y ENERGIA, COMPARTIMENTO I",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-29T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "97",
+      "nombre_entidad": "Larrain Vial Colombia S.A. Comisionista De Bolsa",
+      "codigo_negocio": "116555",
+      "nombre_patrimonio": "FONDO DE CAPITAL PRIVADO PLENTIA INVERSIONES COMPARTIMENTO VI PROARCO",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-29T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "97",
+      "nombre_entidad": "Larrain Vial Colombia S.A. Comisionista De Bolsa",
+      "codigo_negocio": "119918",
+      "nombre_patrimonio": "FONDO DE CAPITAL PRIVADO ACTIVA COLOMBIA 1 - COMPARTIMENTO UNO",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-29T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "97",
+      "nombre_entidad": "Larrain Vial Colombia S.A. Comisionista De Bolsa",
+      "codigo_negocio": "123329",
+      "nombre_patrimonio": "FONDO DE CAPITAL PRIVADO PLENTIA INVERSIONES COMPARTIMENTO VII BONDO",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-20T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "97",
+      "nombre_entidad": "Larrain Vial Colombia S.A. Comisionista De Bolsa",
+      "codigo_negocio": "126160",
+      "nombre_patrimonio": "FONDO DE CAPITAL PRIVADO AZUR COMPARTIMENTO M116",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-29T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "97",
+      "nombre_entidad": "Larrain Vial Colombia S.A. Comisionista De Bolsa",
+      "codigo_negocio": "126595",
+      "nombre_patrimonio": "FCP PLENTIA INVERSIONES - COMPARTIMENTO INTERNACIONAL COLPATRIA",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-29T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "97",
+      "nombre_entidad": "Larrain Vial Colombia S.A. Comisionista De Bolsa",
+      "codigo_negocio": "126597",
+      "nombre_patrimonio": "FCP PLENTIA INVERSIONES COMPARTIMIENTO INFRAESTRUCTURA COLPATRIA",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-29T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "97",
+      "nombre_entidad": "Larrain Vial Colombia S.A. Comisionista De Bolsa",
+      "codigo_negocio": "126650",
+      "nombre_patrimonio": "FONDO DE CAPITAL PRIVADO ABACUS III COMPARTIMENTO I IRIS",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-29T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "97",
+      "nombre_entidad": "Larrain Vial Colombia S.A. Comisionista De Bolsa",
+      "codigo_negocio": "128395",
+      "nombre_patrimonio": "FONDO DE CAPITAL PRIVADO UNIVERSA - COMPARTIMENTO I UNIVERSA",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-29T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "97",
+      "nombre_entidad": "Larrain Vial Colombia S.A. Comisionista De Bolsa",
+      "codigo_negocio": "136935",
+      "nombre_patrimonio": "FONDO DE CAPITAL PRIVADO PLENTIA INVERSIONES COMPARTIMENTO X SOMOLINOS",
+      "desde": "2026-07-30T00:00:00.000",
+      "hasta": "2026-12-29T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "97",
+      "nombre_entidad": "Larrain Vial Colombia S.A. Comisionista De Bolsa",
+      "codigo_negocio": "138141",
+      "nombre_patrimonio": "FONDO DE CAPITAL PRIVADO MERCANTIL COLPATRIA",
+      "desde": "2026-10-20T00:00:00.000",
+      "hasta": "2026-12-17T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "97",
+      "nombre_entidad": "Larrain Vial Colombia S.A. Comisionista De Bolsa",
+      "codigo_negocio": "138309",
+      "nombre_patrimonio": "FONDO DE INVERSION COLECTIVA CERRADO ASHMORE LATINO AMERICA COLOMBIA OBLIGATORIAS",
+      "desde": "2026-10-28T00:00:00.000",
+      "hasta": "2026-12-29T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "97",
+      "nombre_entidad": "Larrain Vial Colombia S.A. Comisionista De Bolsa",
+      "codigo_negocio": "138751",
+      "nombre_patrimonio": "FONDO DE INVERSIÓN COLECTIVA CERRADO ASHMORE ACCIONES BEST IDEAS COLOMBIA+LATAM",
+      "desde": "2026-11-26T00:00:00.000",
+      "hasta": "2026-12-29T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "97",
+      "nombre_entidad": "Larrain Vial Colombia S.A. Comisionista De Bolsa",
+      "codigo_negocio": "138980",
+      "nombre_patrimonio": "FONDO DE CAPITAL PRIVADO PLENTIA INVERSIONES - COMPARTIMENTO BBI COLOMBIA",
+      "desde": "2026-12-09T00:00:00.000",
+      "hasta": "2026-12-29T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "9",
+      "nombre_entidad": "Progresion Scb",
+      "codigo_negocio": "106809",
+      "nombre_patrimonio": "FONDO DE INVERSION COLECTIVA CERRADO PROGRESION RENTAMAS",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-29T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "9",
+      "nombre_entidad": "Progresion Scb",
+      "codigo_negocio": "106810",
+      "nombre_patrimonio": "FONDO DE INVERSIÓN COLECTIVA CERRADO PROGRESIÓN RENTAPLÚS",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-29T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "9",
+      "nombre_entidad": "Progresion Scb",
+      "codigo_negocio": "106811",
+      "nombre_patrimonio": "FONDO DE CAPITAL PRIVADO MEDICAL",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-29T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "9",
+      "nombre_entidad": "Progresion Scb",
+      "codigo_negocio": "106812",
+      "nombre_patrimonio": "FONDO DE CAPITAL PRIVADO PROGRESION INMOBILIARIO",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-29T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "9",
+      "nombre_entidad": "Progresion Scb",
+      "codigo_negocio": "106813",
+      "nombre_patrimonio": "FONDO DE INVERSIÓN COLECTIVA RENTA FIJA ABIERTO CON PACTO DE PERMANENCIA MEDIANO PLAZO",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-29T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "9",
+      "nombre_entidad": "Progresion Scb",
+      "codigo_negocio": "106814",
+      "nombre_patrimonio": "FCP POR COMPARTIMENTOS GESTIÓN INMOBILIARIA - COMPARTIMENTO RENTAR 2015",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-29T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "9",
+      "nombre_entidad": "Progresion Scb",
+      "codigo_negocio": "106816",
+      "nombre_patrimonio": "FONDO DE CAPITAL PRIVADO RENTA INMOBILIARIA",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-29T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "9",
+      "nombre_entidad": "Progresion Scb",
+      "codigo_negocio": "106817",
+      "nombre_patrimonio": "FONDO DE INVERSION COLECTIVA CERRADO INMOBILIARIO PROGRESION RENTAR II",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-29T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "9",
+      "nombre_entidad": "Progresion Scb",
+      "codigo_negocio": "106818",
+      "nombre_patrimonio": "FONDO DE CAPITAL PRIVADO PROGRESION PROFUTBOL",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-05-29T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "9",
+      "nombre_entidad": "Progresion Scb",
+      "codigo_negocio": "106820",
+      "nombre_patrimonio": "FONDO DE CAPITAL PRIVADO RED HOSPITALARIA COLOMBIA",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-29T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "9",
+      "nombre_entidad": "Progresion Scb",
+      "codigo_negocio": "108402",
+      "nombre_patrimonio": "FONDO DE CAPITAL PRIVADO VALOR INMOBILIARIO COMPLEJO LOGISTICO DEL CARIBE",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-29T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "9",
+      "nombre_entidad": "Progresion Scb",
+      "codigo_negocio": "112099",
+      "nombre_patrimonio": "FONDO DE CAPITAL PRIVADO POR COMPARTIMENTOS AVANTI",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-29T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "9",
+      "nombre_entidad": "Progresion Scb",
+      "codigo_negocio": "121639",
+      "nombre_patrimonio": "FONDO DE INVERSION COLECTIVA CERRADO CREDIT OPPORTUNITIES FUND FACTURAS",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-08-01T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "9",
+      "nombre_entidad": "Progresion Scb",
+      "codigo_negocio": "121640",
+      "nombre_patrimonio": "FONDO DE INVERSION COLECTIVA CERRADO CREDIT OPPORTUNITIES FUND TITULOS VALORES",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-29T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "9",
+      "nombre_entidad": "Progresion Scb",
+      "codigo_negocio": "121641",
+      "nombre_patrimonio": "FONDO DE INVERSION COLECTIVA CERRADO RENTA CREDITO",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-08-01T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "9",
+      "nombre_entidad": "Progresion Scb",
+      "codigo_negocio": "121642",
+      "nombre_patrimonio": "FONDO DE INVERSION COLECTIVA ABIERTO GLOBAL VISTA",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-29T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "9",
+      "nombre_entidad": "Progresion Scb",
+      "codigo_negocio": "121643",
+      "nombre_patrimonio": "FONDO DE INVERSION COLECTIVA ABIERTO CON PACTO DE PERMANENCIA ACCIONES",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-29T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "9",
+      "nombre_entidad": "Progresion Scb",
+      "codigo_negocio": "121644",
+      "nombre_patrimonio": "FONDO DE CAPITAL PRIVADO POR COMPARTIMENTOS PLATAFORM - COMPARTIMENTO UNO PLATAFORM EQUITY",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-29T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "9",
+      "nombre_entidad": "Progresion Scb",
+      "codigo_negocio": "121646",
+      "nombre_patrimonio": "CARTERA COLECTIVA ESCALONADA INTERBOLSA CREDIT",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-29T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "9",
+      "nombre_entidad": "Progresion Scb",
+      "codigo_negocio": "121647",
+      "nombre_patrimonio": "CARTERA COLECTIVA ESCALONADA INTERBOLSA FACTORING",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-29T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "9",
+      "nombre_entidad": "Progresion Scb",
+      "codigo_negocio": "121648",
+      "nombre_patrimonio": "FONDO DE CAPITAL PRIVADO TAURUS CAPITAL COMPARTIMENTO UNO",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-29T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "9",
+      "nombre_entidad": "Progresion Scb",
+      "codigo_negocio": "121649",
+      "nombre_patrimonio": "FONDO DE CAPITAL PRIVADO TAURUS CAPITAL COMPARTIMENTO DOS",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-29T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "9",
+      "nombre_entidad": "Progresion Scb",
+      "codigo_negocio": "121739",
+      "nombre_patrimonio": "FONDO DE CAPITAL PRIVADO DISTRESSED ASSENT INVESMENT FCP DAI",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-29T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "9",
+      "nombre_entidad": "Progresion Scb",
+      "codigo_negocio": "124693",
+      "nombre_patrimonio": "FONDO DE CAPITAL PRIVADO POR COMPARTIMENTOS NEGOCIOS DIGITALES",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2025-12-31T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "9",
+      "nombre_entidad": "Progresion Scb",
+      "codigo_negocio": "124699",
+      "nombre_patrimonio": "FCP POR COMPARTIMENTOS NEGOCIOS DIGITALES - COMPARTIMENTO TRAVEL TECH VENTURES",
+      "desde": "2026-01-01T00:00:00.000",
+      "hasta": "2026-12-29T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "9",
+      "nombre_entidad": "Progresion Scb",
+      "codigo_negocio": "127166",
+      "nombre_patrimonio": "FCP POR COMPARTIMENTOS GESTIÓN INMOBILIARIA - COMPARTIMENTO 2 DESARROLLO URBANO",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-29T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "9",
+      "nombre_entidad": "Progresion Scb",
+      "codigo_negocio": "127709",
+      "nombre_patrimonio": "FCP POR COMPARTIMENTOS GESTIÓN INMOBILIARIA - COMPARTIMENTO 3 DESARROLLO INMOBILIARIO",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-29T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "9",
+      "nombre_entidad": "Progresion Scb",
+      "codigo_negocio": "127711",
+      "nombre_patrimonio": "FCP POR COMPARTIMENTOS GESTIÓN INMOBILIARIA - COMPARTIMENTO 4 PROYECCION ESTRATEGICA",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-29T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "9",
+      "nombre_entidad": "Progresion Scb",
+      "codigo_negocio": "128110",
+      "nombre_patrimonio": "FCP POR COMPARTIMENTOS GESTIÓN INMOBILIARIA - COMPARTIMENTO VITALIA CAPITAL",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-29T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "9",
+      "nombre_entidad": "Progresion Scb",
+      "codigo_negocio": "133558",
+      "nombre_patrimonio": "FCP POR COMPARTIMENTOS GESTIÓN INMOBILIARIA - COMPARTIMENTO 7 CAPITAL INMOBILIARIO",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-29T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "9",
+      "nombre_entidad": "Progresion Scb",
+      "codigo_negocio": "133669",
+      "nombre_patrimonio": "FCP POR COMPARTIMENTOS GESTION INMOBILIARIA - COMPARTIMENTO 6 CRECIMIENTO URBANO",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-29T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "9",
+      "nombre_entidad": "Progresion Scb",
+      "codigo_negocio": "134617",
+      "nombre_patrimonio": "COMPARTIMENTO 9 CONSOLIDACIÓN URBANÍSTICA",
+      "desde": "2026-02-26T00:00:00.000",
+      "hasta": "2026-12-29T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "9",
+      "nombre_entidad": "Progresion Scb",
+      "codigo_negocio": "134619",
+      "nombre_patrimonio": "COMPARTIMENTO 10 VIVIENDA URBANÍSTICA ESPECIALIZADA",
+      "desde": "2026-02-26T00:00:00.000",
+      "hasta": "2026-12-29T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "63",
+      "nombre_entidad": "Renta4g Fiduciaria",
+      "codigo_negocio": "72485",
+      "nombre_patrimonio": "FONDO DE INVERSION COLECTIVA RENTA 4 GLOBAL VISTA",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "63",
+      "nombre_entidad": "Renta4g Fiduciaria",
+      "codigo_negocio": "85172",
+      "nombre_patrimonio": "FONDO DE CAPITAL PRIVADO AQUA COMPARTIMENTO TRES AQUA III",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "63",
+      "nombre_entidad": "Renta4g Fiduciaria",
+      "codigo_negocio": "102634",
+      "nombre_patrimonio": "FONDO DE CAPITAL PRIVADO AQUA COMPARTIMENTO SEIS AQUA VI",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "63",
+      "nombre_entidad": "Renta4g Fiduciaria",
+      "codigo_negocio": "120381",
+      "nombre_patrimonio": "FONDO DE CAPITAL PRIVADO AQUA COMPARTIMENTO SIETE AQUA VII",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "63",
+      "nombre_entidad": "Renta4g Fiduciaria",
+      "codigo_negocio": "123702",
+      "nombre_patrimonio": "FONDO DE CAPITAL PRIVADO AQUA COMPARTIMENTO OCHO AQUA VIII",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-01-15T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "63",
+      "nombre_entidad": "Renta4g Fiduciaria",
+      "codigo_negocio": "124442",
+      "nombre_patrimonio": "FONDO DE CAPITAL PRIVADO AQUA COMPARTIMENTO NUEVE AQUA IX",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "63",
+      "nombre_entidad": "Renta4g Fiduciaria",
+      "codigo_negocio": "135865",
+      "nombre_patrimonio": "FONDO DE CAPITAL PRIVADO AQUA COMPARTIMENTO DIEZ AQUA X",
+      "desde": "2026-05-21T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "63",
+      "nombre_entidad": "Renta4g Fiduciaria",
+      "codigo_negocio": "138782",
+      "nombre_patrimonio": "FIC RENTA4 GLOBAL VISTA CORTO PLAZO",
+      "desde": "2026-11-27T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "34",
+      "nombre_entidad": "Servitrust Gnb Sudameris S.A.",
+      "codigo_negocio": "10440",
+      "nombre_patrimonio": "FONDO DE INVERSION ABIERTO CASH",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "34",
+      "nombre_entidad": "Servitrust Gnb Sudameris S.A.",
+      "codigo_negocio": "58134",
+      "nombre_patrimonio": "FONDO DE INVERSION COLECTIVA FONDO GNB ABIERTO",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "34",
+      "nombre_entidad": "Servitrust Gnb Sudameris S.A.",
+      "codigo_negocio": "88966",
+      "nombre_patrimonio": "FONDO DE CAPITAL PRIVADO INMOBILIARIO SERVITRUST GNB SUDAMERIS",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "91",
+      "nombre_entidad": "Servivalores Gnb Sudameris S.A. Comisionista De Bolsa. Antes Sumavalores",
+      "codigo_negocio": "60275",
+      "nombre_patrimonio": "FONDO DE INVERSION COLECTIVA ABIERTO RENTAVAL",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "91",
+      "nombre_entidad": "Servivalores Gnb Sudameris S.A. Comisionista De Bolsa. Antes Sumavalores",
+      "codigo_negocio": "77191",
+      "nombre_patrimonio": "FONDO DE CAPITAL PRIVADO INMOBILIARIO SERVIVALORES GNB SUDAMERIS",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "91",
+      "nombre_entidad": "Servivalores Gnb Sudameris S.A. Comisionista De Bolsa. Antes Sumavalores",
+      "codigo_negocio": "125491",
+      "nombre_patrimonio": "COMPARTIMENTO PANAMÁ DEL FONDO DE CAPITAL PRIVADO INMOBILIARIO SERVIVALORES GNB SUDAMERIS",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "91",
+      "nombre_entidad": "Servivalores Gnb Sudameris S.A. Comisionista De Bolsa. Antes Sumavalores",
+      "codigo_negocio": "136542",
+      "nombre_patrimonio": "FCP FONDO INMOBILIARIO ESPERANZA",
+      "desde": "2026-07-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "7",
+      "nombre_entidad": "Skandia Fiduciaria S.A.",
+      "codigo_negocio": "51953",
+      "nombre_patrimonio": "FONDO DE INVERSIÓN COLECTIVA SKANDIA EFECTIVO",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-29T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "7",
+      "nombre_entidad": "Skandia Fiduciaria S.A.",
+      "codigo_negocio": "51959",
+      "nombre_patrimonio": "FONDO DE INVERSIÓN COLECTIVA SKANDIA MULTIPLAZO",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-29T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "7",
+      "nombre_entidad": "Skandia Fiduciaria S.A.",
+      "codigo_negocio": "51968",
+      "nombre_patrimonio": "FONDO DE INVERSIÓN COLECTIVA INMOBILIARIO CERRADO SKANDIA COMPRAR PARA ARRENDAR-I",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-29T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "7",
+      "nombre_entidad": "Skandia Fiduciaria S.A.",
+      "codigo_negocio": "81171",
+      "nombre_patrimonio": "FONDO DE INVERSIÓN COLECTIVA CERRADO INMOBILIARIO GRANDES SUPERFICIES",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-29T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "7",
+      "nombre_entidad": "Skandia Fiduciaria S.A.",
+      "codigo_negocio": "109571",
+      "nombre_patrimonio": "FONDO DE CAPITAL PRIVADO SKANDIA ALTERNATIVO - COMPARTIMENTO IMPACTO",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-29T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "7",
+      "nombre_entidad": "Skandia Fiduciaria S.A.",
+      "codigo_negocio": "124374",
+      "nombre_patrimonio": "FIC CERRADO SKANDIA NOTA ESTRUCTRUADA CON CAPITAL PROTEGIDO I",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-29T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "7",
+      "nombre_entidad": "Skandia Fiduciaria S.A.",
+      "codigo_negocio": "126374",
+      "nombre_patrimonio": "FONDO DE INVERSIÓN COLECTIVA CERRADO SKANDIA ESTRUCTURADO EURO STOXX600 CON CAPITAL PROTEGIDO",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-29T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "7",
+      "nombre_entidad": "Skandia Fiduciaria S.A.",
+      "codigo_negocio": "127470",
+      "nombre_patrimonio": "FCP SKANDIA ALTERNATIVO-COMPARTIMENTO CREDITO IMPULSO",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-29T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "7",
+      "nombre_entidad": "Skandia Fiduciaria S.A.",
+      "codigo_negocio": "134161",
+      "nombre_patrimonio": "FONDO DE INVERSIÓN COLECTIVA SKANDIA CERRADO CAT XXVIII",
+      "desde": "2026-02-02T00:00:00.000",
+      "hasta": "2026-12-29T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "7",
+      "nombre_entidad": "Skandia Fiduciaria S.A.",
+      "codigo_negocio": "134758",
+      "nombre_patrimonio": "FONDO DE INVERSIÓN COLECTIVA SKANDIA CERRADO CAT XXIX (29)",
+      "desde": "2026-03-06T00:00:00.000",
+      "hasta": "2026-09-22T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "7",
+      "nombre_entidad": "Skandia Fiduciaria S.A.",
+      "codigo_negocio": "135020",
+      "nombre_patrimonio": "FONDO DE INVERSION COLECTIVA SKANDIA MONETARIO",
+      "desde": "2026-03-30T00:00:00.000",
+      "hasta": "2026-12-29T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "7",
+      "nombre_entidad": "Skandia Fiduciaria S.A.",
+      "codigo_negocio": "135649",
+      "nombre_patrimonio": "FONDO DE INVERSIÓN COLECTIVA SKANDIA CERRADO CAT XXX",
+      "desde": "2026-05-04T00:00:00.000",
+      "hasta": "2026-05-14T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "7",
+      "nombre_entidad": "Skandia Fiduciaria S.A.",
+      "codigo_negocio": "137409",
+      "nombre_patrimonio": "FIC INMOBILIARIO CERRADO SKANDIA URBANO",
+      "desde": "2026-09-02T00:00:00.000",
+      "hasta": "2026-12-29T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "7",
+      "nombre_entidad": "Skandia Fiduciaria S.A.",
+      "codigo_negocio": "137583",
+      "nombre_patrimonio": "FONDO DE INVERSIÓN COLECTIVA SKANDIA CERRADO CAT XXXI",
+      "desde": "2026-09-18T00:00:00.000",
+      "hasta": "2026-12-29T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "22",
+      "nombre_entidad": "Valores Bancolombia S.A. Comisionista De Bolsa",
+      "codigo_negocio": "59304",
+      "nombre_patrimonio": "FONDO DE INVERSION COLECTIVA ABIERTO RENTA LIQUIDEZ",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "22",
+      "nombre_entidad": "Valores Bancolombia S.A. Comisionista De Bolsa",
+      "codigo_negocio": "59738",
+      "nombre_patrimonio": "FONDO DE INVERSION COLECTIVA ABIERTO RENTA VARIABLE COLOMBIA",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "22",
+      "nombre_entidad": "Valores Bancolombia S.A. Comisionista De Bolsa",
+      "codigo_negocio": "59740",
+      "nombre_patrimonio": "FONDO DE INVERSION COLECTIVA ABIERTO RENTA SOSTENIBLE GLOBAL",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "22",
+      "nombre_entidad": "Valores Bancolombia S.A. Comisionista De Bolsa",
+      "codigo_negocio": "59741",
+      "nombre_patrimonio": "FONDO DE INVERSION COLECTIVA ABIERTO RENTA FIJA PLUS",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "22",
+      "nombre_entidad": "Valores Bancolombia S.A. Comisionista De Bolsa",
+      "codigo_negocio": "63301",
+      "nombre_patrimonio": "FONDO DE INVERSION COLECTIVA ABIERTO RENTA ALTA CONVICCION",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "22",
+      "nombre_entidad": "Valores Bancolombia S.A. Comisionista De Bolsa",
+      "codigo_negocio": "93625",
+      "nombre_patrimonio": "FONDO DE INVERSION COLECTIVA ABIERTO RENTA FUTURO",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "22",
+      "nombre_entidad": "Valores Bancolombia S.A. Comisionista De Bolsa",
+      "codigo_negocio": "114986",
+      "nombre_patrimonio": "FONDO DE INVERSIÓN COLECTIVA ABIERTO FIDUCUENTA DÓLARES",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "22",
+      "nombre_entidad": "Valores Bancolombia S.A. Comisionista De Bolsa",
+      "codigo_negocio": "118693",
+      "nombre_patrimonio": "FONDO RENTA DIGITAL CRECIMIENTO",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "22",
+      "nombre_entidad": "Valores Bancolombia S.A. Comisionista De Bolsa",
+      "codigo_negocio": "121149",
+      "nombre_patrimonio": "FIC RENTA DIGITAL MODERADO",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "22",
+      "nombre_entidad": "Valores Bancolombia S.A. Comisionista De Bolsa",
+      "codigo_negocio": "121164",
+      "nombre_patrimonio": "FIC RENTA DIGITAL CONSERVADOR",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    },
+    {
+      "codigo_entidad": "22",
+      "nombre_entidad": "Valores Bancolombia S.A. Comisionista De Bolsa",
+      "codigo_negocio": "122574",
+      "nombre_patrimonio": "FONDO DE INVERSIÓN COLECTIVA ABIERTO RENTA DIGITAL ALTO CRECIMIENTO",
+      "desde": "2025-12-30T00:00:00.000",
+      "hasta": "2026-12-30T00:00:00.000"
+    }
+  ]
+}

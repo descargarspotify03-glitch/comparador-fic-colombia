@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cobertura · Comparador de FIC de Colombia</title>
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <header class="cabecera">
+    <div class="contenedor">
+      <div class="titulo">
+        <h1>Cobertura de administradoras</h1>
+        <p class="bajada">Todas las entidades que aparecen en el conjunto de datos, con sus fichas técnicas, fallas y campos faltantes.</p>
+      </div>
+      <nav class="navegacion">
+        <a href="index.html">Comparador</a>
+        <a class="activo" href="cobertura.html">Cobertura</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="contenedor">
+    <section class="estado">
+      <div class="tarjetas" id="tarjetas"></div>
+    </section>
+
+    <section class="panel" id="avisos-panel">
+      <h2>Avisos de fallas recientes</h2>
+      <div id="avisos"></div>
+    </section>
+
+    <section class="panel">
+      <div class="cabecera-tabla">
+        <h2>Administradoras <span id="contador" class="contador"></span></h2>
+        <div class="filtros compactos">
+          <label>Ver
+            <select id="f-vista">
+              <option value="todas">Todas (históricas y activas)</option>
+              <option value="activas">Solo activas</option>
+              <option value="con_fallas">Con fallas</option>
+              <option value="con_faltantes">Con campos faltantes</option>
+              <option value="sin_configurar">Sin configurar fichas</option>
+            </select>
+          </label>
+          <label>Buscar
+            <input type="search" id="f-texto" placeholder="Nombre de la administradora">
+          </label>
+        </div>
+      </div>
+      <div class="tabla-scroll">
+        <table id="tabla">
+          <thead>
+            <tr>
+              <th>Administradora</th>
+              <th>Estado en datos</th>
+              <th>Fondos (última fecha / 12m)</th>
+              <th>Tanda</th>
+              <th>Fichas leídas</th>
+              <th>Comisión</th>
+              <th>Categoría</th>
+              <th>Riesgo</th>
+              <th>Plazo</th>
+              <th>Inversión mínima</th>
+              <th>Faltantes / fallas</th>
+              <th>Enlaces oficiales</th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <div class="contenedor">
+      <p>El estado <em>sin dato</em> indica que el campo no se pudo leer o que la administradora aún no tiene fichas configuradas. Nunca se inventan valores.</p>
+    </div>
+  </footer>
+  <script src="assets/cobertura.js"></script>
+</body>
+</html>

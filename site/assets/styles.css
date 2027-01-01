@@ -1,0 +1,64 @@
+:root {
+  --fondo: #f5f7fa;
+  --blanco: #ffffff;
+  --tinta: #172434;
+  --suave: #5b6b7f;
+  --borde: #dce3ec;
+  --azul: #0b5d8f;
+  --azul-osc: #073f63;
+  --verde: #167a57;
+  --ambar: #b26a00;
+  --rojo: #b3261e;
+}
+* { box-sizing: border-box; }
+body { margin: 0; font: 15px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; color: var(--tinta); background: var(--fondo); }
+a { color: var(--azul); }
+.contenedor { max-width: 1500px; margin: 0 auto; padding: 0 20px; }
+.cabecera { background: var(--azul-osc); color: #fff; padding: 22px 0 0; }
+.cabecera h1 { margin: 0; font-size: 1.7rem; letter-spacing: -0.02em; }
+.bajada { margin: 6px 0 18px; color: #c9dce9; }
+.navegacion { display: flex; gap: 6px; }
+.navegacion a { color: #d7e8f3; text-decoration: none; padding: 10px 16px; border-radius: 8px 8px 0 0; font-weight: 600; }
+.navegacion a.activo, .navegacion a:hover { background: var(--fondo); color: var(--azul-osc); }
+main { padding: 22px 0 40px; }
+.tarjetas { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 12px; }
+.tarjeta { background: var(--blanco); border: 1px solid var(--borde); border-radius: 10px; padding: 14px 16px; }
+.tarjeta .numero { font-size: 1.5rem; font-weight: 700; }
+.tarjeta .etiqueta { color: var(--suave); font-size: 0.85rem; }
+.fuentes { font-size: 0.87rem; color: var(--suave); margin: 12px 0 0; }
+.panel { background: var(--blanco); border: 1px solid var(--borde); border-radius: 10px; padding: 18px; margin-top: 18px; }
+h2 { margin: 0 0 14px; font-size: 1.12rem; }
+.atajos { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; }
+.atajo { background: var(--azul); color: #fff; border: 0; border-radius: 6px; padding: 8px 13px; cursor: pointer; font: inherit; font-weight: 600; }
+.atajo:hover { background: var(--azul-osc); }
+.atajo.secundario { background: #e8eef5; color: var(--tinta); }
+.filtros { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 12px; align-items: end; }
+.filtros label, .cabecera-tabla label { display: flex; flex-direction: column; gap: 4px; font-size: 0.84rem; color: var(--suave); font-weight: 600; }
+.filtros.compactos { display: flex; flex-wrap: wrap; min-width: 300px; }
+input, select { font: inherit; color: var(--tinta); padding: 8px 10px; border: 1px solid var(--borde); border-radius: 6px; background: #fff; width: 100%; }
+.casilla { flex-direction: row !important; align-items: center; gap: 8px !important; padding-bottom: 8px; }
+.casilla input { width: auto; }
+.nota { font-size: 0.85rem; color: var(--suave); margin: 14px 0 0; }
+.cabecera-tabla { display: flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap; }
+.cabecera-tabla label { min-width: 230px; }
+.contador { font-size: 0.85rem; color: var(--suave); font-weight: 400; }
+.tabla-scroll { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; font-size: 0.88rem; }
+th, td { padding: 9px 10px; border-bottom: 1px solid var(--borde); text-align: left; vertical-align: top; }
+th { background: #eef3f8; color: var(--tinta); font-weight: 700; position: sticky; top: 0; white-space: nowrap; }
+tbody tr:hover { background: #f8fbff; }
+.num { text-align: right; white-space: nowrap; }
+.sin-dato { color: #9aa6b5; font-style: italic; }
+.dato { display: inline-block; }
+.dato a { text-decoration: none; border-bottom: 1px dotted var(--azul); }
+.etiqueta-estado { display: inline-block; padding: 2px 7px; border-radius: 5px; font-size: 0.78rem; font-weight: 600; white-space: nowrap; }
+.ok { background: #e3f4ec; color: var(--verde); }
+.fallo { background: #fde9e7; color: var(--rojo); }
+.alerta { background: #fff2dc; color: var(--ambar); }
+.neutro { background: #eceff4; color: var(--suave); }
+.paginacion { margin: 14px 0 0; color: var(--suave); font-size: 0.9rem; }
+.aviso { border-left: 4px solid var(--ambar); background: #fff9ef; padding: 8px 12px; margin: 8px 0; font-size: 0.87rem; border-radius: 0 6px 6px 0; }
+.aviso code { color: var(--rojo); }
+.pie { border-top: 1px solid var(--borde); padding: 20px 0 30px; color: var(--suave); font-size: 0.84rem; background: #eef2f7; }
+.pie p { margin: 4px 0; }
+@media (max-width: 700px) { .cabecera h1 { font-size: 1.35rem; } .contenedor { padding: 0 12px; } }
