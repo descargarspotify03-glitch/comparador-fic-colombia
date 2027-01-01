@@ -85,7 +85,8 @@ CATEGORIAS = [
 
 NIVELES_RIESGO = [
     "muy conservador", "moderadamente conservador", "conservador",
-    "equilibrado", "moderado", "medio", "alto", "muy alto", "bajo", "agresivo",
+    "equilibrado", "moderado", "medio", "muy alto", "alto", "muy bajo", "bajo",
+    "agresivo",
 ]
 
 
@@ -135,20 +136,42 @@ def parsear_numero(s: str):
         return None
 
 
+EXCLUIDAS = (
+    r"retiro|redenci[oó]n|custodia|distribuci[oó]n|colocaci[oó]n|salida|entrada"
+    r"|[ée]xito|variable|desempe[oñ]o|garant[ií]a"
+)
+
+
 def extraer_comision(texto: str) -> dict:
     for etiqueta in ETIQUETAS["comision"]:
-        for evidencia, post in _ventanas(texto, etiqueta, 260):
-            if re.search(r"comisi[oó]n\s+(?:por|de)\s+(?:retiro|redenci[oó]n|custodia|distribuci[oó]n|colocaci[oó]n|salida|entrada)", evidencia, re.I):
+        for m in re.finditer(etiqueta, texto, flags=re.IGNORECASE):
+            evidencia = texto[max(0, m.start() - 40):min(len(texto), m.end() + 260)]
+            post = texto[m.end():min(len(texto), m.end() + 260)]
+            # Salta comisiones que no son de administración/gestión mirando solo lo
+            # que sigue a la etiqueta antes del primer '%', para no falsear saltos.
+            region = texto[m.end():min(len(texto), m.end() + 120)]
+            corte = re.search(r"%", region)
+            zona = region[:corte.start()] if corte else region
+            if re.search(EXCLUIDAS, zona, re.I):
                 continue
-            nums = [a_float(x) for x in re.findall(PORCENTAJE, post)]
-            nums = [n for n in nums if n is not None and n <= 20]
+            # La tabla de comisiones por participación no cuenta en el porcentaje principal
+            post = re.split(r"tipos?\s+de\s+participaciones", post, flags=re.I)[0]
+            nums = []
+            for m in re.finditer(PORCENTAJE, post):
+                val = a_float(m.group(1))
+                if val is None or val > 20:
+                    continue
+                antes = post[max(0, m.start() - 40):m.start()]
+                if re.search(r"adicional|extra\b|otros?\b|adicionales", antes, re.I):
+                    continue
+                nums.append(val)
             if not nums:
                 continue
             principal = nums[0]
             sufijo = " E.A." if re.search(r"E\.?A\.?", evidencia, re.I) else ""
             rango = ""
             if len(set(nums)) > 1:
-                rango = f" ({min(nums):.2f}% – {max(nums):.2f}% según participación)"
+                rango = f" ({min(nums):.2f}% – {max(nums):.2f}%)"
             extra = {"comisiones_por_participacion": comisiones_por_participacion(texto, evidencia)}
             return _resultado(principal, f"{principal:.2f}%{rango}{sufijo}", evidencia, extra)
     return _sin_dato()
@@ -165,6 +188,16 @@ def comisiones_por_participacion(texto: str, ventana_comision: str) -> dict:
     seccion = texto[max(0, idx - 1400):idx + 300]
     if "TIPOS DE PARTICIPACIONES" in seccion.upper():
         seccion = seccion[seccion.upper().rfind("TIPOS DE PARTICIPACIONES"):]
+    # Empareja cada código con el porcentaje que le sigue, sin depender del orden global
+    pares = re.findall(r"\((\d{3})\)[^\w%]{0,40}?(\d{1,3}(?:[.,]\d{1,4})?)\s*%", seccion)
+    mapa = {}
+    for cod, raw in pares:
+        val = a_float(raw)
+        if val is None or val > 20:
+            continue
+        mapa[cod] = val
+    if mapa:
+        return mapa
     tpos = re.findall(r"\((\d{3})\)", seccion)
     linea = texto[idx:idx + 300].split("6.11")[0]
     nums = [a_float(x) for x in re.findall(PORCENTAJE, linea)]
@@ -240,7 +273,7 @@ def texto_pdf(ruta: Path) -> str:
         reader = PdfReader(str(ruta))
         if getattr(reader, "is_encrypted", False):
             raise ValueError("PDF encriptado")
-        paginas = [(p.extract_text() or "") for p in reader.pages[:15]]
+        paginas = [(p.extract_text() or "") for p in reader.pages]
         texto = "\n".join(paginas)
         if len(limpiar_texto(texto)) >= 30:
             return texto

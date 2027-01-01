@@ -177,7 +177,7 @@ def conservar_ultimo(estado_previo: dict, campos_nuevos: dict) -> dict:
     resumen_previo = estado_previo.get("resumen", {})
     salida = {}
     for campo in CAMPOS:
-        nuevo = campos_nuevos.get(campo, {"valor": None, "texto": SIN_DATO, "estado": SIN_DATO})
+        nuevo = campos_nuevos.get(campo, {"valor": None, "texto": SIN_DATO, "evidencia": None, "estado": SIN_DATO})
         if nuevo.get("estado") == "ok" and nuevo.get("valor") is not None:
             salida[campo] = {
                 **nuevo,
@@ -203,7 +203,19 @@ def procesar_admin(admin: dict, max_pdfs: int) -> dict:
         candidatos = descubrir_pdfs(admin, max_pdfs=max_pdfs)
     except DescargaError as exc:
         registrar_aviso("descarga_fichas", admin["nombre_api"], str(exc))
-        return {**previo, "estado": "fallo", "ultimo_intento": ahora, "error": str(exc), "tanda": admin["tanda"]}
+        return {
+            **previo,
+            "id": aid,
+            "administradora": admin["nombre_api"],
+            "etiqueta": admin.get("etiqueta", admin["nombre_api"]),
+            "tanda": admin["tanda"],
+            "sitio_oficial": admin.get("sitio_oficial"),
+            "paginas_fichas": admin.get("paginas_fichas", []),
+            "notas": admin.get("notas", ""),
+            "estado": "fallo",
+            "ultimo_intento": ahora,
+            "error": str(exc),
+        }
 
     registros = []
     fallos = 0
@@ -254,6 +266,13 @@ def procesar_admin(admin: dict, max_pdfs: int) -> dict:
     else:
         resumen = conservar_ultimo(previo, {})
 
+    # Conserva la evidencia de ejecuciones anteriores: los PDFs de esta tanda se
+    # guardan siempre, y los de tandas/ejecuciones previas que no se re-encontraron
+    # se conservan para no perder enlaces ni campos ya leídos.
+    urls_actuales = {r["url"] for r in registros}
+    conservados = [p for p in (previo.get("pdfs") or []) if p.get("url") not in urls_actuales]
+    pdfs_final = registros + conservados
+
     estado = {
         "id": aid,
         "administradora": admin["nombre_api"],
@@ -263,11 +282,12 @@ def procesar_admin(admin: dict, max_pdfs: int) -> dict:
         "paginas_fichas": admin.get("paginas_fichas", []),
         "notas": admin.get("notas", ""),
         "actualizado": ahora,
-        "estado": "ok" if candidatos and fallos < len(candidatos) else ("sin_fichas" if not candidatos else "con_fallos"),
+        "estado": ("ok" if fallos < len(candidatos) else "con_fallos") if registros
+                  else ("con_fallos" if fallos else "sin_fichas"),
         "fichas_encontradas": len(candidatos),
-        "fichas_leidas": len(registros),
+        "fichas_leidas": len(pdfs_final),
         "fallos": fallos,
-        "pdfs": registros,
+        "pdfs": pdfs_final,
         "resumen": resumen,
     }
     escribir_json(archivo, estado)
@@ -286,7 +306,10 @@ def main() -> int:
     if not cfg:
         log(f"No existe {ADMIN_JSON}; primero completa la configuración de administradoras.", "ERROR")
         return 2
-    admins = cfg["administradoras"]
+    admins = cfg.get("administradoras") or []
+    if not admins:
+        log(f"{ADMIN_JSON} no tiene la lista 'administradoras'.", "ERROR")
+        return 2
     if args.solo:
         admins = [a for a in admins if a["id"] == args.solo]
     elif args.tanda:
@@ -311,11 +334,15 @@ def main() -> int:
 
     estado_global = leer_json(ESTADO_FICHAS, {"tandas": {}})
     estado_global["actualizado"] = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
-    tanda_clave = str(admins[0]["tanda"])
-    estado_global.setdefault("tandas", {})[tanda_clave] = {
-        "ejecutado": estado_global["actualizado"],
-        "administradoras": resultados,
-    }
+    estado_global.setdefault("tandas", {})
+    por_tanda: dict[str, list] = {}
+    for r in resultados:
+        por_tanda.setdefault(str(r.get("tanda")), []).append(r)
+    for tanda_clave, items in por_tanda.items():
+        estado_global["tandas"][tanda_clave] = {
+            "ejecutado": estado_global["actualizado"],
+            "administradoras": items,
+        }
     escribir_json(ESTADO_FICHAS, estado_global)
     return 0
 
