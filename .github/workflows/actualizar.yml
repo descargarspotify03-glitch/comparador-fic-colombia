@@ -72,6 +72,10 @@ jobs:
   update-fichas:
     runs-on: ubuntu-latest
     name: Actualizar fichas por tandas
+    permissions:
+      contents: write
+      pages: write
+      id-token: write
     # El cron está en la definición 'on' arriba (primer día del mes).
     # workflow_dispatch permite pasar un tanda específico.
 
@@ -94,11 +98,14 @@ jobs:
         run: |
           TANDAS=${{ github.event.inputs.tanda || '1 2 3 4 5' }}
           echo "Procesando tandas: $TANDAS"
-          for tanda in $TANDAS; do
-            echo ">>> Tanda $tanda"
-            python scripts/descargar_fichas.py --tanda "$tanda"
-            # El script conserva el último dato válido y marca "sin dato" si falla.
-          done
+          if [ "$TANDAS" = "todas" ]; then
+            python scripts/descargar_fichas.py --todas
+          else
+            for tanda in $TANDAS; do
+              echo ">>> Tanda $tanda"
+              python scripts/descargar_fichas.py --tanda "$tanda"
+            done
+          fi
 
       - name: Normalizar nombre de archivo de Caja Social
         # Si los scripts generaron archivos con comillas en el nombre, los normalizamos.
