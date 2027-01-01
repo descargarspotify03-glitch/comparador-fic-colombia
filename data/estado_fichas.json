@@ -74,7 +74,52 @@
           }
         }
       ]
+    },
+    "2": {
+      "ejecutado": "2027-01-01T23:13:57Z",
+      "administradoras": [
+        {
+          "id": "t2-27_bbva_valores",
+          "tanda": 2,
+          "estado": "fallo",
+          "fichas_leidas": 0,
+          "fallos": 0,
+          "resumen": {}
+        },
+        {
+          "id": "t2-14_btg_pactual",
+          "tanda": 2,
+          "estado": "fallo",
+          "fichas_leidas": 0,
+          "fallos": 0,
+          "resumen": {}
+        },
+        {
+          "id": "t2-73_citivalores",
+          "tanda": 2,
+          "estado": "fallo",
+          "fichas_leidas": 0,
+          "fallos": 0,
+          "resumen": {}
+        },
+        {
+          "id": "t2-26_corredores_davivienda",
+          "tanda": 2,
+          "estado": "fallo",
+          "fichas_leidas": 0,
+          "fallos": 0,
+          "resumen": {}
+        },
+        {
+          "id": "t2-28_credicorp_capital",
+          "tanda": 2,
+          "estado": "fallo",
+          "fichas_leidas": 0,
+          "fallos": 0,
+          "resumen": {}
+        }
+      ]
     }
   },
-  "actualizado": "2027-01-01T22:16:05Z"
+  "actualizado": "2027-01-01T23:13:57Z"
 }

@@ -1,5 +1,40 @@
 [
   {
+    "fecha": "2027-01-01T23:13:57Z",
+    "tipo": "descarga_fichas",
+    "origen": "Credicorp Capital",
+    "detalle": "https://www.credicorpcapital.com/fichas/: HTTP Error 404: Not Found",
+    "accion": "se conservó el último dato válido"
+  },
+  {
+    "fecha": "2027-01-01T23:13:57Z",
+    "tipo": "descarga_fichas",
+    "origen": "Corredores Davivienda S.A.Comisionista De Bolsa",
+    "detalle": "https://www.davivienda.com/fichas-tecnicas/: HTTP Error 404: Not Found",
+    "accion": "se conservó el último dato válido"
+  },
+  {
+    "fecha": "2027-01-01T23:13:56Z",
+    "tipo": "descarga_fichas",
+    "origen": "Citivalores",
+    "detalle": "https://www.citivalores.com/fichas-tecnicas/: <urlopen error [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1081)>",
+    "accion": "se conservó el último dato válido"
+  },
+  {
+    "fecha": "2027-01-01T23:13:50Z",
+    "tipo": "descarga_fichas",
+    "origen": "Btg Pactual",
+    "detalle": "https://www.btgpactual.com/portal/page/biblioteca: HTTP Error 403: Forbidden",
+    "accion": "se conservó el último dato válido"
+  },
+  {
+    "fecha": "2027-01-01T23:13:50Z",
+    "tipo": "descarga_fichas",
+    "origen": "Bbva Valores",
+    "detalle": "https://www.bbva.com.co/content/dam/public-web/colombia/documents/home/prefooter/valores/market-money/fichas-tecnicas/: HTTP Error 403: Forbidden",
+    "accion": "se conservó el último dato válido"
+  },
+  {
     "fecha": "2027-01-01T22:16:05Z",
     "tipo": "descarga_pdf",
     "origen": "Bbva Asset Management S.A. Sociedad Fiduciaria",
