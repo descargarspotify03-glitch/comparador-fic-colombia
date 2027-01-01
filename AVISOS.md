@@ -9,3 +9,7 @@ Registro de fallas y reintentos agotados.
 - **2027-01-01T23:13:56Z** | `descarga_fichas` | Citivalores | https://www.citivalores.com/fichas-tecnicas/: <urlopen error [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1081)> | se conservó el último dato válido
 - **2027-01-01T23:13:57Z** | `descarga_fichas` | Corredores Davivienda S.A.Comisionista De Bolsa | https://www.davivienda.com/fichas-tecnicas/: HTTP Error 404: Not Found | se conservó el último dato válido
 - **2027-01-01T23:13:57Z** | `descarga_fichas` | Credicorp Capital | https://www.credicorpcapital.com/fichas/: HTTP Error 404: Not Found | se conservó el último dato válido
+- **2027-01-01T23:33:38Z** | `descarga_fichas` | Credicorp Capital Fiduciaria S.A. | https://www.credicorpcapital.com.co/fichas-tecnicas/: HTTP Error 404: Not Found | se conservó el último dato válido
+- **2027-01-01T23:33:44Z** | `descarga_fichas` | Fiduagraria S.A. | https://www.fiduagraria.com/fichas-tecnicas/: <urlopen error [Errno -2] Name or service not known> | se conservó el último dato válido
+- **2027-01-01T23:33:51Z** | `descarga_fichas` | Fiduaval | https://www.fiduaval.com/fichas/: <urlopen error [Errno -2] Name or service not known> | se conservó el último dato válido
+- **2027-01-01T23:34:00Z** | `descarga_fichas` | Fiduciaria Central S.A. Sigla Fiducentral S.A. | https://www.fiduciariacentral.com/fichas/: <urlopen error [Errno -2] Name or service not known> | se conservó el último dato válido

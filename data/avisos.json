@@ -1,5 +1,33 @@
 [
   {
+    "fecha": "2027-01-01T23:34:00Z",
+    "tipo": "descarga_fichas",
+    "origen": "Fiduciaria Central S.A. Sigla Fiducentral S.A.",
+    "detalle": "https://www.fiduciariacentral.com/fichas/: <urlopen error [Errno -2] Name or service not known>",
+    "accion": "se conservó el último dato válido"
+  },
+  {
+    "fecha": "2027-01-01T23:33:51Z",
+    "tipo": "descarga_fichas",
+    "origen": "Fiduaval",
+    "detalle": "https://www.fiduaval.com/fichas/: <urlopen error [Errno -2] Name or service not known>",
+    "accion": "se conservó el último dato válido"
+  },
+  {
+    "fecha": "2027-01-01T23:33:44Z",
+    "tipo": "descarga_fichas",
+    "origen": "Fiduagraria S.A.",
+    "detalle": "https://www.fiduagraria.com/fichas-tecnicas/: <urlopen error [Errno -2] Name or service not known>",
+    "accion": "se conservó el último dato válido"
+  },
+  {
+    "fecha": "2027-01-01T23:33:38Z",
+    "tipo": "descarga_fichas",
+    "origen": "Credicorp Capital Fiduciaria S.A.",
+    "detalle": "https://www.credicorpcapital.com.co/fichas-tecnicas/: HTTP Error 404: Not Found",
+    "accion": "se conservó el último dato válido"
+  },
+  {
     "fecha": "2027-01-01T23:13:57Z",
     "tipo": "descarga_fichas",
     "origen": "Credicorp Capital",

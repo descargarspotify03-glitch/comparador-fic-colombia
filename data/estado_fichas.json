@@ -119,7 +119,58 @@
           "resumen": {}
         }
       ]
+    },
+    "3": {
+      "ejecutado": "2027-01-01T23:34:00Z",
+      "administradoras": [
+        {
+          "id": "t3-59_credicorp_capital_fiduciaria",
+          "tanda": 3,
+          "estado": "fallo",
+          "fichas_leidas": 0,
+          "fallos": 0,
+          "resumen": {}
+        },
+        {
+          "id": "t3-39_fiduagraria",
+          "tanda": 3,
+          "estado": "fallo",
+          "fichas_leidas": 0,
+          "fallos": 0,
+          "resumen": {}
+        },
+        {
+          "id": "t3-20_fiduaval",
+          "tanda": 3,
+          "estado": "fallo",
+          "fichas_leidas": 0,
+          "fallos": 0,
+          "resumen": {}
+        },
+        {
+          "id": "t3-31_fiduciaria_bancolombia",
+          "tanda": 3,
+          "estado": "ok",
+          "fichas_leidas": 1,
+          "fallos": 0,
+          "resumen": {
+            "comision": "sin dato",
+            "categoria": "sin dato",
+            "riesgo": "sin dato",
+            "plazo": "sin dato",
+            "inversion_minima": "sin dato"
+          }
+        },
+        {
+          "id": "t3-38_fiduciaria_central",
+          "tanda": 3,
+          "estado": "fallo",
+          "fichas_leidas": 0,
+          "fallos": 0,
+          "resumen": {}
+        }
+      ]
     }
   },
-  "actualizado": "2027-01-01T23:13:57Z"
+  "actualizado": "2027-01-01T23:34:00Z"
 }

@@ -2,13 +2,41 @@
   "meta": {
     "fecha_corte": "2026-12-29",
     "actualizado_diario": "2027-01-01T23:19:59Z",
-    "actualizado_fichas": "2027-01-01T23:13:57Z",
+    "actualizado_fichas": "2027-01-01T23:34:00Z",
     "fuente": "https://www.datos.gov.co/Finanzas-e-inversiones/Rentabilidades-de-los-Fondos-de-Inversi-n-Colectiva-F/qhpu-8ixx",
     "total_fondos": 852,
     "total_administradoras": 26,
     "total_entidades_historicas": 46,
     "con_ficha_asociada": 0,
     "avisos": [
+      {
+        "fecha": "2027-01-01T23:34:00Z",
+        "tipo": "descarga_fichas",
+        "origen": "Fiduciaria Central S.A. Sigla Fiducentral S.A.",
+        "detalle": "https://www.fiduciariacentral.com/fichas/: <urlopen error [Errno -2] Name or service not known>",
+        "accion": "se conservó el último dato válido"
+      },
+      {
+        "fecha": "2027-01-01T23:33:51Z",
+        "tipo": "descarga_fichas",
+        "origen": "Fiduaval",
+        "detalle": "https://www.fiduaval.com/fichas/: <urlopen error [Errno -2] Name or service not known>",
+        "accion": "se conservó el último dato válido"
+      },
+      {
+        "fecha": "2027-01-01T23:33:44Z",
+        "tipo": "descarga_fichas",
+        "origen": "Fiduagraria S.A.",
+        "detalle": "https://www.fiduagraria.com/fichas-tecnicas/: <urlopen error [Errno -2] Name or service not known>",
+        "accion": "se conservó el último dato válido"
+      },
+      {
+        "fecha": "2027-01-01T23:33:38Z",
+        "tipo": "descarga_fichas",
+        "origen": "Credicorp Capital Fiduciaria S.A.",
+        "detalle": "https://www.credicorpcapital.com.co/fichas-tecnicas/: HTTP Error 404: Not Found",
+        "accion": "se conservó el último dato válido"
+      },
       {
         "fecha": "2027-01-01T23:13:57Z",
         "tipo": "descarga_fichas",
@@ -4518,9 +4546,9 @@
     {
       "id": "38-Fiduciaria Central S.A. Sigla Fiducentral S.A.-11714-530",
       "entidad_api": "Fiduciaria Central S.A. Sigla Fiducentral S.A.",
-      "administradora": "Fiduciaria Central S.A. Sigla Fiducentral S.A.",
-      "admin_id": null,
-      "tanda": null,
+      "administradora": "Fiduciaria Central S.A.",
+      "admin_id": "t3-38_fiduciaria_central",
+      "tanda": 3,
       "codigo_entidad": "38",
       "codigo_negocio": "11714",
       "nombre": "FONDO ABIERTO FIDUCIARIA CENTRAL",
@@ -4571,16 +4599,16 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": null,
+      "_admin_id": "t3-38_fiduciaria_central",
       "ficha_url": null,
       "ficha_fecha": null
     },
     {
       "id": "38-Fiduciaria Central S.A. Sigla Fiducentral S.A.-11714-531",
       "entidad_api": "Fiduciaria Central S.A. Sigla Fiducentral S.A.",
-      "administradora": "Fiduciaria Central S.A. Sigla Fiducentral S.A.",
-      "admin_id": null,
-      "tanda": null,
+      "administradora": "Fiduciaria Central S.A.",
+      "admin_id": "t3-38_fiduciaria_central",
+      "tanda": 3,
       "codigo_entidad": "38",
       "codigo_negocio": "11714",
       "nombre": "FONDO ABIERTO FIDUCIARIA CENTRAL",
@@ -4631,16 +4659,16 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": null,
+      "_admin_id": "t3-38_fiduciaria_central",
       "ficha_url": null,
       "ficha_fecha": null
     },
     {
       "id": "38-Fiduciaria Central S.A. Sigla Fiducentral S.A.-11714-532",
       "entidad_api": "Fiduciaria Central S.A. Sigla Fiducentral S.A.",
-      "administradora": "Fiduciaria Central S.A. Sigla Fiducentral S.A.",
-      "admin_id": null,
-      "tanda": null,
+      "administradora": "Fiduciaria Central S.A.",
+      "admin_id": "t3-38_fiduciaria_central",
+      "tanda": 3,
       "codigo_entidad": "38",
       "codigo_negocio": "11714",
       "nombre": "FONDO ABIERTO FIDUCIARIA CENTRAL",
@@ -4691,16 +4719,16 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": null,
+      "_admin_id": "t3-38_fiduciaria_central",
       "ficha_url": null,
       "ficha_fecha": null
     },
     {
       "id": "38-Fiduciaria Central S.A. Sigla Fiducentral S.A.-11714-533",
       "entidad_api": "Fiduciaria Central S.A. Sigla Fiducentral S.A.",
-      "administradora": "Fiduciaria Central S.A. Sigla Fiducentral S.A.",
-      "admin_id": null,
-      "tanda": null,
+      "administradora": "Fiduciaria Central S.A.",
+      "admin_id": "t3-38_fiduciaria_central",
+      "tanda": 3,
       "codigo_entidad": "38",
       "codigo_negocio": "11714",
       "nombre": "FONDO ABIERTO FIDUCIARIA CENTRAL",
@@ -4751,16 +4779,16 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": null,
+      "_admin_id": "t3-38_fiduciaria_central",
       "ficha_url": null,
       "ficha_fecha": null
     },
     {
       "id": "38-Fiduciaria Central S.A. Sigla Fiducentral S.A.-11714-534",
       "entidad_api": "Fiduciaria Central S.A. Sigla Fiducentral S.A.",
-      "administradora": "Fiduciaria Central S.A. Sigla Fiducentral S.A.",
-      "admin_id": null,
-      "tanda": null,
+      "administradora": "Fiduciaria Central S.A.",
+      "admin_id": "t3-38_fiduciaria_central",
+      "tanda": 3,
       "codigo_entidad": "38",
       "codigo_negocio": "11714",
       "nombre": "FONDO ABIERTO FIDUCIARIA CENTRAL",
@@ -4811,16 +4839,16 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": null,
+      "_admin_id": "t3-38_fiduciaria_central",
       "ficha_url": null,
       "ficha_fecha": null
     },
     {
       "id": "38-Fiduciaria Central S.A. Sigla Fiducentral S.A.-11714-535",
       "entidad_api": "Fiduciaria Central S.A. Sigla Fiducentral S.A.",
-      "administradora": "Fiduciaria Central S.A. Sigla Fiducentral S.A.",
-      "admin_id": null,
-      "tanda": null,
+      "administradora": "Fiduciaria Central S.A.",
+      "admin_id": "t3-38_fiduciaria_central",
+      "tanda": 3,
       "codigo_entidad": "38",
       "codigo_negocio": "11714",
       "nombre": "FONDO ABIERTO FIDUCIARIA CENTRAL",
@@ -4871,16 +4899,16 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": null,
+      "_admin_id": "t3-38_fiduciaria_central",
       "ficha_url": null,
       "ficha_fecha": null
     },
     {
       "id": "38-Fiduciaria Central S.A. Sigla Fiducentral S.A.-11714-536",
       "entidad_api": "Fiduciaria Central S.A. Sigla Fiducentral S.A.",
-      "administradora": "Fiduciaria Central S.A. Sigla Fiducentral S.A.",
-      "admin_id": null,
-      "tanda": null,
+      "administradora": "Fiduciaria Central S.A.",
+      "admin_id": "t3-38_fiduciaria_central",
+      "tanda": 3,
       "codigo_entidad": "38",
       "codigo_negocio": "11714",
       "nombre": "FONDO ABIERTO FIDUCIARIA CENTRAL",
@@ -4931,7 +4959,7 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": null,
+      "_admin_id": "t3-38_fiduciaria_central",
       "ficha_url": null,
       "ficha_fecha": null
     },
@@ -6319,8 +6347,8 @@
       "id": "59-Credicorp Capital Fiduciaria S.A.-29133-501",
       "entidad_api": "Credicorp Capital Fiduciaria S.A.",
       "administradora": "Credicorp Capital Fiduciaria S.A.",
-      "admin_id": null,
-      "tanda": null,
+      "admin_id": "t3-59_credicorp_capital_fiduciaria",
+      "tanda": 3,
       "codigo_entidad": "59",
       "codigo_negocio": "29133",
       "nombre": "FONDO DE INVERSIÓN COLECTIVA ABIERTO FIDUCREDICORP VISTA",
@@ -6371,7 +6399,7 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": null,
+      "_admin_id": "t3-59_credicorp_capital_fiduciaria",
       "ficha_url": null,
       "ficha_fecha": null
     },
@@ -6379,8 +6407,8 @@
       "id": "59-Credicorp Capital Fiduciaria S.A.-29133-502",
       "entidad_api": "Credicorp Capital Fiduciaria S.A.",
       "administradora": "Credicorp Capital Fiduciaria S.A.",
-      "admin_id": null,
-      "tanda": null,
+      "admin_id": "t3-59_credicorp_capital_fiduciaria",
+      "tanda": 3,
       "codigo_entidad": "59",
       "codigo_negocio": "29133",
       "nombre": "FONDO DE INVERSIÓN COLECTIVA ABIERTO FIDUCREDICORP VISTA",
@@ -6431,7 +6459,7 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": null,
+      "_admin_id": "t3-59_credicorp_capital_fiduciaria",
       "ficha_url": null,
       "ficha_fecha": null
     },
@@ -6439,8 +6467,8 @@
       "id": "59-Credicorp Capital Fiduciaria S.A.-29133-503",
       "entidad_api": "Credicorp Capital Fiduciaria S.A.",
       "administradora": "Credicorp Capital Fiduciaria S.A.",
-      "admin_id": null,
-      "tanda": null,
+      "admin_id": "t3-59_credicorp_capital_fiduciaria",
+      "tanda": 3,
       "codigo_entidad": "59",
       "codigo_negocio": "29133",
       "nombre": "FONDO DE INVERSIÓN COLECTIVA ABIERTO FIDUCREDICORP VISTA",
@@ -6491,7 +6519,7 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": null,
+      "_admin_id": "t3-59_credicorp_capital_fiduciaria",
       "ficha_url": null,
       "ficha_fecha": null
     },
@@ -6499,8 +6527,8 @@
       "id": "59-Credicorp Capital Fiduciaria S.A.-29133-506",
       "entidad_api": "Credicorp Capital Fiduciaria S.A.",
       "administradora": "Credicorp Capital Fiduciaria S.A.",
-      "admin_id": null,
-      "tanda": null,
+      "admin_id": "t3-59_credicorp_capital_fiduciaria",
+      "tanda": 3,
       "codigo_entidad": "59",
       "codigo_negocio": "29133",
       "nombre": "FONDO DE INVERSIÓN COLECTIVA ABIERTO FIDUCREDICORP VISTA",
@@ -6551,7 +6579,7 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": null,
+      "_admin_id": "t3-59_credicorp_capital_fiduciaria",
       "ficha_url": null,
       "ficha_fecha": null
     },
@@ -6559,8 +6587,8 @@
       "id": "59-Credicorp Capital Fiduciaria S.A.-29133-507",
       "entidad_api": "Credicorp Capital Fiduciaria S.A.",
       "administradora": "Credicorp Capital Fiduciaria S.A.",
-      "admin_id": null,
-      "tanda": null,
+      "admin_id": "t3-59_credicorp_capital_fiduciaria",
+      "tanda": 3,
       "codigo_entidad": "59",
       "codigo_negocio": "29133",
       "nombre": "FONDO DE INVERSIÓN COLECTIVA ABIERTO FIDUCREDICORP VISTA",
@@ -6611,7 +6639,7 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": null,
+      "_admin_id": "t3-59_credicorp_capital_fiduciaria",
       "ficha_url": null,
       "ficha_fecha": null
     },
@@ -6619,8 +6647,8 @@
       "id": "59-Credicorp Capital Fiduciaria S.A.-29133-508",
       "entidad_api": "Credicorp Capital Fiduciaria S.A.",
       "administradora": "Credicorp Capital Fiduciaria S.A.",
-      "admin_id": null,
-      "tanda": null,
+      "admin_id": "t3-59_credicorp_capital_fiduciaria",
+      "tanda": 3,
       "codigo_entidad": "59",
       "codigo_negocio": "29133",
       "nombre": "FONDO DE INVERSIÓN COLECTIVA ABIERTO FIDUCREDICORP VISTA",
@@ -6671,7 +6699,7 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": null,
+      "_admin_id": "t3-59_credicorp_capital_fiduciaria",
       "ficha_url": null,
       "ficha_fecha": null
     },
@@ -6679,8 +6707,8 @@
       "id": "59-Credicorp Capital Fiduciaria S.A.-29133-509",
       "entidad_api": "Credicorp Capital Fiduciaria S.A.",
       "administradora": "Credicorp Capital Fiduciaria S.A.",
-      "admin_id": null,
-      "tanda": null,
+      "admin_id": "t3-59_credicorp_capital_fiduciaria",
+      "tanda": 3,
       "codigo_entidad": "59",
       "codigo_negocio": "29133",
       "nombre": "FONDO DE INVERSIÓN COLECTIVA ABIERTO FIDUCREDICORP VISTA",
@@ -6731,7 +6759,7 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": null,
+      "_admin_id": "t3-59_credicorp_capital_fiduciaria",
       "ficha_url": null,
       "ficha_fecha": null
     },
@@ -6739,8 +6767,8 @@
       "id": "59-Credicorp Capital Fiduciaria S.A.-29133-510",
       "entidad_api": "Credicorp Capital Fiduciaria S.A.",
       "administradora": "Credicorp Capital Fiduciaria S.A.",
-      "admin_id": null,
-      "tanda": null,
+      "admin_id": "t3-59_credicorp_capital_fiduciaria",
+      "tanda": 3,
       "codigo_entidad": "59",
       "codigo_negocio": "29133",
       "nombre": "FONDO DE INVERSIÓN COLECTIVA ABIERTO FIDUCREDICORP VISTA",
@@ -6791,7 +6819,7 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": null,
+      "_admin_id": "t3-59_credicorp_capital_fiduciaria",
       "ficha_url": null,
       "ficha_fecha": null
     },
@@ -6799,8 +6827,8 @@
       "id": "59-Credicorp Capital Fiduciaria S.A.-29133-511",
       "entidad_api": "Credicorp Capital Fiduciaria S.A.",
       "administradora": "Credicorp Capital Fiduciaria S.A.",
-      "admin_id": null,
-      "tanda": null,
+      "admin_id": "t3-59_credicorp_capital_fiduciaria",
+      "tanda": 3,
       "codigo_entidad": "59",
       "codigo_negocio": "29133",
       "nombre": "FONDO DE INVERSIÓN COLECTIVA ABIERTO FIDUCREDICORP VISTA",
@@ -6851,7 +6879,7 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": null,
+      "_admin_id": "t3-59_credicorp_capital_fiduciaria",
       "ficha_url": null,
       "ficha_fecha": null
     },
@@ -6859,8 +6887,8 @@
       "id": "59-Credicorp Capital Fiduciaria S.A.-29133-512",
       "entidad_api": "Credicorp Capital Fiduciaria S.A.",
       "administradora": "Credicorp Capital Fiduciaria S.A.",
-      "admin_id": null,
-      "tanda": null,
+      "admin_id": "t3-59_credicorp_capital_fiduciaria",
+      "tanda": 3,
       "codigo_entidad": "59",
       "codigo_negocio": "29133",
       "nombre": "FONDO DE INVERSIÓN COLECTIVA ABIERTO FIDUCREDICORP VISTA",
@@ -6911,7 +6939,7 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": null,
+      "_admin_id": "t3-59_credicorp_capital_fiduciaria",
       "ficha_url": null,
       "ficha_fecha": null
     },
@@ -6919,8 +6947,8 @@
       "id": "59-Credicorp Capital Fiduciaria S.A.-29133-513",
       "entidad_api": "Credicorp Capital Fiduciaria S.A.",
       "administradora": "Credicorp Capital Fiduciaria S.A.",
-      "admin_id": null,
-      "tanda": null,
+      "admin_id": "t3-59_credicorp_capital_fiduciaria",
+      "tanda": 3,
       "codigo_entidad": "59",
       "codigo_negocio": "29133",
       "nombre": "FONDO DE INVERSIÓN COLECTIVA ABIERTO FIDUCREDICORP VISTA",
@@ -6971,7 +6999,7 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": null,
+      "_admin_id": "t3-59_credicorp_capital_fiduciaria",
       "ficha_url": null,
       "ficha_fecha": null
     },
@@ -6979,8 +7007,8 @@
       "id": "59-Credicorp Capital Fiduciaria S.A.-29133-514",
       "entidad_api": "Credicorp Capital Fiduciaria S.A.",
       "administradora": "Credicorp Capital Fiduciaria S.A.",
-      "admin_id": null,
-      "tanda": null,
+      "admin_id": "t3-59_credicorp_capital_fiduciaria",
+      "tanda": 3,
       "codigo_entidad": "59",
       "codigo_negocio": "29133",
       "nombre": "FONDO DE INVERSIÓN COLECTIVA ABIERTO FIDUCREDICORP VISTA",
@@ -7031,7 +7059,7 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": null,
+      "_admin_id": "t3-59_credicorp_capital_fiduciaria",
       "ficha_url": null,
       "ficha_fecha": null
     },
@@ -7518,9 +7546,9 @@
     {
       "id": "38-Fiduciaria Central S.A. Sigla Fiducentral S.A.-36570-521",
       "entidad_api": "Fiduciaria Central S.A. Sigla Fiducentral S.A.",
-      "administradora": "Fiduciaria Central S.A. Sigla Fiducentral S.A.",
-      "admin_id": null,
-      "tanda": null,
+      "administradora": "Fiduciaria Central S.A.",
+      "admin_id": "t3-38_fiduciaria_central",
+      "tanda": 3,
       "codigo_entidad": "38",
       "codigo_negocio": "36570",
       "nombre": "FONDO ABIERTO 1525 FIDUCENTRAL",
@@ -7571,16 +7599,16 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": null,
+      "_admin_id": "t3-38_fiduciaria_central",
       "ficha_url": null,
       "ficha_fecha": null
     },
     {
       "id": "38-Fiduciaria Central S.A. Sigla Fiducentral S.A.-36570-522",
       "entidad_api": "Fiduciaria Central S.A. Sigla Fiducentral S.A.",
-      "administradora": "Fiduciaria Central S.A. Sigla Fiducentral S.A.",
-      "admin_id": null,
-      "tanda": null,
+      "administradora": "Fiduciaria Central S.A.",
+      "admin_id": "t3-38_fiduciaria_central",
+      "tanda": 3,
       "codigo_entidad": "38",
       "codigo_negocio": "36570",
       "nombre": "FONDO ABIERTO 1525 FIDUCENTRAL",
@@ -7631,16 +7659,16 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": null,
+      "_admin_id": "t3-38_fiduciaria_central",
       "ficha_url": null,
       "ficha_fecha": null
     },
     {
       "id": "38-Fiduciaria Central S.A. Sigla Fiducentral S.A.-36570-523",
       "entidad_api": "Fiduciaria Central S.A. Sigla Fiducentral S.A.",
-      "administradora": "Fiduciaria Central S.A. Sigla Fiducentral S.A.",
-      "admin_id": null,
-      "tanda": null,
+      "administradora": "Fiduciaria Central S.A.",
+      "admin_id": "t3-38_fiduciaria_central",
+      "tanda": 3,
       "codigo_entidad": "38",
       "codigo_negocio": "36570",
       "nombre": "FONDO ABIERTO 1525 FIDUCENTRAL",
@@ -7691,16 +7719,16 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": null,
+      "_admin_id": "t3-38_fiduciaria_central",
       "ficha_url": null,
       "ficha_fecha": null
     },
     {
       "id": "38-Fiduciaria Central S.A. Sigla Fiducentral S.A.-36570-524",
       "entidad_api": "Fiduciaria Central S.A. Sigla Fiducentral S.A.",
-      "administradora": "Fiduciaria Central S.A. Sigla Fiducentral S.A.",
-      "admin_id": null,
-      "tanda": null,
+      "administradora": "Fiduciaria Central S.A.",
+      "admin_id": "t3-38_fiduciaria_central",
+      "tanda": 3,
       "codigo_entidad": "38",
       "codigo_negocio": "36570",
       "nombre": "FONDO ABIERTO 1525 FIDUCENTRAL",
@@ -7751,16 +7779,16 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": null,
+      "_admin_id": "t3-38_fiduciaria_central",
       "ficha_url": null,
       "ficha_fecha": null
     },
     {
       "id": "38-Fiduciaria Central S.A. Sigla Fiducentral S.A.-36570-525",
       "entidad_api": "Fiduciaria Central S.A. Sigla Fiducentral S.A.",
-      "administradora": "Fiduciaria Central S.A. Sigla Fiducentral S.A.",
-      "admin_id": null,
-      "tanda": null,
+      "administradora": "Fiduciaria Central S.A.",
+      "admin_id": "t3-38_fiduciaria_central",
+      "tanda": 3,
       "codigo_entidad": "38",
       "codigo_negocio": "36570",
       "nombre": "FONDO ABIERTO 1525 FIDUCENTRAL",
@@ -7811,16 +7839,16 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": null,
+      "_admin_id": "t3-38_fiduciaria_central",
       "ficha_url": null,
       "ficha_fecha": null
     },
     {
       "id": "38-Fiduciaria Central S.A. Sigla Fiducentral S.A.-36570-526",
       "entidad_api": "Fiduciaria Central S.A. Sigla Fiducentral S.A.",
-      "administradora": "Fiduciaria Central S.A. Sigla Fiducentral S.A.",
-      "admin_id": null,
-      "tanda": null,
+      "administradora": "Fiduciaria Central S.A.",
+      "admin_id": "t3-38_fiduciaria_central",
+      "tanda": 3,
       "codigo_entidad": "38",
       "codigo_negocio": "36570",
       "nombre": "FONDO ABIERTO 1525 FIDUCENTRAL",
@@ -7871,16 +7899,16 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": null,
+      "_admin_id": "t3-38_fiduciaria_central",
       "ficha_url": null,
       "ficha_fecha": null
     },
     {
       "id": "38-Fiduciaria Central S.A. Sigla Fiducentral S.A.-36570-527",
       "entidad_api": "Fiduciaria Central S.A. Sigla Fiducentral S.A.",
-      "administradora": "Fiduciaria Central S.A. Sigla Fiducentral S.A.",
-      "admin_id": null,
-      "tanda": null,
+      "administradora": "Fiduciaria Central S.A.",
+      "admin_id": "t3-38_fiduciaria_central",
+      "tanda": 3,
       "codigo_entidad": "38",
       "codigo_negocio": "36570",
       "nombre": "FONDO ABIERTO 1525 FIDUCENTRAL",
@@ -7931,7 +7959,7 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": null,
+      "_admin_id": "t3-38_fiduciaria_central",
       "ficha_url": null,
       "ficha_fecha": null
     },
@@ -11118,9 +11146,9 @@
     {
       "id": "26-Corredores Davivienda S.A.Comisionista De Bolsa-58347-501",
       "entidad_api": "Corredores Davivienda S.A.Comisionista De Bolsa",
-      "administradora": "Corredores Davivienda S.A.",
-      "admin_id": "t2-26_corredores_davivienda",
-      "tanda": 2,
+      "administradora": "Corredores Davivienda S.A.Comisionista De Bolsa",
+      "admin_id": null,
+      "tanda": null,
       "codigo_entidad": "26",
       "codigo_negocio": "58347",
       "nombre": "FIC INTERÉS",
@@ -11171,16 +11199,16 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": "t2-26_corredores_davivienda",
+      "_admin_id": null,
       "ficha_url": null,
       "ficha_fecha": null
     },
     {
       "id": "26-Corredores Davivienda S.A.Comisionista De Bolsa-58347-502",
       "entidad_api": "Corredores Davivienda S.A.Comisionista De Bolsa",
-      "administradora": "Corredores Davivienda S.A.",
-      "admin_id": "t2-26_corredores_davivienda",
-      "tanda": 2,
+      "administradora": "Corredores Davivienda S.A.Comisionista De Bolsa",
+      "admin_id": null,
+      "tanda": null,
       "codigo_entidad": "26",
       "codigo_negocio": "58347",
       "nombre": "FIC INTERÉS",
@@ -11231,16 +11259,16 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": "t2-26_corredores_davivienda",
+      "_admin_id": null,
       "ficha_url": null,
       "ficha_fecha": null
     },
     {
       "id": "26-Corredores Davivienda S.A.Comisionista De Bolsa-58347-503",
       "entidad_api": "Corredores Davivienda S.A.Comisionista De Bolsa",
-      "administradora": "Corredores Davivienda S.A.",
-      "admin_id": "t2-26_corredores_davivienda",
-      "tanda": 2,
+      "administradora": "Corredores Davivienda S.A.Comisionista De Bolsa",
+      "admin_id": null,
+      "tanda": null,
       "codigo_entidad": "26",
       "codigo_negocio": "58347",
       "nombre": "FIC INTERÉS",
@@ -11291,16 +11319,16 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": "t2-26_corredores_davivienda",
+      "_admin_id": null,
       "ficha_url": null,
       "ficha_fecha": null
     },
     {
       "id": "26-Corredores Davivienda S.A.Comisionista De Bolsa-58347-504",
       "entidad_api": "Corredores Davivienda S.A.Comisionista De Bolsa",
-      "administradora": "Corredores Davivienda S.A.",
-      "admin_id": "t2-26_corredores_davivienda",
-      "tanda": 2,
+      "administradora": "Corredores Davivienda S.A.Comisionista De Bolsa",
+      "admin_id": null,
+      "tanda": null,
       "codigo_entidad": "26",
       "codigo_negocio": "58347",
       "nombre": "FIC INTERÉS",
@@ -11351,16 +11379,16 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": "t2-26_corredores_davivienda",
+      "_admin_id": null,
       "ficha_url": null,
       "ficha_fecha": null
     },
     {
       "id": "26-Corredores Davivienda S.A.Comisionista De Bolsa-58347-505",
       "entidad_api": "Corredores Davivienda S.A.Comisionista De Bolsa",
-      "administradora": "Corredores Davivienda S.A.",
-      "admin_id": "t2-26_corredores_davivienda",
-      "tanda": 2,
+      "administradora": "Corredores Davivienda S.A.Comisionista De Bolsa",
+      "admin_id": null,
+      "tanda": null,
       "codigo_entidad": "26",
       "codigo_negocio": "58347",
       "nombre": "FIC INTERÉS",
@@ -11411,16 +11439,16 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": "t2-26_corredores_davivienda",
+      "_admin_id": null,
       "ficha_url": null,
       "ficha_fecha": null
     },
     {
       "id": "26-Corredores Davivienda S.A.Comisionista De Bolsa-58347-506",
       "entidad_api": "Corredores Davivienda S.A.Comisionista De Bolsa",
-      "administradora": "Corredores Davivienda S.A.",
-      "admin_id": "t2-26_corredores_davivienda",
-      "tanda": 2,
+      "administradora": "Corredores Davivienda S.A.Comisionista De Bolsa",
+      "admin_id": null,
+      "tanda": null,
       "codigo_entidad": "26",
       "codigo_negocio": "58347",
       "nombre": "FIC INTERÉS",
@@ -11471,16 +11499,16 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": "t2-26_corredores_davivienda",
+      "_admin_id": null,
       "ficha_url": null,
       "ficha_fecha": null
     },
     {
       "id": "26-Corredores Davivienda S.A.Comisionista De Bolsa-58347-507",
       "entidad_api": "Corredores Davivienda S.A.Comisionista De Bolsa",
-      "administradora": "Corredores Davivienda S.A.",
-      "admin_id": "t2-26_corredores_davivienda",
-      "tanda": 2,
+      "administradora": "Corredores Davivienda S.A.Comisionista De Bolsa",
+      "admin_id": null,
+      "tanda": null,
       "codigo_entidad": "26",
       "codigo_negocio": "58347",
       "nombre": "FIC INTERÉS",
@@ -11531,7 +11559,7 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": "t2-26_corredores_davivienda",
+      "_admin_id": null,
       "ficha_url": null,
       "ficha_fecha": null
     },
@@ -11539,8 +11567,8 @@
       "id": "14-Btg Pactual-58564-401",
       "entidad_api": "Btg Pactual",
       "administradora": "Btg Pactual",
-      "admin_id": "t2-14_btg_pactual",
-      "tanda": 2,
+      "admin_id": null,
+      "tanda": null,
       "codigo_entidad": "14",
       "codigo_negocio": "58564",
       "nombre": "FONDO DE INVERSIÓN COLECTIVA ABIERTO BTG PACTUAL LIQUIDEZ",
@@ -11591,7 +11619,7 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": "t2-14_btg_pactual",
+      "_admin_id": null,
       "ficha_url": null,
       "ficha_fecha": null
     },
@@ -11599,8 +11627,8 @@
       "id": "14-Btg Pactual-58564-402",
       "entidad_api": "Btg Pactual",
       "administradora": "Btg Pactual",
-      "admin_id": "t2-14_btg_pactual",
-      "tanda": 2,
+      "admin_id": null,
+      "tanda": null,
       "codigo_entidad": "14",
       "codigo_negocio": "58564",
       "nombre": "FONDO DE INVERSIÓN COLECTIVA ABIERTO BTG PACTUAL LIQUIDEZ",
@@ -11651,7 +11679,7 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": "t2-14_btg_pactual",
+      "_admin_id": null,
       "ficha_url": null,
       "ficha_fecha": null
     },
@@ -11659,8 +11687,8 @@
       "id": "14-Btg Pactual-58564-501",
       "entidad_api": "Btg Pactual",
       "administradora": "Btg Pactual",
-      "admin_id": "t2-14_btg_pactual",
-      "tanda": 2,
+      "admin_id": null,
+      "tanda": null,
       "codigo_entidad": "14",
       "codigo_negocio": "58564",
       "nombre": "FONDO DE INVERSIÓN COLECTIVA ABIERTO BTG PACTUAL LIQUIDEZ",
@@ -11711,7 +11739,7 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": "t2-14_btg_pactual",
+      "_admin_id": null,
       "ficha_url": null,
       "ficha_fecha": null
     },
@@ -11719,8 +11747,8 @@
       "id": "14-Btg Pactual-58564-502",
       "entidad_api": "Btg Pactual",
       "administradora": "Btg Pactual",
-      "admin_id": "t2-14_btg_pactual",
-      "tanda": 2,
+      "admin_id": null,
+      "tanda": null,
       "codigo_entidad": "14",
       "codigo_negocio": "58564",
       "nombre": "FONDO DE INVERSIÓN COLECTIVA ABIERTO BTG PACTUAL LIQUIDEZ",
@@ -11771,7 +11799,7 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": "t2-14_btg_pactual",
+      "_admin_id": null,
       "ficha_url": null,
       "ficha_fecha": null
     },
@@ -11779,8 +11807,8 @@
       "id": "14-Btg Pactual-58564-503",
       "entidad_api": "Btg Pactual",
       "administradora": "Btg Pactual",
-      "admin_id": "t2-14_btg_pactual",
-      "tanda": 2,
+      "admin_id": null,
+      "tanda": null,
       "codigo_entidad": "14",
       "codigo_negocio": "58564",
       "nombre": "FONDO DE INVERSIÓN COLECTIVA ABIERTO BTG PACTUAL LIQUIDEZ",
@@ -11831,7 +11859,7 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": "t2-14_btg_pactual",
+      "_admin_id": null,
       "ficha_url": null,
       "ficha_fecha": null
     },
@@ -11839,8 +11867,8 @@
       "id": "14-Btg Pactual-58564-602",
       "entidad_api": "Btg Pactual",
       "administradora": "Btg Pactual",
-      "admin_id": "t2-14_btg_pactual",
-      "tanda": 2,
+      "admin_id": null,
+      "tanda": null,
       "codigo_entidad": "14",
       "codigo_negocio": "58564",
       "nombre": "FONDO DE INVERSIÓN COLECTIVA ABIERTO BTG PACTUAL LIQUIDEZ",
@@ -11891,7 +11919,7 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": "t2-14_btg_pactual",
+      "_admin_id": null,
       "ficha_url": null,
       "ficha_fecha": null
     },
@@ -12019,8 +12047,8 @@
       "id": "14-Btg Pactual-58699-403",
       "entidad_api": "Btg Pactual",
       "administradora": "Btg Pactual",
-      "admin_id": "t2-14_btg_pactual",
-      "tanda": 2,
+      "admin_id": null,
+      "tanda": null,
       "codigo_entidad": "14",
       "codigo_negocio": "58699",
       "nombre": "FONDO DE INVERSIÓN COLECTIVA ABIERTO CON PACTO DE PERMANENCIA BTG PACTUAL ACCIONES COLOMBIA",
@@ -12071,7 +12099,7 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": "t2-14_btg_pactual",
+      "_admin_id": null,
       "ficha_url": null,
       "ficha_fecha": null
     },
@@ -12079,8 +12107,8 @@
       "id": "14-Btg Pactual-58699-404",
       "entidad_api": "Btg Pactual",
       "administradora": "Btg Pactual",
-      "admin_id": "t2-14_btg_pactual",
-      "tanda": 2,
+      "admin_id": null,
+      "tanda": null,
       "codigo_entidad": "14",
       "codigo_negocio": "58699",
       "nombre": "FONDO DE INVERSIÓN COLECTIVA ABIERTO CON PACTO DE PERMANENCIA BTG PACTUAL ACCIONES COLOMBIA",
@@ -12131,7 +12159,7 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": "t2-14_btg_pactual",
+      "_admin_id": null,
       "ficha_url": null,
       "ficha_fecha": null
     },
@@ -12139,8 +12167,8 @@
       "id": "14-Btg Pactual-58699-406",
       "entidad_api": "Btg Pactual",
       "administradora": "Btg Pactual",
-      "admin_id": "t2-14_btg_pactual",
-      "tanda": 2,
+      "admin_id": null,
+      "tanda": null,
       "codigo_entidad": "14",
       "codigo_negocio": "58699",
       "nombre": "FONDO DE INVERSIÓN COLECTIVA ABIERTO CON PACTO DE PERMANENCIA BTG PACTUAL ACCIONES COLOMBIA",
@@ -12191,7 +12219,7 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": "t2-14_btg_pactual",
+      "_admin_id": null,
       "ficha_url": null,
       "ficha_fecha": null
     },
@@ -12199,8 +12227,8 @@
       "id": "14-Btg Pactual-58699-501",
       "entidad_api": "Btg Pactual",
       "administradora": "Btg Pactual",
-      "admin_id": "t2-14_btg_pactual",
-      "tanda": 2,
+      "admin_id": null,
+      "tanda": null,
       "codigo_entidad": "14",
       "codigo_negocio": "58699",
       "nombre": "FONDO DE INVERSIÓN COLECTIVA ABIERTO CON PACTO DE PERMANENCIA BTG PACTUAL ACCIONES COLOMBIA",
@@ -12251,7 +12279,7 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": "t2-14_btg_pactual",
+      "_admin_id": null,
       "ficha_url": null,
       "ficha_fecha": null
     },
@@ -12259,8 +12287,8 @@
       "id": "14-Btg Pactual-58699-503",
       "entidad_api": "Btg Pactual",
       "administradora": "Btg Pactual",
-      "admin_id": "t2-14_btg_pactual",
-      "tanda": 2,
+      "admin_id": null,
+      "tanda": null,
       "codigo_entidad": "14",
       "codigo_negocio": "58699",
       "nombre": "FONDO DE INVERSIÓN COLECTIVA ABIERTO CON PACTO DE PERMANENCIA BTG PACTUAL ACCIONES COLOMBIA",
@@ -12311,16 +12339,16 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": "t2-14_btg_pactual",
+      "_admin_id": null,
       "ficha_url": null,
       "ficha_fecha": null
     },
     {
       "id": "26-Corredores Davivienda S.A.Comisionista De Bolsa-58703-800",
       "entidad_api": "Corredores Davivienda S.A.Comisionista De Bolsa",
-      "administradora": "Corredores Davivienda S.A.",
-      "admin_id": "t2-26_corredores_davivienda",
-      "tanda": 2,
+      "administradora": "Corredores Davivienda S.A.Comisionista De Bolsa",
+      "admin_id": null,
+      "tanda": null,
       "codigo_entidad": "26",
       "codigo_negocio": "58703",
       "nombre": "FONDO DE CAPITAL PRIVADO CORREDORES CAPITAL I",
@@ -12371,7 +12399,7 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": "t2-26_corredores_davivienda",
+      "_admin_id": null,
       "ficha_url": null,
       "ficha_fecha": null
     },
@@ -12499,8 +12527,8 @@
       "id": "28-Credicorp Capital-58756-800",
       "entidad_api": "Credicorp Capital",
       "administradora": "Credicorp Capital",
-      "admin_id": "t2-28_credicorp_capital",
-      "tanda": 2,
+      "admin_id": null,
+      "tanda": null,
       "codigo_entidad": "28",
       "codigo_negocio": "58756",
       "nombre": "CREDICORP CAPITAL ALTA LIQUIDEZ",
@@ -12551,7 +12579,7 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": "t2-28_credicorp_capital",
+      "_admin_id": null,
       "ficha_url": null,
       "ficha_fecha": null
     },
@@ -12559,8 +12587,8 @@
       "id": "28-Credicorp Capital-58756-801",
       "entidad_api": "Credicorp Capital",
       "administradora": "Credicorp Capital",
-      "admin_id": "t2-28_credicorp_capital",
-      "tanda": 2,
+      "admin_id": null,
+      "tanda": null,
       "codigo_entidad": "28",
       "codigo_negocio": "58756",
       "nombre": "CREDICORP CAPITAL ALTA LIQUIDEZ",
@@ -12611,7 +12639,7 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": "t2-28_credicorp_capital",
+      "_admin_id": null,
       "ficha_url": null,
       "ficha_fecha": null
     },
@@ -12619,8 +12647,8 @@
       "id": "28-Credicorp Capital-58756-802",
       "entidad_api": "Credicorp Capital",
       "administradora": "Credicorp Capital",
-      "admin_id": "t2-28_credicorp_capital",
-      "tanda": 2,
+      "admin_id": null,
+      "tanda": null,
       "codigo_entidad": "28",
       "codigo_negocio": "58756",
       "nombre": "CREDICORP CAPITAL ALTA LIQUIDEZ",
@@ -12671,7 +12699,7 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": "t2-28_credicorp_capital",
+      "_admin_id": null,
       "ficha_url": null,
       "ficha_fecha": null
     },
@@ -12679,8 +12707,8 @@
       "id": "28-Credicorp Capital-58756-803",
       "entidad_api": "Credicorp Capital",
       "administradora": "Credicorp Capital",
-      "admin_id": "t2-28_credicorp_capital",
-      "tanda": 2,
+      "admin_id": null,
+      "tanda": null,
       "codigo_entidad": "28",
       "codigo_negocio": "58756",
       "nombre": "CREDICORP CAPITAL ALTA LIQUIDEZ",
@@ -12731,7 +12759,7 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": "t2-28_credicorp_capital",
+      "_admin_id": null,
       "ficha_url": null,
       "ficha_fecha": null
     },
@@ -12739,8 +12767,8 @@
       "id": "28-Credicorp Capital-58756-804",
       "entidad_api": "Credicorp Capital",
       "administradora": "Credicorp Capital",
-      "admin_id": "t2-28_credicorp_capital",
-      "tanda": 2,
+      "admin_id": null,
+      "tanda": null,
       "codigo_entidad": "28",
       "codigo_negocio": "58756",
       "nombre": "CREDICORP CAPITAL ALTA LIQUIDEZ",
@@ -12791,7 +12819,7 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": "t2-28_credicorp_capital",
+      "_admin_id": null,
       "ficha_url": null,
       "ficha_fecha": null
     },
@@ -12799,8 +12827,8 @@
       "id": "28-Credicorp Capital-58756-806",
       "entidad_api": "Credicorp Capital",
       "administradora": "Credicorp Capital",
-      "admin_id": "t2-28_credicorp_capital",
-      "tanda": 2,
+      "admin_id": null,
+      "tanda": null,
       "codigo_entidad": "28",
       "codigo_negocio": "58756",
       "nombre": "CREDICORP CAPITAL ALTA LIQUIDEZ",
@@ -12851,7 +12879,7 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": "t2-28_credicorp_capital",
+      "_admin_id": null,
       "ficha_url": null,
       "ficha_fecha": null
     },
@@ -12859,8 +12887,8 @@
       "id": "28-Credicorp Capital-58756-808",
       "entidad_api": "Credicorp Capital",
       "administradora": "Credicorp Capital",
-      "admin_id": "t2-28_credicorp_capital",
-      "tanda": 2,
+      "admin_id": null,
+      "tanda": null,
       "codigo_entidad": "28",
       "codigo_negocio": "58756",
       "nombre": "CREDICORP CAPITAL ALTA LIQUIDEZ",
@@ -12911,7 +12939,7 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": "t2-28_credicorp_capital",
+      "_admin_id": null,
       "ficha_url": null,
       "ficha_fecha": null
     },
@@ -12919,8 +12947,8 @@
       "id": "28-Credicorp Capital-58756-809",
       "entidad_api": "Credicorp Capital",
       "administradora": "Credicorp Capital",
-      "admin_id": "t2-28_credicorp_capital",
-      "tanda": 2,
+      "admin_id": null,
+      "tanda": null,
       "codigo_entidad": "28",
       "codigo_negocio": "58756",
       "nombre": "CREDICORP CAPITAL ALTA LIQUIDEZ",
@@ -12971,7 +12999,7 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": "t2-28_credicorp_capital",
+      "_admin_id": null,
       "ficha_url": null,
       "ficha_fecha": null
     },
@@ -12979,8 +13007,8 @@
       "id": "14-Btg Pactual-58877-401",
       "entidad_api": "Btg Pactual",
       "administradora": "Btg Pactual",
-      "admin_id": "t2-14_btg_pactual",
-      "tanda": 2,
+      "admin_id": null,
+      "tanda": null,
       "codigo_entidad": "14",
       "codigo_negocio": "58877",
       "nombre": "FONDO DE INVERSION COLECTIVA ABIERTO CON PACTO DE PERMANENCIA BTG PACTUAL RENTA FIJA COLOMBIA",
@@ -13031,7 +13059,7 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": "t2-14_btg_pactual",
+      "_admin_id": null,
       "ficha_url": null,
       "ficha_fecha": null
     },
@@ -13039,8 +13067,8 @@
       "id": "14-Btg Pactual-58877-402",
       "entidad_api": "Btg Pactual",
       "administradora": "Btg Pactual",
-      "admin_id": "t2-14_btg_pactual",
-      "tanda": 2,
+      "admin_id": null,
+      "tanda": null,
       "codigo_entidad": "14",
       "codigo_negocio": "58877",
       "nombre": "FONDO DE INVERSION COLECTIVA ABIERTO CON PACTO DE PERMANENCIA BTG PACTUAL RENTA FIJA COLOMBIA",
@@ -13091,7 +13119,7 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": "t2-14_btg_pactual",
+      "_admin_id": null,
       "ficha_url": null,
       "ficha_fecha": null
     },
@@ -13099,8 +13127,8 @@
       "id": "14-Btg Pactual-58877-403",
       "entidad_api": "Btg Pactual",
       "administradora": "Btg Pactual",
-      "admin_id": "t2-14_btg_pactual",
-      "tanda": 2,
+      "admin_id": null,
+      "tanda": null,
       "codigo_entidad": "14",
       "codigo_negocio": "58877",
       "nombre": "FONDO DE INVERSION COLECTIVA ABIERTO CON PACTO DE PERMANENCIA BTG PACTUAL RENTA FIJA COLOMBIA",
@@ -13151,7 +13179,7 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": "t2-14_btg_pactual",
+      "_admin_id": null,
       "ficha_url": null,
       "ficha_fecha": null
     },
@@ -13159,8 +13187,8 @@
       "id": "14-Btg Pactual-58877-501",
       "entidad_api": "Btg Pactual",
       "administradora": "Btg Pactual",
-      "admin_id": "t2-14_btg_pactual",
-      "tanda": 2,
+      "admin_id": null,
+      "tanda": null,
       "codigo_entidad": "14",
       "codigo_negocio": "58877",
       "nombre": "FONDO DE INVERSION COLECTIVA ABIERTO CON PACTO DE PERMANENCIA BTG PACTUAL RENTA FIJA COLOMBIA",
@@ -13211,7 +13239,7 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": "t2-14_btg_pactual",
+      "_admin_id": null,
       "ficha_url": null,
       "ficha_fecha": null
     },
@@ -13219,8 +13247,8 @@
       "id": "14-Btg Pactual-58877-502",
       "entidad_api": "Btg Pactual",
       "administradora": "Btg Pactual",
-      "admin_id": "t2-14_btg_pactual",
-      "tanda": 2,
+      "admin_id": null,
+      "tanda": null,
       "codigo_entidad": "14",
       "codigo_negocio": "58877",
       "nombre": "FONDO DE INVERSION COLECTIVA ABIERTO CON PACTO DE PERMANENCIA BTG PACTUAL RENTA FIJA COLOMBIA",
@@ -13271,7 +13299,7 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": "t2-14_btg_pactual",
+      "_admin_id": null,
       "ficha_url": null,
       "ficha_fecha": null
     },
@@ -13279,8 +13307,8 @@
       "id": "28-Credicorp Capital-58883-800",
       "entidad_api": "Credicorp Capital",
       "administradora": "Credicorp Capital",
-      "admin_id": "t2-28_credicorp_capital",
-      "tanda": 2,
+      "admin_id": null,
+      "tanda": null,
       "codigo_entidad": "28",
       "codigo_negocio": "58883",
       "nombre": "CREDICORP CAPITAL DEUDA CORPORATIVA",
@@ -13331,7 +13359,7 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": "t2-28_credicorp_capital",
+      "_admin_id": null,
       "ficha_url": null,
       "ficha_fecha": null
     },
@@ -13339,8 +13367,8 @@
       "id": "28-Credicorp Capital-58883-801",
       "entidad_api": "Credicorp Capital",
       "administradora": "Credicorp Capital",
-      "admin_id": "t2-28_credicorp_capital",
-      "tanda": 2,
+      "admin_id": null,
+      "tanda": null,
       "codigo_entidad": "28",
       "codigo_negocio": "58883",
       "nombre": "CREDICORP CAPITAL DEUDA CORPORATIVA",
@@ -13391,7 +13419,7 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": "t2-28_credicorp_capital",
+      "_admin_id": null,
       "ficha_url": null,
       "ficha_fecha": null
     },
@@ -13399,8 +13427,8 @@
       "id": "28-Credicorp Capital-58883-802",
       "entidad_api": "Credicorp Capital",
       "administradora": "Credicorp Capital",
-      "admin_id": "t2-28_credicorp_capital",
-      "tanda": 2,
+      "admin_id": null,
+      "tanda": null,
       "codigo_entidad": "28",
       "codigo_negocio": "58883",
       "nombre": "CREDICORP CAPITAL DEUDA CORPORATIVA",
@@ -13451,7 +13479,7 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": "t2-28_credicorp_capital",
+      "_admin_id": null,
       "ficha_url": null,
       "ficha_fecha": null
     },
@@ -13459,8 +13487,8 @@
       "id": "28-Credicorp Capital-58897-810",
       "entidad_api": "Credicorp Capital",
       "administradora": "Credicorp Capital",
-      "admin_id": "t2-28_credicorp_capital",
-      "tanda": 2,
+      "admin_id": null,
+      "tanda": null,
       "codigo_entidad": "28",
       "codigo_negocio": "58897",
       "nombre": "CREDICORP CAPITAL RENTA FIJA COLOMBIA",
@@ -13511,7 +13539,7 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": "t2-28_credicorp_capital",
+      "_admin_id": null,
       "ficha_url": null,
       "ficha_fecha": null
     },
@@ -13519,8 +13547,8 @@
       "id": "28-Credicorp Capital-58897-852",
       "entidad_api": "Credicorp Capital",
       "administradora": "Credicorp Capital",
-      "admin_id": "t2-28_credicorp_capital",
-      "tanda": 2,
+      "admin_id": null,
+      "tanda": null,
       "codigo_entidad": "28",
       "codigo_negocio": "58897",
       "nombre": "CREDICORP CAPITAL RENTA FIJA COLOMBIA",
@@ -13571,7 +13599,7 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": "t2-28_credicorp_capital",
+      "_admin_id": null,
       "ficha_url": null,
       "ficha_fecha": null
     },
@@ -13579,8 +13607,8 @@
       "id": "28-Credicorp Capital-58918-800",
       "entidad_api": "Credicorp Capital",
       "administradora": "Credicorp Capital",
-      "admin_id": "t2-28_credicorp_capital",
-      "tanda": 2,
+      "admin_id": null,
+      "tanda": null,
       "codigo_entidad": "28",
       "codigo_negocio": "58918",
       "nombre": "CREDICORP CAPITAL ACCIONES GLOBALES",
@@ -13631,7 +13659,7 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": "t2-28_credicorp_capital",
+      "_admin_id": null,
       "ficha_url": null,
       "ficha_fecha": null
     },
@@ -13639,8 +13667,8 @@
       "id": "28-Credicorp Capital-58918-801",
       "entidad_api": "Credicorp Capital",
       "administradora": "Credicorp Capital",
-      "admin_id": "t2-28_credicorp_capital",
-      "tanda": 2,
+      "admin_id": null,
+      "tanda": null,
       "codigo_entidad": "28",
       "codigo_negocio": "58918",
       "nombre": "CREDICORP CAPITAL ACCIONES GLOBALES",
@@ -13691,7 +13719,7 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": "t2-28_credicorp_capital",
+      "_admin_id": null,
       "ficha_url": null,
       "ficha_fecha": null
     },
@@ -13699,8 +13727,8 @@
       "id": "28-Credicorp Capital-58921-800",
       "entidad_api": "Credicorp Capital",
       "administradora": "Credicorp Capital",
-      "admin_id": "t2-28_credicorp_capital",
-      "tanda": 2,
+      "admin_id": null,
+      "tanda": null,
       "codigo_entidad": "28",
       "codigo_negocio": "58921",
       "nombre": "CREDICORP CAPITAL RENTA FIJA GLOBAL",
@@ -13751,7 +13779,7 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": "t2-28_credicorp_capital",
+      "_admin_id": null,
       "ficha_url": null,
       "ficha_fecha": null
     },
@@ -13759,8 +13787,8 @@
       "id": "28-Credicorp Capital-58921-801",
       "entidad_api": "Credicorp Capital",
       "administradora": "Credicorp Capital",
-      "admin_id": "t2-28_credicorp_capital",
-      "tanda": 2,
+      "admin_id": null,
+      "tanda": null,
       "codigo_entidad": "28",
       "codigo_negocio": "58921",
       "nombre": "CREDICORP CAPITAL RENTA FIJA GLOBAL",
@@ -13811,7 +13839,7 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": "t2-28_credicorp_capital",
+      "_admin_id": null,
       "ficha_url": null,
       "ficha_fecha": null
     },
@@ -13819,8 +13847,8 @@
       "id": "28-Credicorp Capital-58927-800",
       "entidad_api": "Credicorp Capital",
       "administradora": "Credicorp Capital",
-      "admin_id": "t2-28_credicorp_capital",
-      "tanda": 2,
+      "admin_id": null,
+      "tanda": null,
       "codigo_entidad": "28",
       "codigo_negocio": "58927",
       "nombre": "CREDICORP CAPITAL BALANCEADO III",
@@ -13871,16 +13899,16 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": "t2-28_credicorp_capital",
+      "_admin_id": null,
       "ficha_url": null,
       "ficha_fecha": null
     },
     {
       "id": "26-Corredores Davivienda S.A.Comisionista De Bolsa-58957-800",
       "entidad_api": "Corredores Davivienda S.A.Comisionista De Bolsa",
-      "administradora": "Corredores Davivienda S.A.",
-      "admin_id": "t2-26_corredores_davivienda",
-      "tanda": 2,
+      "administradora": "Corredores Davivienda S.A.Comisionista De Bolsa",
+      "admin_id": null,
+      "tanda": null,
       "codigo_entidad": "26",
       "codigo_negocio": "58957",
       "nombre": "FONDO DE CAPITAL PRIVADO INVERSOR COMPARTIMENTO A",
@@ -13931,16 +13959,16 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": "t2-26_corredores_davivienda",
+      "_admin_id": null,
       "ficha_url": null,
       "ficha_fecha": null
     },
     {
       "id": "26-Corredores Davivienda S.A.Comisionista De Bolsa-58958-800",
       "entidad_api": "Corredores Davivienda S.A.Comisionista De Bolsa",
-      "administradora": "Corredores Davivienda S.A.",
-      "admin_id": "t2-26_corredores_davivienda",
-      "tanda": 2,
+      "administradora": "Corredores Davivienda S.A.Comisionista De Bolsa",
+      "admin_id": null,
+      "tanda": null,
       "codigo_entidad": "26",
       "codigo_negocio": "58958",
       "nombre": "FONDO DE CAPITAL PRIVADO INVERSOR COMPARTIMENTO B",
@@ -13991,16 +14019,16 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": "t2-26_corredores_davivienda",
+      "_admin_id": null,
       "ficha_url": null,
       "ficha_fecha": null
     },
     {
       "id": "26-Corredores Davivienda S.A.Comisionista De Bolsa-59002-800",
       "entidad_api": "Corredores Davivienda S.A.Comisionista De Bolsa",
-      "administradora": "Corredores Davivienda S.A.",
-      "admin_id": "t2-26_corredores_davivienda",
-      "tanda": 2,
+      "administradora": "Corredores Davivienda S.A.Comisionista De Bolsa",
+      "admin_id": null,
+      "tanda": null,
       "codigo_entidad": "26",
       "codigo_negocio": "59002",
       "nombre": "FONDO DE CAPITAL PRIVADO ALTRA FCP II",
@@ -14051,16 +14079,16 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": "t2-26_corredores_davivienda",
+      "_admin_id": null,
       "ficha_url": null,
       "ficha_fecha": null
     },
     {
       "id": "26-Corredores Davivienda S.A.Comisionista De Bolsa-59008-800",
       "entidad_api": "Corredores Davivienda S.A.Comisionista De Bolsa",
-      "administradora": "Corredores Davivienda S.A.",
-      "admin_id": "t2-26_corredores_davivienda",
-      "tanda": 2,
+      "administradora": "Corredores Davivienda S.A.Comisionista De Bolsa",
+      "admin_id": null,
+      "tanda": null,
       "codigo_entidad": "26",
       "codigo_negocio": "59008",
       "nombre": "FONDO DE CAPITAL PRIVADO TC LATAM - COMPARTIMENTO A",
@@ -14111,16 +14139,16 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": "t2-26_corredores_davivienda",
+      "_admin_id": null,
       "ficha_url": null,
       "ficha_fecha": null
     },
     {
       "id": "26-Corredores Davivienda S.A.Comisionista De Bolsa-59009-800",
       "entidad_api": "Corredores Davivienda S.A.Comisionista De Bolsa",
-      "administradora": "Corredores Davivienda S.A.",
-      "admin_id": "t2-26_corredores_davivienda",
-      "tanda": 2,
+      "administradora": "Corredores Davivienda S.A.Comisionista De Bolsa",
+      "admin_id": null,
+      "tanda": null,
       "codigo_entidad": "26",
       "codigo_negocio": "59009",
       "nombre": "FONDO DE CAPITAL PRIVADO TC LATAM - COMPARTIMENTO B",
@@ -14171,16 +14199,16 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": "t2-26_corredores_davivienda",
+      "_admin_id": null,
       "ficha_url": null,
       "ficha_fecha": null
     },
     {
       "id": "26-Corredores Davivienda S.A.Comisionista De Bolsa-59012-800",
       "entidad_api": "Corredores Davivienda S.A.Comisionista De Bolsa",
-      "administradora": "Corredores Davivienda S.A.",
-      "admin_id": "t2-26_corredores_davivienda",
-      "tanda": 2,
+      "administradora": "Corredores Davivienda S.A.Comisionista De Bolsa",
+      "admin_id": null,
+      "tanda": null,
       "codigo_entidad": "26",
       "codigo_negocio": "59012",
       "nombre": "FONDO DE CAPITAL PRIVADO TC LATAM - COMPARTIMENTO C",
@@ -14231,16 +14259,16 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": "t2-26_corredores_davivienda",
+      "_admin_id": null,
       "ficha_url": null,
       "ficha_fecha": null
     },
     {
       "id": "26-Corredores Davivienda S.A.Comisionista De Bolsa-59014-800",
       "entidad_api": "Corredores Davivienda S.A.Comisionista De Bolsa",
-      "administradora": "Corredores Davivienda S.A.",
-      "admin_id": "t2-26_corredores_davivienda",
-      "tanda": 2,
+      "administradora": "Corredores Davivienda S.A.Comisionista De Bolsa",
+      "admin_id": null,
+      "tanda": null,
       "codigo_entidad": "26",
       "codigo_negocio": "59014",
       "nombre": "FONDO DE CAPITAL PRIVADO TC LATAM - COMPARTIMENTO D",
@@ -14291,16 +14319,16 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": "t2-26_corredores_davivienda",
+      "_admin_id": null,
       "ficha_url": null,
       "ficha_fecha": null
     },
     {
       "id": "26-Corredores Davivienda S.A.Comisionista De Bolsa-59076-501",
       "entidad_api": "Corredores Davivienda S.A.Comisionista De Bolsa",
-      "administradora": "Corredores Davivienda S.A.",
-      "admin_id": "t2-26_corredores_davivienda",
-      "tanda": 2,
+      "administradora": "Corredores Davivienda S.A.Comisionista De Bolsa",
+      "admin_id": null,
+      "tanda": null,
       "codigo_entidad": "26",
       "codigo_negocio": "59076",
       "nombre": "FIC RENTA FIJA MEDIANO PLAZO MULTIESCALA",
@@ -14351,16 +14379,16 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": "t2-26_corredores_davivienda",
+      "_admin_id": null,
       "ficha_url": null,
       "ficha_fecha": null
     },
     {
       "id": "26-Corredores Davivienda S.A.Comisionista De Bolsa-59076-503",
       "entidad_api": "Corredores Davivienda S.A.Comisionista De Bolsa",
-      "administradora": "Corredores Davivienda S.A.",
-      "admin_id": "t2-26_corredores_davivienda",
-      "tanda": 2,
+      "administradora": "Corredores Davivienda S.A.Comisionista De Bolsa",
+      "admin_id": null,
+      "tanda": null,
       "codigo_entidad": "26",
       "codigo_negocio": "59076",
       "nombre": "FIC RENTA FIJA MEDIANO PLAZO MULTIESCALA",
@@ -14411,16 +14439,16 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": "t2-26_corredores_davivienda",
+      "_admin_id": null,
       "ficha_url": null,
       "ficha_fecha": null
     },
     {
       "id": "26-Corredores Davivienda S.A.Comisionista De Bolsa-59078-501",
       "entidad_api": "Corredores Davivienda S.A.Comisionista De Bolsa",
-      "administradora": "Corredores Davivienda S.A.",
-      "admin_id": "t2-26_corredores_davivienda",
-      "tanda": 2,
+      "administradora": "Corredores Davivienda S.A.Comisionista De Bolsa",
+      "admin_id": null,
+      "tanda": null,
       "codigo_entidad": "26",
       "codigo_negocio": "59078",
       "nombre": "FONDO DE INVERSIÓN COLECTIVA DIVERSIFICADO MODERADO",
@@ -14471,16 +14499,16 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": "t2-26_corredores_davivienda",
+      "_admin_id": null,
       "ficha_url": null,
       "ficha_fecha": null
     },
     {
       "id": "26-Corredores Davivienda S.A.Comisionista De Bolsa-59079-501",
       "entidad_api": "Corredores Davivienda S.A.Comisionista De Bolsa",
-      "administradora": "Corredores Davivienda S.A.",
-      "admin_id": "t2-26_corredores_davivienda",
-      "tanda": 2,
+      "administradora": "Corredores Davivienda S.A.Comisionista De Bolsa",
+      "admin_id": null,
+      "tanda": null,
       "codigo_entidad": "26",
       "codigo_negocio": "59079",
       "nombre": "FIC ACCIONES GLOBALES",
@@ -14531,16 +14559,16 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": "t2-26_corredores_davivienda",
+      "_admin_id": null,
       "ficha_url": null,
       "ficha_fecha": null
     },
     {
       "id": "26-Corredores Davivienda S.A.Comisionista De Bolsa-59079-503",
       "entidad_api": "Corredores Davivienda S.A.Comisionista De Bolsa",
-      "administradora": "Corredores Davivienda S.A.",
-      "admin_id": "t2-26_corredores_davivienda",
-      "tanda": 2,
+      "administradora": "Corredores Davivienda S.A.Comisionista De Bolsa",
+      "admin_id": null,
+      "tanda": null,
       "codigo_entidad": "26",
       "codigo_negocio": "59079",
       "nombre": "FIC ACCIONES GLOBALES",
@@ -14591,7 +14619,7 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": "t2-26_corredores_davivienda",
+      "_admin_id": null,
       "ficha_url": null,
       "ficha_fecha": null
     },
@@ -14599,8 +14627,8 @@
       "id": "28-Credicorp Capital-59105-800",
       "entidad_api": "Credicorp Capital",
       "administradora": "Credicorp Capital",
-      "admin_id": "t2-28_credicorp_capital",
-      "tanda": 2,
+      "admin_id": null,
+      "tanda": null,
       "codigo_entidad": "28",
       "codigo_negocio": "59105",
       "nombre": "CREDICORP CAPITAL ACCIONES COLOMBIA",
@@ -14651,7 +14679,7 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": "t2-28_credicorp_capital",
+      "_admin_id": null,
       "ficha_url": null,
       "ficha_fecha": null
     },
@@ -14659,8 +14687,8 @@
       "id": "28-Credicorp Capital-59105-801",
       "entidad_api": "Credicorp Capital",
       "administradora": "Credicorp Capital",
-      "admin_id": "t2-28_credicorp_capital",
-      "tanda": 2,
+      "admin_id": null,
+      "tanda": null,
       "codigo_entidad": "28",
       "codigo_negocio": "59105",
       "nombre": "CREDICORP CAPITAL ACCIONES COLOMBIA",
@@ -14711,7 +14739,7 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": "t2-28_credicorp_capital",
+      "_admin_id": null,
       "ficha_url": null,
       "ficha_fecha": null
     },
@@ -14719,8 +14747,8 @@
       "id": "28-Credicorp Capital-59105-802",
       "entidad_api": "Credicorp Capital",
       "administradora": "Credicorp Capital",
-      "admin_id": "t2-28_credicorp_capital",
-      "tanda": 2,
+      "admin_id": null,
+      "tanda": null,
       "codigo_entidad": "28",
       "codigo_negocio": "59105",
       "nombre": "CREDICORP CAPITAL ACCIONES COLOMBIA",
@@ -14771,7 +14799,7 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": "t2-28_credicorp_capital",
+      "_admin_id": null,
       "ficha_url": null,
       "ficha_fecha": null
     },
@@ -14779,8 +14807,8 @@
       "id": "28-Credicorp Capital-59105-803",
       "entidad_api": "Credicorp Capital",
       "administradora": "Credicorp Capital",
-      "admin_id": "t2-28_credicorp_capital",
-      "tanda": 2,
+      "admin_id": null,
+      "tanda": null,
       "codigo_entidad": "28",
       "codigo_negocio": "59105",
       "nombre": "CREDICORP CAPITAL ACCIONES COLOMBIA",
@@ -14831,16 +14859,16 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": "t2-28_credicorp_capital",
+      "_admin_id": null,
       "ficha_url": null,
       "ficha_fecha": null
     },
     {
       "id": "26-Corredores Davivienda S.A.Comisionista De Bolsa-59143-800",
       "entidad_api": "Corredores Davivienda S.A.Comisionista De Bolsa",
-      "administradora": "Corredores Davivienda S.A.",
-      "admin_id": "t2-26_corredores_davivienda",
-      "tanda": 2,
+      "administradora": "Corredores Davivienda S.A.Comisionista De Bolsa",
+      "admin_id": null,
+      "tanda": null,
       "codigo_entidad": "26",
       "codigo_negocio": "59143",
       "nombre": "FONDO DE CAPITAL PRIVADO TEKA COLOMBIA I COMPARTIMENTO GP",
@@ -14891,16 +14919,16 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": "t2-26_corredores_davivienda",
+      "_admin_id": null,
       "ficha_url": null,
       "ficha_fecha": null
     },
     {
       "id": "26-Corredores Davivienda S.A.Comisionista De Bolsa-59144-800",
       "entidad_api": "Corredores Davivienda S.A.Comisionista De Bolsa",
-      "administradora": "Corredores Davivienda S.A.",
-      "admin_id": "t2-26_corredores_davivienda",
-      "tanda": 2,
+      "administradora": "Corredores Davivienda S.A.Comisionista De Bolsa",
+      "admin_id": null,
+      "tanda": null,
       "codigo_entidad": "26",
       "codigo_negocio": "59144",
       "nombre": "FONDO DE CAPITAL PRIVADO TEKA COLOMBIA I COMPARTIMENTO LP",
@@ -14951,7 +14979,7 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": "t2-26_corredores_davivienda",
+      "_admin_id": null,
       "ficha_url": null,
       "ficha_fecha": null
     },
@@ -15379,8 +15407,8 @@
       "id": "28-Credicorp Capital-59501-800",
       "entidad_api": "Credicorp Capital",
       "administradora": "Credicorp Capital",
-      "admin_id": "t2-28_credicorp_capital",
-      "tanda": 2,
+      "admin_id": null,
+      "tanda": null,
       "codigo_entidad": "28",
       "codigo_negocio": "59501",
       "nombre": "INMOVAL FONDO INMOBILIARIO",
@@ -15431,7 +15459,7 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": "t2-28_credicorp_capital",
+      "_admin_id": null,
       "ficha_url": null,
       "ficha_fecha": null
     },
@@ -15919,8 +15947,8 @@
       "id": "14-Btg Pactual-60273-401",
       "entidad_api": "Btg Pactual",
       "administradora": "Btg Pactual",
-      "admin_id": "t2-14_btg_pactual",
-      "tanda": 2,
+      "admin_id": null,
+      "tanda": null,
       "codigo_entidad": "14",
       "codigo_negocio": "60273",
       "nombre": "FONDO DE INVERSIÓN COLECTIVA CERRADO BTG PACTUAL CRÉDITO",
@@ -15971,7 +15999,7 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": "t2-14_btg_pactual",
+      "_admin_id": null,
       "ficha_url": null,
       "ficha_fecha": null
     },
@@ -15979,8 +16007,8 @@
       "id": "14-Btg Pactual-60273-515",
       "entidad_api": "Btg Pactual",
       "administradora": "Btg Pactual",
-      "admin_id": "t2-14_btg_pactual",
-      "tanda": 2,
+      "admin_id": null,
+      "tanda": null,
       "codigo_entidad": "14",
       "codigo_negocio": "60273",
       "nombre": "FONDO DE INVERSIÓN COLECTIVA CERRADO BTG PACTUAL CRÉDITO",
@@ -16031,7 +16059,7 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": "t2-14_btg_pactual",
+      "_admin_id": null,
       "ficha_url": null,
       "ficha_fecha": null
     },
@@ -16099,8 +16127,8 @@
       "id": "14-Btg Pactual-60348-402",
       "entidad_api": "Btg Pactual",
       "administradora": "Btg Pactual",
-      "admin_id": "t2-14_btg_pactual",
-      "tanda": 2,
+      "admin_id": null,
+      "tanda": null,
       "codigo_entidad": "14",
       "codigo_negocio": "60348",
       "nombre": "FONDO DE INVERSIÓN COLECTIVA INMOBILIARIO VISUM RENTAS INMOBILIARIAS",
@@ -16151,7 +16179,7 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": "t2-14_btg_pactual",
+      "_admin_id": null,
       "ficha_url": null,
       "ficha_fecha": null
     },
@@ -16159,8 +16187,8 @@
       "id": "73-Citivalores-60678-800",
       "entidad_api": "Citivalores",
       "administradora": "Citivalores",
-      "admin_id": "t2-73_citivalores",
-      "tanda": 2,
+      "admin_id": null,
+      "tanda": null,
       "codigo_entidad": "73",
       "codigo_negocio": "60678",
       "nombre": "FONDO BURSÁTIL ISHARES MSCI COLCAP",
@@ -16211,7 +16239,7 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": "t2-73_citivalores",
+      "_admin_id": null,
       "ficha_url": null,
       "ficha_fecha": null
     },
@@ -16219,8 +16247,8 @@
       "id": "28-Credicorp Capital-61112-801",
       "entidad_api": "Credicorp Capital",
       "administradora": "Credicorp Capital",
-      "admin_id": "t2-28_credicorp_capital",
-      "tanda": 2,
+      "admin_id": null,
+      "tanda": null,
       "codigo_entidad": "28",
       "codigo_negocio": "61112",
       "nombre": "COMPARTIMENTO DEUDA PRIVADA INFRAESTRUCTURA I",
@@ -16271,7 +16299,7 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": "t2-28_credicorp_capital",
+      "_admin_id": null,
       "ficha_url": null,
       "ficha_fecha": null
     },
@@ -16279,8 +16307,8 @@
       "id": "28-Credicorp Capital-61112-802",
       "entidad_api": "Credicorp Capital",
       "administradora": "Credicorp Capital",
-      "admin_id": "t2-28_credicorp_capital",
-      "tanda": 2,
+      "admin_id": null,
+      "tanda": null,
       "codigo_entidad": "28",
       "codigo_negocio": "61112",
       "nombre": "COMPARTIMENTO DEUDA PRIVADA INFRAESTRUCTURA I",
@@ -16331,7 +16359,7 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": "t2-28_credicorp_capital",
+      "_admin_id": null,
       "ficha_url": null,
       "ficha_fecha": null
     },
@@ -16339,8 +16367,8 @@
       "id": "28-Credicorp Capital-61112-803",
       "entidad_api": "Credicorp Capital",
       "administradora": "Credicorp Capital",
-      "admin_id": "t2-28_credicorp_capital",
-      "tanda": 2,
+      "admin_id": null,
+      "tanda": null,
       "codigo_entidad": "28",
       "codigo_negocio": "61112",
       "nombre": "COMPARTIMENTO DEUDA PRIVADA INFRAESTRUCTURA I",
@@ -16391,7 +16419,7 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": "t2-28_credicorp_capital",
+      "_admin_id": null,
       "ficha_url": null,
       "ficha_fecha": null
     },
@@ -16938,9 +16966,9 @@
     {
       "id": "26-Corredores Davivienda S.A.Comisionista De Bolsa-65731-800",
       "entidad_api": "Corredores Davivienda S.A.Comisionista De Bolsa",
-      "administradora": "Corredores Davivienda S.A.",
-      "admin_id": "t2-26_corredores_davivienda",
-      "tanda": 2,
+      "administradora": "Corredores Davivienda S.A.Comisionista De Bolsa",
+      "admin_id": null,
+      "tanda": null,
       "codigo_entidad": "26",
       "codigo_negocio": "65731",
       "nombre": "FONDO DE CAPITAL PRIVADO TC LATAM - COMPARTIMENTO E TC LATAM",
@@ -16991,16 +17019,16 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": "t2-26_corredores_davivienda",
+      "_admin_id": null,
       "ficha_url": null,
       "ficha_fecha": null
     },
     {
       "id": "26-Corredores Davivienda S.A.Comisionista De Bolsa-65733-800",
       "entidad_api": "Corredores Davivienda S.A.Comisionista De Bolsa",
-      "administradora": "Corredores Davivienda S.A.",
-      "admin_id": "t2-26_corredores_davivienda",
-      "tanda": 2,
+      "administradora": "Corredores Davivienda S.A.Comisionista De Bolsa",
+      "admin_id": null,
+      "tanda": null,
       "codigo_entidad": "26",
       "codigo_negocio": "65733",
       "nombre": "FONDO DE CAPITAL PRIVADO TC LATAM - COMPARTIMENTO F TC LATAM",
@@ -17051,16 +17079,16 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": "t2-26_corredores_davivienda",
+      "_admin_id": null,
       "ficha_url": null,
       "ficha_fecha": null
     },
     {
       "id": "26-Corredores Davivienda S.A.Comisionista De Bolsa-65734-800",
       "entidad_api": "Corredores Davivienda S.A.Comisionista De Bolsa",
-      "administradora": "Corredores Davivienda S.A.",
-      "admin_id": "t2-26_corredores_davivienda",
-      "tanda": 2,
+      "administradora": "Corredores Davivienda S.A.Comisionista De Bolsa",
+      "admin_id": null,
+      "tanda": null,
       "codigo_entidad": "26",
       "codigo_negocio": "65734",
       "nombre": "FONDO DE CAPITAL PRIVADO TC LATAM - COMPARTIMENTO G TC LATAM",
@@ -17111,7 +17139,7 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": "t2-26_corredores_davivienda",
+      "_admin_id": null,
       "ficha_url": null,
       "ficha_fecha": null
     },
@@ -17238,9 +17266,9 @@
     {
       "id": "26-Corredores Davivienda S.A.Comisionista De Bolsa-66082-800",
       "entidad_api": "Corredores Davivienda S.A.Comisionista De Bolsa",
-      "administradora": "Corredores Davivienda S.A.",
-      "admin_id": "t2-26_corredores_davivienda",
-      "tanda": 2,
+      "administradora": "Corredores Davivienda S.A.Comisionista De Bolsa",
+      "admin_id": null,
+      "tanda": null,
       "codigo_entidad": "26",
       "codigo_negocio": "66082",
       "nombre": "FONDO DE INVERSIÓN COLECTIVA INMOBILIARIO DE RENTA DAVIVIENDA CORREDORES",
@@ -17291,7 +17319,7 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": "t2-26_corredores_davivienda",
+      "_admin_id": null,
       "ficha_url": null,
       "ficha_fecha": null
     },
@@ -17479,8 +17507,8 @@
       "id": "28-Credicorp Capital-67066-817",
       "entidad_api": "Credicorp Capital",
       "administradora": "Credicorp Capital",
-      "admin_id": "t2-28_credicorp_capital",
-      "tanda": 2,
+      "admin_id": null,
+      "tanda": null,
       "codigo_entidad": "28",
       "codigo_negocio": "67066",
       "nombre": "CREDICORP CAPITAL DEUDA CORPORATIVA LATAM",
@@ -17531,7 +17559,7 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": "t2-28_credicorp_capital",
+      "_admin_id": null,
       "ficha_url": null,
       "ficha_fecha": null
     },
@@ -17539,8 +17567,8 @@
       "id": "28-Credicorp Capital-67066-818",
       "entidad_api": "Credicorp Capital",
       "administradora": "Credicorp Capital",
-      "admin_id": "t2-28_credicorp_capital",
-      "tanda": 2,
+      "admin_id": null,
+      "tanda": null,
       "codigo_entidad": "28",
       "codigo_negocio": "67066",
       "nombre": "CREDICORP CAPITAL DEUDA CORPORATIVA LATAM",
@@ -17591,7 +17619,7 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": "t2-28_credicorp_capital",
+      "_admin_id": null,
       "ficha_url": null,
       "ficha_fecha": null
     },
@@ -18559,8 +18587,8 @@
       "id": "39-Fiduagraria S.A.-69536-516",
       "entidad_api": "Fiduagraria S.A.",
       "administradora": "Fiduagraria S.A.",
-      "admin_id": null,
-      "tanda": null,
+      "admin_id": "t3-39_fiduagraria",
+      "tanda": 3,
       "codigo_entidad": "39",
       "codigo_negocio": "69536",
       "nombre": "FONDO DE INVERSION COLECTIVA ABIERTO CONFIRENTA",
@@ -18611,7 +18639,7 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": null,
+      "_admin_id": "t3-39_fiduagraria",
       "ficha_url": null,
       "ficha_fecha": null
     },
@@ -18619,8 +18647,8 @@
       "id": "39-Fiduagraria S.A.-69536-719",
       "entidad_api": "Fiduagraria S.A.",
       "administradora": "Fiduagraria S.A.",
-      "admin_id": null,
-      "tanda": null,
+      "admin_id": "t3-39_fiduagraria",
+      "tanda": 3,
       "codigo_entidad": "39",
       "codigo_negocio": "69536",
       "nombre": "FONDO DE INVERSION COLECTIVA ABIERTO CONFIRENTA",
@@ -18671,7 +18699,7 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": null,
+      "_admin_id": "t3-39_fiduagraria",
       "ficha_url": null,
       "ficha_fecha": null
     },
@@ -18679,8 +18707,8 @@
       "id": "39-Fiduagraria S.A.-69536-723",
       "entidad_api": "Fiduagraria S.A.",
       "administradora": "Fiduagraria S.A.",
-      "admin_id": null,
-      "tanda": null,
+      "admin_id": "t3-39_fiduagraria",
+      "tanda": 3,
       "codigo_entidad": "39",
       "codigo_negocio": "69536",
       "nombre": "FONDO DE INVERSION COLECTIVA ABIERTO CONFIRENTA",
@@ -18731,7 +18759,7 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": null,
+      "_admin_id": "t3-39_fiduagraria",
       "ficha_url": null,
       "ficha_fecha": null
     },
@@ -18739,8 +18767,8 @@
       "id": "39-Fiduagraria S.A.-69536-724",
       "entidad_api": "Fiduagraria S.A.",
       "administradora": "Fiduagraria S.A.",
-      "admin_id": null,
-      "tanda": null,
+      "admin_id": "t3-39_fiduagraria",
+      "tanda": 3,
       "codigo_entidad": "39",
       "codigo_negocio": "69536",
       "nombre": "FONDO DE INVERSION COLECTIVA ABIERTO CONFIRENTA",
@@ -18791,7 +18819,7 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": null,
+      "_admin_id": "t3-39_fiduagraria",
       "ficha_url": null,
       "ficha_fecha": null
     },
@@ -18799,8 +18827,8 @@
       "id": "39-Fiduagraria S.A.-69537-408",
       "entidad_api": "Fiduagraria S.A.",
       "administradora": "Fiduagraria S.A.",
-      "admin_id": null,
-      "tanda": null,
+      "admin_id": "t3-39_fiduagraria",
+      "tanda": 3,
       "codigo_entidad": "39",
       "codigo_negocio": "69537",
       "nombre": "FONDO DE INVERSION COLECTIVA ABIERTO FIC 600",
@@ -18851,7 +18879,7 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": null,
+      "_admin_id": "t3-39_fiduagraria",
       "ficha_url": null,
       "ficha_fecha": null
     },
@@ -18859,8 +18887,8 @@
       "id": "39-Fiduagraria S.A.-69537-502",
       "entidad_api": "Fiduagraria S.A.",
       "administradora": "Fiduagraria S.A.",
-      "admin_id": null,
-      "tanda": null,
+      "admin_id": "t3-39_fiduagraria",
+      "tanda": 3,
       "codigo_entidad": "39",
       "codigo_negocio": "69537",
       "nombre": "FONDO DE INVERSION COLECTIVA ABIERTO FIC 600",
@@ -18911,7 +18939,7 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": null,
+      "_admin_id": "t3-39_fiduagraria",
       "ficha_url": null,
       "ficha_fecha": null
     },
@@ -18919,8 +18947,8 @@
       "id": "39-Fiduagraria S.A.-69537-503",
       "entidad_api": "Fiduagraria S.A.",
       "administradora": "Fiduagraria S.A.",
-      "admin_id": null,
-      "tanda": null,
+      "admin_id": "t3-39_fiduagraria",
+      "tanda": 3,
       "codigo_entidad": "39",
       "codigo_negocio": "69537",
       "nombre": "FONDO DE INVERSION COLECTIVA ABIERTO FIC 600",
@@ -18971,7 +18999,7 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": null,
+      "_admin_id": "t3-39_fiduagraria",
       "ficha_url": null,
       "ficha_fecha": null
     },
@@ -18979,8 +19007,8 @@
       "id": "39-Fiduagraria S.A.-69537-705",
       "entidad_api": "Fiduagraria S.A.",
       "administradora": "Fiduagraria S.A.",
-      "admin_id": null,
-      "tanda": null,
+      "admin_id": "t3-39_fiduagraria",
+      "tanda": 3,
       "codigo_entidad": "39",
       "codigo_negocio": "69537",
       "nombre": "FONDO DE INVERSION COLECTIVA ABIERTO FIC 600",
@@ -19031,7 +19059,7 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": null,
+      "_admin_id": "t3-39_fiduagraria",
       "ficha_url": null,
       "ficha_fecha": null
     },
@@ -19039,8 +19067,8 @@
       "id": "39-Fiduagraria S.A.-69537-706",
       "entidad_api": "Fiduagraria S.A.",
       "administradora": "Fiduagraria S.A.",
-      "admin_id": null,
-      "tanda": null,
+      "admin_id": "t3-39_fiduagraria",
+      "tanda": 3,
       "codigo_entidad": "39",
       "codigo_negocio": "69537",
       "nombre": "FONDO DE INVERSION COLECTIVA ABIERTO FIC 600",
@@ -19091,7 +19119,7 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": null,
+      "_admin_id": "t3-39_fiduagraria",
       "ficha_url": null,
       "ficha_fecha": null
     },
@@ -19099,8 +19127,8 @@
       "id": "39-Fiduagraria S.A.-69537-707",
       "entidad_api": "Fiduagraria S.A.",
       "administradora": "Fiduagraria S.A.",
-      "admin_id": null,
-      "tanda": null,
+      "admin_id": "t3-39_fiduagraria",
+      "tanda": 3,
       "codigo_entidad": "39",
       "codigo_negocio": "69537",
       "nombre": "FONDO DE INVERSION COLECTIVA ABIERTO FIC 600",
@@ -19151,7 +19179,7 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": null,
+      "_admin_id": "t3-39_fiduagraria",
       "ficha_url": null,
       "ficha_fecha": null
     },
@@ -19159,8 +19187,8 @@
       "id": "39-Fiduagraria S.A.-69537-709",
       "entidad_api": "Fiduagraria S.A.",
       "administradora": "Fiduagraria S.A.",
-      "admin_id": null,
-      "tanda": null,
+      "admin_id": "t3-39_fiduagraria",
+      "tanda": 3,
       "codigo_entidad": "39",
       "codigo_negocio": "69537",
       "nombre": "FONDO DE INVERSION COLECTIVA ABIERTO FIC 600",
@@ -19211,7 +19239,7 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": null,
+      "_admin_id": "t3-39_fiduagraria",
       "ficha_url": null,
       "ficha_fecha": null
     },
@@ -19219,8 +19247,8 @@
       "id": "39-Fiduagraria S.A.-69537-710",
       "entidad_api": "Fiduagraria S.A.",
       "administradora": "Fiduagraria S.A.",
-      "admin_id": null,
-      "tanda": null,
+      "admin_id": "t3-39_fiduagraria",
+      "tanda": 3,
       "codigo_entidad": "39",
       "codigo_negocio": "69537",
       "nombre": "FONDO DE INVERSION COLECTIVA ABIERTO FIC 600",
@@ -19271,7 +19299,7 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": null,
+      "_admin_id": "t3-39_fiduagraria",
       "ficha_url": null,
       "ficha_fecha": null
     },
@@ -19279,8 +19307,8 @@
       "id": "39-Fiduagraria S.A.-69537-711",
       "entidad_api": "Fiduagraria S.A.",
       "administradora": "Fiduagraria S.A.",
-      "admin_id": null,
-      "tanda": null,
+      "admin_id": "t3-39_fiduagraria",
+      "tanda": 3,
       "codigo_entidad": "39",
       "codigo_negocio": "69537",
       "nombre": "FONDO DE INVERSION COLECTIVA ABIERTO FIC 600",
@@ -19331,7 +19359,7 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": null,
+      "_admin_id": "t3-39_fiduagraria",
       "ficha_url": null,
       "ficha_fecha": null
     },
@@ -19339,8 +19367,8 @@
       "id": "39-Fiduagraria S.A.-69537-712",
       "entidad_api": "Fiduagraria S.A.",
       "administradora": "Fiduagraria S.A.",
-      "admin_id": null,
-      "tanda": null,
+      "admin_id": "t3-39_fiduagraria",
+      "tanda": 3,
       "codigo_entidad": "39",
       "codigo_negocio": "69537",
       "nombre": "FONDO DE INVERSION COLECTIVA ABIERTO FIC 600",
@@ -19391,7 +19419,7 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": null,
+      "_admin_id": "t3-39_fiduagraria",
       "ficha_url": null,
       "ficha_fecha": null
     },
@@ -19399,8 +19427,8 @@
       "id": "39-Fiduagraria S.A.-69537-713",
       "entidad_api": "Fiduagraria S.A.",
       "administradora": "Fiduagraria S.A.",
-      "admin_id": null,
-      "tanda": null,
+      "admin_id": "t3-39_fiduagraria",
+      "tanda": 3,
       "codigo_entidad": "39",
       "codigo_negocio": "69537",
       "nombre": "FONDO DE INVERSION COLECTIVA ABIERTO FIC 600",
@@ -19451,7 +19479,7 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": null,
+      "_admin_id": "t3-39_fiduagraria",
       "ficha_url": null,
       "ficha_fecha": null
     },
@@ -19459,8 +19487,8 @@
       "id": "39-Fiduagraria S.A.-69537-714",
       "entidad_api": "Fiduagraria S.A.",
       "administradora": "Fiduagraria S.A.",
-      "admin_id": null,
-      "tanda": null,
+      "admin_id": "t3-39_fiduagraria",
+      "tanda": 3,
       "codigo_entidad": "39",
       "codigo_negocio": "69537",
       "nombre": "FONDO DE INVERSION COLECTIVA ABIERTO FIC 600",
@@ -19511,7 +19539,7 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": null,
+      "_admin_id": "t3-39_fiduagraria",
       "ficha_url": null,
       "ficha_fecha": null
     },
@@ -19519,8 +19547,8 @@
       "id": "39-Fiduagraria S.A.-69537-715",
       "entidad_api": "Fiduagraria S.A.",
       "administradora": "Fiduagraria S.A.",
-      "admin_id": null,
-      "tanda": null,
+      "admin_id": "t3-39_fiduagraria",
+      "tanda": 3,
       "codigo_entidad": "39",
       "codigo_negocio": "69537",
       "nombre": "FONDO DE INVERSION COLECTIVA ABIERTO FIC 600",
@@ -19571,7 +19599,7 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": null,
+      "_admin_id": "t3-39_fiduagraria",
       "ficha_url": null,
       "ficha_fecha": null
     },
@@ -20059,8 +20087,8 @@
       "id": "14-Btg Pactual-71258-401",
       "entidad_api": "Btg Pactual",
       "administradora": "Btg Pactual",
-      "admin_id": "t2-14_btg_pactual",
-      "tanda": 2,
+      "admin_id": null,
+      "tanda": null,
       "codigo_entidad": "14",
       "codigo_negocio": "71258",
       "nombre": "FONDO DE INVERSION COLECTIVA ABIERTO CON PACTO DE PERMANENCIA BTG PACTUAL ACCIONES INTERNACIONALES",
@@ -20111,7 +20139,7 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": "t2-14_btg_pactual",
+      "_admin_id": null,
       "ficha_url": null,
       "ficha_fecha": null
     },
@@ -20119,8 +20147,8 @@
       "id": "14-Btg Pactual-71258-402",
       "entidad_api": "Btg Pactual",
       "administradora": "Btg Pactual",
-      "admin_id": "t2-14_btg_pactual",
-      "tanda": 2,
+      "admin_id": null,
+      "tanda": null,
       "codigo_entidad": "14",
       "codigo_negocio": "71258",
       "nombre": "FONDO DE INVERSION COLECTIVA ABIERTO CON PACTO DE PERMANENCIA BTG PACTUAL ACCIONES INTERNACIONALES",
@@ -20171,7 +20199,7 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": "t2-14_btg_pactual",
+      "_admin_id": null,
       "ficha_url": null,
       "ficha_fecha": null
     },
@@ -20179,8 +20207,8 @@
       "id": "14-Btg Pactual-71258-403",
       "entidad_api": "Btg Pactual",
       "administradora": "Btg Pactual",
-      "admin_id": "t2-14_btg_pactual",
-      "tanda": 2,
+      "admin_id": null,
+      "tanda": null,
       "codigo_entidad": "14",
       "codigo_negocio": "71258",
       "nombre": "FONDO DE INVERSION COLECTIVA ABIERTO CON PACTO DE PERMANENCIA BTG PACTUAL ACCIONES INTERNACIONALES",
@@ -20231,7 +20259,7 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": "t2-14_btg_pactual",
+      "_admin_id": null,
       "ficha_url": null,
       "ficha_fecha": null
     },
@@ -20239,8 +20267,8 @@
       "id": "14-Btg Pactual-71258-501",
       "entidad_api": "Btg Pactual",
       "administradora": "Btg Pactual",
-      "admin_id": "t2-14_btg_pactual",
-      "tanda": 2,
+      "admin_id": null,
+      "tanda": null,
       "codigo_entidad": "14",
       "codigo_negocio": "71258",
       "nombre": "FONDO DE INVERSION COLECTIVA ABIERTO CON PACTO DE PERMANENCIA BTG PACTUAL ACCIONES INTERNACIONALES",
@@ -20291,7 +20319,7 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": "t2-14_btg_pactual",
+      "_admin_id": null,
       "ficha_url": null,
       "ficha_fecha": null
     },
@@ -20299,8 +20327,8 @@
       "id": "14-Btg Pactual-71258-503",
       "entidad_api": "Btg Pactual",
       "administradora": "Btg Pactual",
-      "admin_id": "t2-14_btg_pactual",
-      "tanda": 2,
+      "admin_id": null,
+      "tanda": null,
       "codigo_entidad": "14",
       "codigo_negocio": "71258",
       "nombre": "FONDO DE INVERSION COLECTIVA ABIERTO CON PACTO DE PERMANENCIA BTG PACTUAL ACCIONES INTERNACIONALES",
@@ -20351,7 +20379,7 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": "t2-14_btg_pactual",
+      "_admin_id": null,
       "ficha_url": null,
       "ficha_fecha": null
     },
@@ -20359,8 +20387,8 @@
       "id": "14-Btg Pactual-71259-402",
       "entidad_api": "Btg Pactual",
       "administradora": "Btg Pactual",
-      "admin_id": "t2-14_btg_pactual",
-      "tanda": 2,
+      "admin_id": null,
+      "tanda": null,
       "codigo_entidad": "14",
       "codigo_negocio": "71259",
       "nombre": "FONDO DE INVERSIÓN COLECTIVA ABIERTO CON PACTO DE PERMANENCIA BTG PACTUAL RENTA FIJA INTERNACIONAL",
@@ -20411,7 +20439,7 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": "t2-14_btg_pactual",
+      "_admin_id": null,
       "ficha_url": null,
       "ficha_fecha": null
     },
@@ -20419,8 +20447,8 @@
       "id": "14-Btg Pactual-71259-403",
       "entidad_api": "Btg Pactual",
       "administradora": "Btg Pactual",
-      "admin_id": "t2-14_btg_pactual",
-      "tanda": 2,
+      "admin_id": null,
+      "tanda": null,
       "codigo_entidad": "14",
       "codigo_negocio": "71259",
       "nombre": "FONDO DE INVERSIÓN COLECTIVA ABIERTO CON PACTO DE PERMANENCIA BTG PACTUAL RENTA FIJA INTERNACIONAL",
@@ -20471,7 +20499,7 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": "t2-14_btg_pactual",
+      "_admin_id": null,
       "ficha_url": null,
       "ficha_fecha": null
     },
@@ -20479,8 +20507,8 @@
       "id": "14-Btg Pactual-71259-501",
       "entidad_api": "Btg Pactual",
       "administradora": "Btg Pactual",
-      "admin_id": "t2-14_btg_pactual",
-      "tanda": 2,
+      "admin_id": null,
+      "tanda": null,
       "codigo_entidad": "14",
       "codigo_negocio": "71259",
       "nombre": "FONDO DE INVERSIÓN COLECTIVA ABIERTO CON PACTO DE PERMANENCIA BTG PACTUAL RENTA FIJA INTERNACIONAL",
@@ -20531,7 +20559,7 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": "t2-14_btg_pactual",
+      "_admin_id": null,
       "ficha_url": null,
       "ficha_fecha": null
     },
@@ -20539,8 +20567,8 @@
       "id": "14-Btg Pactual-71259-502",
       "entidad_api": "Btg Pactual",
       "administradora": "Btg Pactual",
-      "admin_id": "t2-14_btg_pactual",
-      "tanda": 2,
+      "admin_id": null,
+      "tanda": null,
       "codigo_entidad": "14",
       "codigo_negocio": "71259",
       "nombre": "FONDO DE INVERSIÓN COLECTIVA ABIERTO CON PACTO DE PERMANENCIA BTG PACTUAL RENTA FIJA INTERNACIONAL",
@@ -20591,7 +20619,7 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": "t2-14_btg_pactual",
+      "_admin_id": null,
       "ficha_url": null,
       "ficha_fecha": null
     },
@@ -20719,8 +20747,8 @@
       "id": "28-Credicorp Capital-71846-801",
       "entidad_api": "Credicorp Capital",
       "administradora": "Credicorp Capital",
-      "admin_id": "t2-28_credicorp_capital",
-      "tanda": 2,
+      "admin_id": null,
+      "tanda": null,
       "codigo_entidad": "28",
       "codigo_negocio": "71846",
       "nombre": "FCP 4G CREDICORP CAPITAL - SURA AM COMP LIQUIDEZ I",
@@ -20771,7 +20799,7 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": "t2-28_credicorp_capital",
+      "_admin_id": null,
       "ficha_url": null,
       "ficha_fecha": null
     },
@@ -20779,8 +20807,8 @@
       "id": "28-Credicorp Capital-71846-803",
       "entidad_api": "Credicorp Capital",
       "administradora": "Credicorp Capital",
-      "admin_id": "t2-28_credicorp_capital",
-      "tanda": 2,
+      "admin_id": null,
+      "tanda": null,
       "codigo_entidad": "28",
       "codigo_negocio": "71846",
       "nombre": "FCP 4G CREDICORP CAPITAL - SURA AM COMP LIQUIDEZ I",
@@ -20831,7 +20859,7 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": "t2-28_credicorp_capital",
+      "_admin_id": null,
       "ficha_url": null,
       "ficha_fecha": null
     },
@@ -20839,8 +20867,8 @@
       "id": "28-Credicorp Capital-71846-804",
       "entidad_api": "Credicorp Capital",
       "administradora": "Credicorp Capital",
-      "admin_id": "t2-28_credicorp_capital",
-      "tanda": 2,
+      "admin_id": null,
+      "tanda": null,
       "codigo_entidad": "28",
       "codigo_negocio": "71846",
       "nombre": "FCP 4G CREDICORP CAPITAL - SURA AM COMP LIQUIDEZ I",
@@ -20891,7 +20919,7 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": "t2-28_credicorp_capital",
+      "_admin_id": null,
       "ficha_url": null,
       "ficha_fecha": null
     },
@@ -20899,8 +20927,8 @@
       "id": "28-Credicorp Capital-71846-805",
       "entidad_api": "Credicorp Capital",
       "administradora": "Credicorp Capital",
-      "admin_id": "t2-28_credicorp_capital",
-      "tanda": 2,
+      "admin_id": null,
+      "tanda": null,
       "codigo_entidad": "28",
       "codigo_negocio": "71846",
       "nombre": "FCP 4G CREDICORP CAPITAL - SURA AM COMP LIQUIDEZ I",
@@ -20951,7 +20979,7 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": "t2-28_credicorp_capital",
+      "_admin_id": null,
       "ficha_url": null,
       "ficha_fecha": null
     },
@@ -21378,9 +21406,9 @@
     {
       "id": "26-Corredores Davivienda S.A.Comisionista De Bolsa-72899-501",
       "entidad_api": "Corredores Davivienda S.A.Comisionista De Bolsa",
-      "administradora": "Corredores Davivienda S.A.",
-      "admin_id": "t2-26_corredores_davivienda",
-      "tanda": 2,
+      "administradora": "Corredores Davivienda S.A.Comisionista De Bolsa",
+      "admin_id": null,
+      "tanda": null,
       "codigo_entidad": "26",
       "codigo_negocio": "72899",
       "nombre": "FONDO DE CAPITAL PRIVADO INMOBILIARIO GRUPO PEGASUS COLOMBIA FONDO I COMPARTIMENTO 1 PEGASUS VIVIEN",
@@ -21431,16 +21459,16 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": "t2-26_corredores_davivienda",
+      "_admin_id": null,
       "ficha_url": null,
       "ficha_fecha": null
     },
     {
       "id": "26-Corredores Davivienda S.A.Comisionista De Bolsa-72899-801",
       "entidad_api": "Corredores Davivienda S.A.Comisionista De Bolsa",
-      "administradora": "Corredores Davivienda S.A.",
-      "admin_id": "t2-26_corredores_davivienda",
-      "tanda": 2,
+      "administradora": "Corredores Davivienda S.A.Comisionista De Bolsa",
+      "admin_id": null,
+      "tanda": null,
       "codigo_entidad": "26",
       "codigo_negocio": "72899",
       "nombre": "FONDO DE CAPITAL PRIVADO INMOBILIARIO GRUPO PEGASUS COLOMBIA FONDO I COMPARTIMENTO 1 PEGASUS VIVIEN",
@@ -21491,16 +21519,16 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": "t2-26_corredores_davivienda",
+      "_admin_id": null,
       "ficha_url": null,
       "ficha_fecha": null
     },
     {
       "id": "26-Corredores Davivienda S.A.Comisionista De Bolsa-72904-800",
       "entidad_api": "Corredores Davivienda S.A.Comisionista De Bolsa",
-      "administradora": "Corredores Davivienda S.A.",
-      "admin_id": "t2-26_corredores_davivienda",
-      "tanda": 2,
+      "administradora": "Corredores Davivienda S.A.Comisionista De Bolsa",
+      "admin_id": null,
+      "tanda": null,
       "codigo_entidad": "26",
       "codigo_negocio": "72904",
       "nombre": "FONDO DE CAPITAL PRIVADO PALADIN REALTY COLOMBIA COMPARTIMENTO A",
@@ -21551,16 +21579,16 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": "t2-26_corredores_davivienda",
+      "_admin_id": null,
       "ficha_url": null,
       "ficha_fecha": null
     },
     {
       "id": "26-Corredores Davivienda S.A.Comisionista De Bolsa-72905-800",
       "entidad_api": "Corredores Davivienda S.A.Comisionista De Bolsa",
-      "administradora": "Corredores Davivienda S.A.",
-      "admin_id": "t2-26_corredores_davivienda",
-      "tanda": 2,
+      "administradora": "Corredores Davivienda S.A.Comisionista De Bolsa",
+      "admin_id": null,
+      "tanda": null,
       "codigo_entidad": "26",
       "codigo_negocio": "72905",
       "nombre": "FONDO DE CAPITAL PRIVADO PALADIN REALTY COLOMBIA COMPARTIMENTO B",
@@ -21611,16 +21639,16 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": "t2-26_corredores_davivienda",
+      "_admin_id": null,
       "ficha_url": null,
       "ficha_fecha": null
     },
     {
       "id": "26-Corredores Davivienda S.A.Comisionista De Bolsa-72906-800",
       "entidad_api": "Corredores Davivienda S.A.Comisionista De Bolsa",
-      "administradora": "Corredores Davivienda S.A.",
-      "admin_id": "t2-26_corredores_davivienda",
-      "tanda": 2,
+      "administradora": "Corredores Davivienda S.A.Comisionista De Bolsa",
+      "admin_id": null,
+      "tanda": null,
       "codigo_entidad": "26",
       "codigo_negocio": "72906",
       "nombre": "FONDO DE CAPITAL PRIVADO PALADIN REALTY COLOMBIA COMPARTIMENTO C",
@@ -21671,7 +21699,7 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": "t2-26_corredores_davivienda",
+      "_admin_id": null,
       "ficha_url": null,
       "ficha_fecha": null
     },
@@ -21798,9 +21826,9 @@
     {
       "id": "38-Fiduciaria Central S.A. Sigla Fiducentral S.A.-73579-800",
       "entidad_api": "Fiduciaria Central S.A. Sigla Fiducentral S.A.",
-      "administradora": "Fiduciaria Central S.A. Sigla Fiducentral S.A.",
-      "admin_id": null,
-      "tanda": null,
+      "administradora": "Fiduciaria Central S.A.",
+      "admin_id": "t3-38_fiduciaria_central",
+      "tanda": 3,
       "codigo_entidad": "38",
       "codigo_negocio": "73579",
       "nombre": "FCP - VALOR FORESTAL - CAUCHO 01 (EN LIQUIDACIÓN)",
@@ -21851,16 +21879,16 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": null,
+      "_admin_id": "t3-38_fiduciaria_central",
       "ficha_url": null,
       "ficha_fecha": null
     },
     {
       "id": "38-Fiduciaria Central S.A. Sigla Fiducentral S.A.-73581-800",
       "entidad_api": "Fiduciaria Central S.A. Sigla Fiducentral S.A.",
-      "administradora": "Fiduciaria Central S.A. Sigla Fiducentral S.A.",
-      "admin_id": null,
-      "tanda": null,
+      "administradora": "Fiduciaria Central S.A.",
+      "admin_id": "t3-38_fiduciaria_central",
+      "tanda": 3,
       "codigo_entidad": "38",
       "codigo_negocio": "73581",
       "nombre": "FCP VALOR FORESTAL CAUCHO 2 (EN LIQUIDACIÓN)",
@@ -21911,16 +21939,16 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": null,
+      "_admin_id": "t3-38_fiduciaria_central",
       "ficha_url": null,
       "ficha_fecha": null
     },
     {
       "id": "38-Fiduciaria Central S.A. Sigla Fiducentral S.A.-73583-800",
       "entidad_api": "Fiduciaria Central S.A. Sigla Fiducentral S.A.",
-      "administradora": "Fiduciaria Central S.A. Sigla Fiducentral S.A.",
-      "admin_id": null,
-      "tanda": null,
+      "administradora": "Fiduciaria Central S.A.",
+      "admin_id": "t3-38_fiduciaria_central",
+      "tanda": 3,
       "codigo_entidad": "38",
       "codigo_negocio": "73583",
       "nombre": "FCP - VALOR FORESTAL - CAUCHO 03(EN LIQUIDACIÓN)",
@@ -21971,16 +21999,16 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": null,
+      "_admin_id": "t3-38_fiduciaria_central",
       "ficha_url": null,
       "ficha_fecha": null
     },
     {
       "id": "38-Fiduciaria Central S.A. Sigla Fiducentral S.A.-73585-800",
       "entidad_api": "Fiduciaria Central S.A. Sigla Fiducentral S.A.",
-      "administradora": "Fiduciaria Central S.A. Sigla Fiducentral S.A.",
-      "admin_id": null,
-      "tanda": null,
+      "administradora": "Fiduciaria Central S.A.",
+      "admin_id": "t3-38_fiduciaria_central",
+      "tanda": 3,
       "codigo_entidad": "38",
       "codigo_negocio": "73585",
       "nombre": "FCP - VALOR FORESTAL - CAUCHO 04 (EN LIQUIDACIÓN)",
@@ -22031,16 +22059,16 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": null,
+      "_admin_id": "t3-38_fiduciaria_central",
       "ficha_url": null,
       "ficha_fecha": null
     },
     {
       "id": "38-Fiduciaria Central S.A. Sigla Fiducentral S.A.-73586-800",
       "entidad_api": "Fiduciaria Central S.A. Sigla Fiducentral S.A.",
-      "administradora": "Fiduciaria Central S.A. Sigla Fiducentral S.A.",
-      "admin_id": null,
-      "tanda": null,
+      "administradora": "Fiduciaria Central S.A.",
+      "admin_id": "t3-38_fiduciaria_central",
+      "tanda": 3,
       "codigo_entidad": "38",
       "codigo_negocio": "73586",
       "nombre": "FCP - VALOR FORESTAL - CAUCHO 05(EN LIQUIDACIÓN)",
@@ -22091,16 +22119,16 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": null,
+      "_admin_id": "t3-38_fiduciaria_central",
       "ficha_url": null,
       "ficha_fecha": null
     },
     {
       "id": "38-Fiduciaria Central S.A. Sigla Fiducentral S.A.-73587-800",
       "entidad_api": "Fiduciaria Central S.A. Sigla Fiducentral S.A.",
-      "administradora": "Fiduciaria Central S.A. Sigla Fiducentral S.A.",
-      "admin_id": null,
-      "tanda": null,
+      "administradora": "Fiduciaria Central S.A.",
+      "admin_id": "t3-38_fiduciaria_central",
+      "tanda": 3,
       "codigo_entidad": "38",
       "codigo_negocio": "73587",
       "nombre": "FCP - VALOR FORESTAL - CAUCHO 06(EN LIQUIDACIÓN)",
@@ -22151,16 +22179,16 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": null,
+      "_admin_id": "t3-38_fiduciaria_central",
       "ficha_url": null,
       "ficha_fecha": null
     },
     {
       "id": "38-Fiduciaria Central S.A. Sigla Fiducentral S.A.-73588-800",
       "entidad_api": "Fiduciaria Central S.A. Sigla Fiducentral S.A.",
-      "administradora": "Fiduciaria Central S.A. Sigla Fiducentral S.A.",
-      "admin_id": null,
-      "tanda": null,
+      "administradora": "Fiduciaria Central S.A.",
+      "admin_id": "t3-38_fiduciaria_central",
+      "tanda": 3,
       "codigo_entidad": "38",
       "codigo_negocio": "73588",
       "nombre": "FCP VALOR FORESTAL CAUCHO 7 (EN LIQUIDACIÓN)",
@@ -22211,16 +22239,16 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": null,
+      "_admin_id": "t3-38_fiduciaria_central",
       "ficha_url": null,
       "ficha_fecha": null
     },
     {
       "id": "38-Fiduciaria Central S.A. Sigla Fiducentral S.A.-73589-800",
       "entidad_api": "Fiduciaria Central S.A. Sigla Fiducentral S.A.",
-      "administradora": "Fiduciaria Central S.A. Sigla Fiducentral S.A.",
-      "admin_id": null,
-      "tanda": null,
+      "administradora": "Fiduciaria Central S.A.",
+      "admin_id": "t3-38_fiduciaria_central",
+      "tanda": 3,
       "codigo_entidad": "38",
       "codigo_negocio": "73589",
       "nombre": "FCP VALOR FORESTAL CAUCHO 8 (EN LIQUIDACIÓN)",
@@ -22271,16 +22299,16 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": null,
+      "_admin_id": "t3-38_fiduciaria_central",
       "ficha_url": null,
       "ficha_fecha": null
     },
     {
       "id": "38-Fiduciaria Central S.A. Sigla Fiducentral S.A.-73590-800",
       "entidad_api": "Fiduciaria Central S.A. Sigla Fiducentral S.A.",
-      "administradora": "Fiduciaria Central S.A. Sigla Fiducentral S.A.",
-      "admin_id": null,
-      "tanda": null,
+      "administradora": "Fiduciaria Central S.A.",
+      "admin_id": "t3-38_fiduciaria_central",
+      "tanda": 3,
       "codigo_entidad": "38",
       "codigo_negocio": "73590",
       "nombre": "FCP - VALOR FORESTAL - CAUCHO 09 (EN LIQUIDACIÓN)",
@@ -22331,16 +22359,16 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": null,
+      "_admin_id": "t3-38_fiduciaria_central",
       "ficha_url": null,
       "ficha_fecha": null
     },
     {
       "id": "38-Fiduciaria Central S.A. Sigla Fiducentral S.A.-73591-800",
       "entidad_api": "Fiduciaria Central S.A. Sigla Fiducentral S.A.",
-      "administradora": "Fiduciaria Central S.A. Sigla Fiducentral S.A.",
-      "admin_id": null,
-      "tanda": null,
+      "administradora": "Fiduciaria Central S.A.",
+      "admin_id": "t3-38_fiduciaria_central",
+      "tanda": 3,
       "codigo_entidad": "38",
       "codigo_negocio": "73591",
       "nombre": "FCP - VALOR FORESTAL - CAUCHO 10 (EN LIQUIDACIÓN)",
@@ -22391,16 +22419,16 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": null,
+      "_admin_id": "t3-38_fiduciaria_central",
       "ficha_url": null,
       "ficha_fecha": null
     },
     {
       "id": "38-Fiduciaria Central S.A. Sigla Fiducentral S.A.-73592-800",
       "entidad_api": "Fiduciaria Central S.A. Sigla Fiducentral S.A.",
-      "administradora": "Fiduciaria Central S.A. Sigla Fiducentral S.A.",
-      "admin_id": null,
-      "tanda": null,
+      "administradora": "Fiduciaria Central S.A.",
+      "admin_id": "t3-38_fiduciaria_central",
+      "tanda": 3,
       "codigo_entidad": "38",
       "codigo_negocio": "73592",
       "nombre": "FCP VALOR FORESTAL CAUCHO 11 (EN LIQUIDACIÓN)",
@@ -22451,16 +22479,16 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": null,
+      "_admin_id": "t3-38_fiduciaria_central",
       "ficha_url": null,
       "ficha_fecha": null
     },
     {
       "id": "38-Fiduciaria Central S.A. Sigla Fiducentral S.A.-73593-800",
       "entidad_api": "Fiduciaria Central S.A. Sigla Fiducentral S.A.",
-      "administradora": "Fiduciaria Central S.A. Sigla Fiducentral S.A.",
-      "admin_id": null,
-      "tanda": null,
+      "administradora": "Fiduciaria Central S.A.",
+      "admin_id": "t3-38_fiduciaria_central",
+      "tanda": 3,
       "codigo_entidad": "38",
       "codigo_negocio": "73593",
       "nombre": "FCP VALOR FORESTAL CACAO 01 (EN LIQUIDACIÓN)",
@@ -22511,7 +22539,7 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": null,
+      "_admin_id": "t3-38_fiduciaria_central",
       "ficha_url": null,
       "ficha_fecha": null
     },
@@ -22758,9 +22786,9 @@
     {
       "id": "26-Corredores Davivienda S.A.Comisionista De Bolsa-76407-800",
       "entidad_api": "Corredores Davivienda S.A.Comisionista De Bolsa",
-      "administradora": "Corredores Davivienda S.A.",
-      "admin_id": "t2-26_corredores_davivienda",
-      "tanda": 2,
+      "administradora": "Corredores Davivienda S.A.Comisionista De Bolsa",
+      "admin_id": null,
+      "tanda": null,
       "codigo_entidad": "26",
       "codigo_negocio": "76407",
       "nombre": "FONDO DE CAPITAL PRIVADO MALLPLAZA - COMPARTIMENTO UNO",
@@ -22811,7 +22839,7 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": "t2-26_corredores_davivienda",
+      "_admin_id": null,
       "ficha_url": null,
       "ficha_fecha": null
     },
@@ -23178,9 +23206,9 @@
     {
       "id": "26-Corredores Davivienda S.A.Comisionista De Bolsa-77049-800",
       "entidad_api": "Corredores Davivienda S.A.Comisionista De Bolsa",
-      "administradora": "Corredores Davivienda S.A.",
-      "admin_id": "t2-26_corredores_davivienda",
-      "tanda": 2,
+      "administradora": "Corredores Davivienda S.A.Comisionista De Bolsa",
+      "admin_id": null,
+      "tanda": null,
       "codigo_entidad": "26",
       "codigo_negocio": "77049",
       "nombre": "FONDO DE CAPITAL PRIVADO MALLPLAZA - COMPARTIMENTO AS",
@@ -23231,16 +23259,16 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": "t2-26_corredores_davivienda",
+      "_admin_id": null,
       "ficha_url": null,
       "ficha_fecha": null
     },
     {
       "id": "26-Corredores Davivienda S.A.Comisionista De Bolsa-77050-800",
       "entidad_api": "Corredores Davivienda S.A.Comisionista De Bolsa",
-      "administradora": "Corredores Davivienda S.A.",
-      "admin_id": "t2-26_corredores_davivienda",
-      "tanda": 2,
+      "administradora": "Corredores Davivienda S.A.Comisionista De Bolsa",
+      "admin_id": null,
+      "tanda": null,
       "codigo_entidad": "26",
       "codigo_negocio": "77050",
       "nombre": "FONDO DE CAPITAL PRIVADO MALLPLAZA - COMPARTIMENTO FARO INMOBILIARIO",
@@ -23291,7 +23319,7 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": "t2-26_corredores_davivienda",
+      "_admin_id": null,
       "ficha_url": null,
       "ficha_fecha": null
     },
@@ -23358,9 +23386,9 @@
     {
       "id": "38-Fiduciaria Central S.A. Sigla Fiducentral S.A.-77640-501",
       "entidad_api": "Fiduciaria Central S.A. Sigla Fiducentral S.A.",
-      "administradora": "Fiduciaria Central S.A. Sigla Fiducentral S.A.",
-      "admin_id": null,
-      "tanda": null,
+      "administradora": "Fiduciaria Central S.A.",
+      "admin_id": "t3-38_fiduciaria_central",
+      "tanda": 3,
       "codigo_entidad": "38",
       "codigo_negocio": "77640",
       "nombre": "FCP - VALOR INMOBILIARIO - TERMINALES LOGÍSTICOS DE COLOMBIA - BOGOTA",
@@ -23411,16 +23439,16 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": null,
+      "_admin_id": "t3-38_fiduciaria_central",
       "ficha_url": null,
       "ficha_fecha": null
     },
     {
       "id": "38-Fiduciaria Central S.A. Sigla Fiducentral S.A.-77640-505",
       "entidad_api": "Fiduciaria Central S.A. Sigla Fiducentral S.A.",
-      "administradora": "Fiduciaria Central S.A. Sigla Fiducentral S.A.",
-      "admin_id": null,
-      "tanda": null,
+      "administradora": "Fiduciaria Central S.A.",
+      "admin_id": "t3-38_fiduciaria_central",
+      "tanda": 3,
       "codigo_entidad": "38",
       "codigo_negocio": "77640",
       "nombre": "FCP - VALOR INMOBILIARIO - TERMINALES LOGÍSTICOS DE COLOMBIA - BOGOTA",
@@ -23471,16 +23499,16 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": null,
+      "_admin_id": "t3-38_fiduciaria_central",
       "ficha_url": null,
       "ficha_fecha": null
     },
     {
       "id": "38-Fiduciaria Central S.A. Sigla Fiducentral S.A.-77640-506",
       "entidad_api": "Fiduciaria Central S.A. Sigla Fiducentral S.A.",
-      "administradora": "Fiduciaria Central S.A. Sigla Fiducentral S.A.",
-      "admin_id": null,
-      "tanda": null,
+      "administradora": "Fiduciaria Central S.A.",
+      "admin_id": "t3-38_fiduciaria_central",
+      "tanda": 3,
       "codigo_entidad": "38",
       "codigo_negocio": "77640",
       "nombre": "FCP - VALOR INMOBILIARIO - TERMINALES LOGÍSTICOS DE COLOMBIA - BOGOTA",
@@ -23531,16 +23559,16 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": null,
+      "_admin_id": "t3-38_fiduciaria_central",
       "ficha_url": null,
       "ficha_fecha": null
     },
     {
       "id": "26-Corredores Davivienda S.A.Comisionista De Bolsa-78886-501",
       "entidad_api": "Corredores Davivienda S.A.Comisionista De Bolsa",
-      "administradora": "Corredores Davivienda S.A.",
-      "admin_id": "t2-26_corredores_davivienda",
-      "tanda": 2,
+      "administradora": "Corredores Davivienda S.A.Comisionista De Bolsa",
+      "admin_id": null,
+      "tanda": null,
       "codigo_entidad": "26",
       "codigo_negocio": "78886",
       "nombre": "FONDO DE INVERSIÓN COLECTIVA RENTA FIJA LARGO PLAZO",
@@ -23591,16 +23619,16 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": "t2-26_corredores_davivienda",
+      "_admin_id": null,
       "ficha_url": null,
       "ficha_fecha": null
     },
     {
       "id": "26-Corredores Davivienda S.A.Comisionista De Bolsa-78886-502",
       "entidad_api": "Corredores Davivienda S.A.Comisionista De Bolsa",
-      "administradora": "Corredores Davivienda S.A.",
-      "admin_id": "t2-26_corredores_davivienda",
-      "tanda": 2,
+      "administradora": "Corredores Davivienda S.A.Comisionista De Bolsa",
+      "admin_id": null,
+      "tanda": null,
       "codigo_entidad": "26",
       "codigo_negocio": "78886",
       "nombre": "FONDO DE INVERSIÓN COLECTIVA RENTA FIJA LARGO PLAZO",
@@ -23651,16 +23679,16 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": "t2-26_corredores_davivienda",
+      "_admin_id": null,
       "ficha_url": null,
       "ficha_fecha": null
     },
     {
       "id": "26-Corredores Davivienda S.A.Comisionista De Bolsa-78888-501",
       "entidad_api": "Corredores Davivienda S.A.Comisionista De Bolsa",
-      "administradora": "Corredores Davivienda S.A.",
-      "admin_id": "t2-26_corredores_davivienda",
-      "tanda": 2,
+      "administradora": "Corredores Davivienda S.A.Comisionista De Bolsa",
+      "admin_id": null,
+      "tanda": null,
       "codigo_entidad": "26",
       "codigo_negocio": "78888",
       "nombre": "FONDO DE INVERSIÓN COLECTIVA DIVERSIFICADO INTERNACIONAL",
@@ -23711,7 +23739,7 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": "t2-26_corredores_davivienda",
+      "_admin_id": null,
       "ficha_url": null,
       "ficha_fecha": null
     },
@@ -23779,8 +23807,8 @@
       "id": "59-Credicorp Capital Fiduciaria S.A.-80574-800",
       "entidad_api": "Credicorp Capital Fiduciaria S.A.",
       "administradora": "Credicorp Capital Fiduciaria S.A.",
-      "admin_id": null,
-      "tanda": null,
+      "admin_id": "t3-59_credicorp_capital_fiduciaria",
+      "tanda": 3,
       "codigo_entidad": "59",
       "codigo_negocio": "80574",
       "nombre": "FONDO DE CAPITAL PRIVADO ELIMARC CAPITAL - COMPARTIMENTO SAN PABLO",
@@ -23831,7 +23859,7 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": null,
+      "_admin_id": "t3-59_credicorp_capital_fiduciaria",
       "ficha_url": null,
       "ficha_fecha": null
     },
@@ -24379,8 +24407,8 @@
       "id": "28-Credicorp Capital-83314-800",
       "entidad_api": "Credicorp Capital",
       "administradora": "Credicorp Capital",
-      "admin_id": "t2-28_credicorp_capital",
-      "tanda": 2,
+      "admin_id": null,
+      "tanda": null,
       "codigo_entidad": "28",
       "codigo_negocio": "83314",
       "nombre": "CREDICORP CAPITAL DERECHOS ECONOMICOS 2026",
@@ -24431,7 +24459,7 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": "t2-28_credicorp_capital",
+      "_admin_id": null,
       "ficha_url": null,
       "ficha_fecha": null
     },
@@ -24439,8 +24467,8 @@
       "id": "14-Btg Pactual-85000-401",
       "entidad_api": "Btg Pactual",
       "administradora": "Btg Pactual",
-      "admin_id": "t2-14_btg_pactual",
-      "tanda": 2,
+      "admin_id": null,
+      "tanda": null,
       "codigo_entidad": "14",
       "codigo_negocio": "85000",
       "nombre": "FONDO DE CAPITAL PRIVADO BTG PACTUAL ACTIVOS ALTERNATIVOS COMPARTIMENTO SMPI",
@@ -24491,7 +24519,7 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": "t2-14_btg_pactual",
+      "_admin_id": null,
       "ficha_url": null,
       "ficha_fecha": null
     },
@@ -24619,8 +24647,8 @@
       "id": "14-Btg Pactual-87268-406",
       "entidad_api": "Btg Pactual",
       "administradora": "Btg Pactual",
-      "admin_id": "t2-14_btg_pactual",
-      "tanda": 2,
+      "admin_id": null,
+      "tanda": null,
       "codigo_entidad": "14",
       "codigo_negocio": "87268",
       "nombre": "FONDO DE CAPITAL PRIVADO BTG PACTUAL ACTIVOS ALTERNATIVOS COMPARTIMENTO ACTIVOS CREDITICIOS I",
@@ -24671,7 +24699,7 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": "t2-14_btg_pactual",
+      "_admin_id": null,
       "ficha_url": null,
       "ficha_fecha": null
     },
@@ -25578,9 +25606,9 @@
     {
       "id": "26-Corredores Davivienda S.A.Comisionista De Bolsa-90025-501",
       "entidad_api": "Corredores Davivienda S.A.Comisionista De Bolsa",
-      "administradora": "Corredores Davivienda S.A.",
-      "admin_id": "t2-26_corredores_davivienda",
-      "tanda": 2,
+      "administradora": "Corredores Davivienda S.A.Comisionista De Bolsa",
+      "admin_id": null,
+      "tanda": null,
       "codigo_entidad": "26",
       "codigo_negocio": "90025",
       "nombre": "FONDO DE CAPITAL PRIVADO SUMATORIA DEUDA GLOBAL",
@@ -25631,16 +25659,16 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": "t2-26_corredores_davivienda",
+      "_admin_id": null,
       "ficha_url": null,
       "ficha_fecha": null
     },
     {
       "id": "26-Corredores Davivienda S.A.Comisionista De Bolsa-90025-502",
       "entidad_api": "Corredores Davivienda S.A.Comisionista De Bolsa",
-      "administradora": "Corredores Davivienda S.A.",
-      "admin_id": "t2-26_corredores_davivienda",
-      "tanda": 2,
+      "administradora": "Corredores Davivienda S.A.Comisionista De Bolsa",
+      "admin_id": null,
+      "tanda": null,
       "codigo_entidad": "26",
       "codigo_negocio": "90025",
       "nombre": "FONDO DE CAPITAL PRIVADO SUMATORIA DEUDA GLOBAL",
@@ -25691,7 +25719,7 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": "t2-26_corredores_davivienda",
+      "_admin_id": null,
       "ficha_url": null,
       "ficha_fecha": null
     },
@@ -25879,8 +25907,8 @@
       "id": "28-Credicorp Capital-93197-501",
       "entidad_api": "Credicorp Capital",
       "administradora": "Credicorp Capital",
-      "admin_id": "t2-28_credicorp_capital",
-      "tanda": 2,
+      "admin_id": null,
+      "tanda": null,
       "codigo_entidad": "28",
       "codigo_negocio": "93197",
       "nombre": "CREDICORP CAPITAL VISTA",
@@ -25931,7 +25959,7 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": "t2-28_credicorp_capital",
+      "_admin_id": null,
       "ficha_url": null,
       "ficha_fecha": null
     },
@@ -25939,8 +25967,8 @@
       "id": "28-Credicorp Capital-93197-504",
       "entidad_api": "Credicorp Capital",
       "administradora": "Credicorp Capital",
-      "admin_id": "t2-28_credicorp_capital",
-      "tanda": 2,
+      "admin_id": null,
+      "tanda": null,
       "codigo_entidad": "28",
       "codigo_negocio": "93197",
       "nombre": "CREDICORP CAPITAL VISTA",
@@ -25991,7 +26019,7 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": "t2-28_credicorp_capital",
+      "_admin_id": null,
       "ficha_url": null,
       "ficha_fecha": null
     },
@@ -25999,8 +26027,8 @@
       "id": "28-Credicorp Capital-93197-506",
       "entidad_api": "Credicorp Capital",
       "administradora": "Credicorp Capital",
-      "admin_id": "t2-28_credicorp_capital",
-      "tanda": 2,
+      "admin_id": null,
+      "tanda": null,
       "codigo_entidad": "28",
       "codigo_negocio": "93197",
       "nombre": "CREDICORP CAPITAL VISTA",
@@ -26051,7 +26079,7 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": "t2-28_credicorp_capital",
+      "_admin_id": null,
       "ficha_url": null,
       "ficha_fecha": null
     },
@@ -26059,8 +26087,8 @@
       "id": "28-Credicorp Capital-93197-507",
       "entidad_api": "Credicorp Capital",
       "administradora": "Credicorp Capital",
-      "admin_id": "t2-28_credicorp_capital",
-      "tanda": 2,
+      "admin_id": null,
+      "tanda": null,
       "codigo_entidad": "28",
       "codigo_negocio": "93197",
       "nombre": "CREDICORP CAPITAL VISTA",
@@ -26111,7 +26139,7 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": "t2-28_credicorp_capital",
+      "_admin_id": null,
       "ficha_url": null,
       "ficha_fecha": null
     },
@@ -26119,8 +26147,8 @@
       "id": "28-Credicorp Capital-93197-514",
       "entidad_api": "Credicorp Capital",
       "administradora": "Credicorp Capital",
-      "admin_id": "t2-28_credicorp_capital",
-      "tanda": 2,
+      "admin_id": null,
+      "tanda": null,
       "codigo_entidad": "28",
       "codigo_negocio": "93197",
       "nombre": "CREDICORP CAPITAL VISTA",
@@ -26171,7 +26199,7 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": "t2-28_credicorp_capital",
+      "_admin_id": null,
       "ficha_url": null,
       "ficha_fecha": null
     },
@@ -26179,8 +26207,8 @@
       "id": "28-Credicorp Capital-93197-515",
       "entidad_api": "Credicorp Capital",
       "administradora": "Credicorp Capital",
-      "admin_id": "t2-28_credicorp_capital",
-      "tanda": 2,
+      "admin_id": null,
+      "tanda": null,
       "codigo_entidad": "28",
       "codigo_negocio": "93197",
       "nombre": "CREDICORP CAPITAL VISTA",
@@ -26231,7 +26259,7 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": "t2-28_credicorp_capital",
+      "_admin_id": null,
       "ficha_url": null,
       "ficha_fecha": null
     },
@@ -26239,8 +26267,8 @@
       "id": "28-Credicorp Capital-93198-800",
       "entidad_api": "Credicorp Capital",
       "administradora": "Credicorp Capital",
-      "admin_id": "t2-28_credicorp_capital",
-      "tanda": 2,
+      "admin_id": null,
+      "tanda": null,
       "codigo_entidad": "28",
       "codigo_negocio": "93198",
       "nombre": "CREDICORP CAPITAL DOLAR EFECTIVO",
@@ -26291,7 +26319,7 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": "t2-28_credicorp_capital",
+      "_admin_id": null,
       "ficha_url": null,
       "ficha_fecha": null
     },
@@ -26299,8 +26327,8 @@
       "id": "28-Credicorp Capital-93198-801",
       "entidad_api": "Credicorp Capital",
       "administradora": "Credicorp Capital",
-      "admin_id": "t2-28_credicorp_capital",
-      "tanda": 2,
+      "admin_id": null,
+      "tanda": null,
       "codigo_entidad": "28",
       "codigo_negocio": "93198",
       "nombre": "CREDICORP CAPITAL DOLAR EFECTIVO",
@@ -26351,7 +26379,7 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": "t2-28_credicorp_capital",
+      "_admin_id": null,
       "ficha_url": null,
       "ficha_fecha": null
     },
@@ -26359,8 +26387,8 @@
       "id": "28-Credicorp Capital-93223-800",
       "entidad_api": "Credicorp Capital",
       "administradora": "Credicorp Capital",
-      "admin_id": "t2-28_credicorp_capital",
-      "tanda": 2,
+      "admin_id": null,
+      "tanda": null,
       "codigo_entidad": "28",
       "codigo_negocio": "93223",
       "nombre": "CREDICORP CAPITAL BALANCEADO COLOMBIA",
@@ -26411,7 +26439,7 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": "t2-28_credicorp_capital",
+      "_admin_id": null,
       "ficha_url": null,
       "ficha_fecha": null
     },
@@ -26419,8 +26447,8 @@
       "id": "28-Credicorp Capital-93223-801",
       "entidad_api": "Credicorp Capital",
       "administradora": "Credicorp Capital",
-      "admin_id": "t2-28_credicorp_capital",
-      "tanda": 2,
+      "admin_id": null,
+      "tanda": null,
       "codigo_entidad": "28",
       "codigo_negocio": "93223",
       "nombre": "CREDICORP CAPITAL BALANCEADO COLOMBIA",
@@ -26471,7 +26499,7 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": "t2-28_credicorp_capital",
+      "_admin_id": null,
       "ficha_url": null,
       "ficha_fecha": null
     },
@@ -26479,8 +26507,8 @@
       "id": "28-Credicorp Capital-93229-800",
       "entidad_api": "Credicorp Capital",
       "administradora": "Credicorp Capital",
-      "admin_id": "t2-28_credicorp_capital",
-      "tanda": 2,
+      "admin_id": null,
+      "tanda": null,
       "codigo_entidad": "28",
       "codigo_negocio": "93229",
       "nombre": "CREDICORP CAPITAL FACTORING",
@@ -26531,7 +26559,7 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": "t2-28_credicorp_capital",
+      "_admin_id": null,
       "ficha_url": null,
       "ficha_fecha": null
     },
@@ -26539,8 +26567,8 @@
       "id": "28-Credicorp Capital-93229-801",
       "entidad_api": "Credicorp Capital",
       "administradora": "Credicorp Capital",
-      "admin_id": "t2-28_credicorp_capital",
-      "tanda": 2,
+      "admin_id": null,
+      "tanda": null,
       "codigo_entidad": "28",
       "codigo_negocio": "93229",
       "nombre": "CREDICORP CAPITAL FACTORING",
@@ -26591,7 +26619,7 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": "t2-28_credicorp_capital",
+      "_admin_id": null,
       "ficha_url": null,
       "ficha_fecha": null
     },
@@ -26599,8 +26627,8 @@
       "id": "28-Credicorp Capital-93229-802",
       "entidad_api": "Credicorp Capital",
       "administradora": "Credicorp Capital",
-      "admin_id": "t2-28_credicorp_capital",
-      "tanda": 2,
+      "admin_id": null,
+      "tanda": null,
       "codigo_entidad": "28",
       "codigo_negocio": "93229",
       "nombre": "CREDICORP CAPITAL FACTORING",
@@ -26651,7 +26679,7 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": "t2-28_credicorp_capital",
+      "_admin_id": null,
       "ficha_url": null,
       "ficha_fecha": null
     },
@@ -26659,8 +26687,8 @@
       "id": "28-Credicorp Capital-93231-800",
       "entidad_api": "Credicorp Capital",
       "administradora": "Credicorp Capital",
-      "admin_id": "t2-28_credicorp_capital",
-      "tanda": 2,
+      "admin_id": null,
+      "tanda": null,
       "codigo_entidad": "28",
       "codigo_negocio": "93231",
       "nombre": "CREDICORP CAPITAL AGRONEGOCIOS - CACAO AGROFORESTAL",
@@ -26711,7 +26739,7 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": "t2-28_credicorp_capital",
+      "_admin_id": null,
       "ficha_url": null,
       "ficha_fecha": null
     },
@@ -26719,8 +26747,8 @@
       "id": "28-Credicorp Capital-93253-800",
       "entidad_api": "Credicorp Capital",
       "administradora": "Credicorp Capital",
-      "admin_id": "t2-28_credicorp_capital",
-      "tanda": 2,
+      "admin_id": null,
+      "tanda": null,
       "codigo_entidad": "28",
       "codigo_negocio": "93253",
       "nombre": "CREDICORP CAPITAL REAL ESTATE 2011 - COMPARTIMENTO UNO EN LIQUIDACIÓN",
@@ -26771,7 +26799,7 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": "t2-28_credicorp_capital",
+      "_admin_id": null,
       "ficha_url": null,
       "ficha_fecha": null
     },
@@ -26779,8 +26807,8 @@
       "id": "14-Btg Pactual-93624-401",
       "entidad_api": "Btg Pactual",
       "administradora": "Btg Pactual",
-      "admin_id": "t2-14_btg_pactual",
-      "tanda": 2,
+      "admin_id": null,
+      "tanda": null,
       "codigo_entidad": "14",
       "codigo_negocio": "93624",
       "nombre": "BTG PACTUAL ACCIONES MERCADOS EMERGENTES",
@@ -26831,7 +26859,7 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": "t2-14_btg_pactual",
+      "_admin_id": null,
       "ficha_url": null,
       "ficha_fecha": null
     },
@@ -26839,8 +26867,8 @@
       "id": "14-Btg Pactual-93624-402",
       "entidad_api": "Btg Pactual",
       "administradora": "Btg Pactual",
-      "admin_id": "t2-14_btg_pactual",
-      "tanda": 2,
+      "admin_id": null,
+      "tanda": null,
       "codigo_entidad": "14",
       "codigo_negocio": "93624",
       "nombre": "BTG PACTUAL ACCIONES MERCADOS EMERGENTES",
@@ -26891,7 +26919,7 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": "t2-14_btg_pactual",
+      "_admin_id": null,
       "ficha_url": null,
       "ficha_fecha": null
     },
@@ -26899,8 +26927,8 @@
       "id": "14-Btg Pactual-93624-501",
       "entidad_api": "Btg Pactual",
       "administradora": "Btg Pactual",
-      "admin_id": "t2-14_btg_pactual",
-      "tanda": 2,
+      "admin_id": null,
+      "tanda": null,
       "codigo_entidad": "14",
       "codigo_negocio": "93624",
       "nombre": "BTG PACTUAL ACCIONES MERCADOS EMERGENTES",
@@ -26951,7 +26979,7 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": "t2-14_btg_pactual",
+      "_admin_id": null,
       "ficha_url": null,
       "ficha_fecha": null
     },
@@ -27498,9 +27526,9 @@
     {
       "id": "26-Corredores Davivienda S.A.Comisionista De Bolsa-95356-501",
       "entidad_api": "Corredores Davivienda S.A.Comisionista De Bolsa",
-      "administradora": "Corredores Davivienda S.A.",
-      "admin_id": "t2-26_corredores_davivienda",
-      "tanda": 2,
+      "administradora": "Corredores Davivienda S.A.Comisionista De Bolsa",
+      "admin_id": null,
+      "tanda": null,
       "codigo_entidad": "26",
       "codigo_negocio": "95356",
       "nombre": "CERRADO FACTURAS 120",
@@ -27551,7 +27579,7 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": "t2-26_corredores_davivienda",
+      "_admin_id": null,
       "ficha_url": null,
       "ficha_fecha": null
     },
@@ -28759,8 +28787,8 @@
       "id": "27-Bbva Valores-98186-501",
       "entidad_api": "Bbva Valores",
       "administradora": "Bbva Valores",
-      "admin_id": "t2-27_bbva_valores",
-      "tanda": 2,
+      "admin_id": null,
+      "tanda": null,
       "codigo_entidad": "27",
       "codigo_negocio": "98186",
       "nombre": "FIC BBVA VALORES MONEY MARKET",
@@ -28811,7 +28839,7 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": "t2-27_bbva_valores",
+      "_admin_id": null,
       "ficha_url": null,
       "ficha_fecha": null
     },
@@ -28819,8 +28847,8 @@
       "id": "27-Bbva Valores-98186-502",
       "entidad_api": "Bbva Valores",
       "administradora": "Bbva Valores",
-      "admin_id": "t2-27_bbva_valores",
-      "tanda": 2,
+      "admin_id": null,
+      "tanda": null,
       "codigo_entidad": "27",
       "codigo_negocio": "98186",
       "nombre": "FIC BBVA VALORES MONEY MARKET",
@@ -28871,7 +28899,7 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": "t2-27_bbva_valores",
+      "_admin_id": null,
       "ficha_url": null,
       "ficha_fecha": null
     },
@@ -28879,8 +28907,8 @@
       "id": "28-Credicorp Capital-99106-800",
       "entidad_api": "Credicorp Capital",
       "administradora": "Credicorp Capital",
-      "admin_id": "t2-28_credicorp_capital",
-      "tanda": 2,
+      "admin_id": null,
+      "tanda": null,
       "codigo_entidad": "28",
       "codigo_negocio": "99106",
       "nombre": "CREDICORP CAPITAL ACCIONES LATAM",
@@ -28931,7 +28959,7 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": "t2-28_credicorp_capital",
+      "_admin_id": null,
       "ficha_url": null,
       "ficha_fecha": null
     },
@@ -28939,8 +28967,8 @@
       "id": "28-Credicorp Capital-99106-801",
       "entidad_api": "Credicorp Capital",
       "administradora": "Credicorp Capital",
-      "admin_id": "t2-28_credicorp_capital",
-      "tanda": 2,
+      "admin_id": null,
+      "tanda": null,
       "codigo_entidad": "28",
       "codigo_negocio": "99106",
       "nombre": "CREDICORP CAPITAL ACCIONES LATAM",
@@ -28991,7 +29019,7 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": "t2-28_credicorp_capital",
+      "_admin_id": null,
       "ficha_url": null,
       "ficha_fecha": null
     },
@@ -29479,8 +29507,8 @@
       "id": "14-Btg Pactual-100095-401",
       "entidad_api": "Btg Pactual",
       "administradora": "Btg Pactual",
-      "admin_id": "t2-14_btg_pactual",
-      "tanda": 2,
+      "admin_id": null,
+      "tanda": null,
       "codigo_entidad": "14",
       "codigo_negocio": "100095",
       "nombre": "BTG PACTUAL DINAMICO",
@@ -29531,7 +29559,7 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": "t2-14_btg_pactual",
+      "_admin_id": null,
       "ficha_url": null,
       "ficha_fecha": null
     },
@@ -29539,8 +29567,8 @@
       "id": "14-Btg Pactual-100095-402",
       "entidad_api": "Btg Pactual",
       "administradora": "Btg Pactual",
-      "admin_id": "t2-14_btg_pactual",
-      "tanda": 2,
+      "admin_id": null,
+      "tanda": null,
       "codigo_entidad": "14",
       "codigo_negocio": "100095",
       "nombre": "BTG PACTUAL DINAMICO",
@@ -29591,7 +29619,7 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": "t2-14_btg_pactual",
+      "_admin_id": null,
       "ficha_url": null,
       "ficha_fecha": null
     },
@@ -29599,8 +29627,8 @@
       "id": "14-Btg Pactual-100095-403",
       "entidad_api": "Btg Pactual",
       "administradora": "Btg Pactual",
-      "admin_id": "t2-14_btg_pactual",
-      "tanda": 2,
+      "admin_id": null,
+      "tanda": null,
       "codigo_entidad": "14",
       "codigo_negocio": "100095",
       "nombre": "BTG PACTUAL DINAMICO",
@@ -29651,7 +29679,7 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": "t2-14_btg_pactual",
+      "_admin_id": null,
       "ficha_url": null,
       "ficha_fecha": null
     },
@@ -29659,8 +29687,8 @@
       "id": "14-Btg Pactual-100095-501",
       "entidad_api": "Btg Pactual",
       "administradora": "Btg Pactual",
-      "admin_id": "t2-14_btg_pactual",
-      "tanda": 2,
+      "admin_id": null,
+      "tanda": null,
       "codigo_entidad": "14",
       "codigo_negocio": "100095",
       "nombre": "BTG PACTUAL DINAMICO",
@@ -29711,7 +29739,7 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": "t2-14_btg_pactual",
+      "_admin_id": null,
       "ficha_url": null,
       "ficha_fecha": null
     },
@@ -29719,8 +29747,8 @@
       "id": "14-Btg Pactual-100095-502",
       "entidad_api": "Btg Pactual",
       "administradora": "Btg Pactual",
-      "admin_id": "t2-14_btg_pactual",
-      "tanda": 2,
+      "admin_id": null,
+      "tanda": null,
       "codigo_entidad": "14",
       "codigo_negocio": "100095",
       "nombre": "BTG PACTUAL DINAMICO",
@@ -29771,7 +29799,7 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": "t2-14_btg_pactual",
+      "_admin_id": null,
       "ficha_url": null,
       "ficha_fecha": null
     },
@@ -30319,8 +30347,8 @@
       "id": "28-Credicorp Capital-102266-801",
       "entidad_api": "Credicorp Capital",
       "administradora": "Credicorp Capital",
-      "admin_id": "t2-28_credicorp_capital",
-      "tanda": 2,
+      "admin_id": null,
+      "tanda": null,
       "codigo_entidad": "28",
       "codigo_negocio": "102266",
       "nombre": "COMPARTIMENTO A - FCP DEUDA INFRAESTRUCTURA II SURA - CREDICORP CAPITAL",
@@ -30371,7 +30399,7 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": "t2-28_credicorp_capital",
+      "_admin_id": null,
       "ficha_url": null,
       "ficha_fecha": null
     },
@@ -30379,8 +30407,8 @@
       "id": "28-Credicorp Capital-102266-803",
       "entidad_api": "Credicorp Capital",
       "administradora": "Credicorp Capital",
-      "admin_id": "t2-28_credicorp_capital",
-      "tanda": 2,
+      "admin_id": null,
+      "tanda": null,
       "codigo_entidad": "28",
       "codigo_negocio": "102266",
       "nombre": "COMPARTIMENTO A - FCP DEUDA INFRAESTRUCTURA II SURA - CREDICORP CAPITAL",
@@ -30431,7 +30459,7 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": "t2-28_credicorp_capital",
+      "_admin_id": null,
       "ficha_url": null,
       "ficha_fecha": null
     },
@@ -30439,8 +30467,8 @@
       "id": "28-Credicorp Capital-102266-804",
       "entidad_api": "Credicorp Capital",
       "administradora": "Credicorp Capital",
-      "admin_id": "t2-28_credicorp_capital",
-      "tanda": 2,
+      "admin_id": null,
+      "tanda": null,
       "codigo_entidad": "28",
       "codigo_negocio": "102266",
       "nombre": "COMPARTIMENTO A - FCP DEUDA INFRAESTRUCTURA II SURA - CREDICORP CAPITAL",
@@ -30491,7 +30519,7 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": "t2-28_credicorp_capital",
+      "_admin_id": null,
       "ficha_url": null,
       "ficha_fecha": null
     },
@@ -30918,9 +30946,9 @@
     {
       "id": "26-Corredores Davivienda S.A.Comisionista De Bolsa-102495-801",
       "entidad_api": "Corredores Davivienda S.A.Comisionista De Bolsa",
-      "administradora": "Corredores Davivienda S.A.",
-      "admin_id": "t2-26_corredores_davivienda",
-      "tanda": 2,
+      "administradora": "Corredores Davivienda S.A.Comisionista De Bolsa",
+      "admin_id": null,
+      "tanda": null,
       "codigo_entidad": "26",
       "codigo_negocio": "102495",
       "nombre": "FONDO DE CAPITAL PRIVADO TC LATAM ESTRUCTURAS INMOBILIARIAS COMPARTIMENTO I",
@@ -30971,16 +30999,16 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": "t2-26_corredores_davivienda",
+      "_admin_id": null,
       "ficha_url": null,
       "ficha_fecha": null
     },
     {
       "id": "26-Corredores Davivienda S.A.Comisionista De Bolsa-102495-802",
       "entidad_api": "Corredores Davivienda S.A.Comisionista De Bolsa",
-      "administradora": "Corredores Davivienda S.A.",
-      "admin_id": "t2-26_corredores_davivienda",
-      "tanda": 2,
+      "administradora": "Corredores Davivienda S.A.Comisionista De Bolsa",
+      "admin_id": null,
+      "tanda": null,
       "codigo_entidad": "26",
       "codigo_negocio": "102495",
       "nombre": "FONDO DE CAPITAL PRIVADO TC LATAM ESTRUCTURAS INMOBILIARIAS COMPARTIMENTO I",
@@ -31031,16 +31059,16 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": "t2-26_corredores_davivienda",
+      "_admin_id": null,
       "ficha_url": null,
       "ficha_fecha": null
     },
     {
       "id": "26-Corredores Davivienda S.A.Comisionista De Bolsa-102495-803",
       "entidad_api": "Corredores Davivienda S.A.Comisionista De Bolsa",
-      "administradora": "Corredores Davivienda S.A.",
-      "admin_id": "t2-26_corredores_davivienda",
-      "tanda": 2,
+      "administradora": "Corredores Davivienda S.A.Comisionista De Bolsa",
+      "admin_id": null,
+      "tanda": null,
       "codigo_entidad": "26",
       "codigo_negocio": "102495",
       "nombre": "FONDO DE CAPITAL PRIVADO TC LATAM ESTRUCTURAS INMOBILIARIAS COMPARTIMENTO I",
@@ -31091,7 +31119,7 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": "t2-26_corredores_davivienda",
+      "_admin_id": null,
       "ficha_url": null,
       "ficha_fecha": null
     },
@@ -32419,8 +32447,8 @@
       "id": "14-Btg Pactual-107024-401",
       "entidad_api": "Btg Pactual",
       "administradora": "Btg Pactual",
-      "admin_id": "t2-14_btg_pactual",
-      "tanda": 2,
+      "admin_id": null,
+      "tanda": null,
       "codigo_entidad": "14",
       "codigo_negocio": "107024",
       "nombre": "BTG PACTUAL LIQUIDEZ DOLARES",
@@ -32471,7 +32499,7 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": "t2-14_btg_pactual",
+      "_admin_id": null,
       "ficha_url": null,
       "ficha_fecha": null
     },
@@ -32479,8 +32507,8 @@
       "id": "14-Btg Pactual-107024-403",
       "entidad_api": "Btg Pactual",
       "administradora": "Btg Pactual",
-      "admin_id": "t2-14_btg_pactual",
-      "tanda": 2,
+      "admin_id": null,
+      "tanda": null,
       "codigo_entidad": "14",
       "codigo_negocio": "107024",
       "nombre": "BTG PACTUAL LIQUIDEZ DOLARES",
@@ -32531,7 +32559,7 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": "t2-14_btg_pactual",
+      "_admin_id": null,
       "ficha_url": null,
       "ficha_fecha": null
     },
@@ -32539,8 +32567,8 @@
       "id": "14-Btg Pactual-107024-501",
       "entidad_api": "Btg Pactual",
       "administradora": "Btg Pactual",
-      "admin_id": "t2-14_btg_pactual",
-      "tanda": 2,
+      "admin_id": null,
+      "tanda": null,
       "codigo_entidad": "14",
       "codigo_negocio": "107024",
       "nombre": "BTG PACTUAL LIQUIDEZ DOLARES",
@@ -32591,16 +32619,16 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": "t2-14_btg_pactual",
+      "_admin_id": null,
       "ficha_url": null,
       "ficha_fecha": null
     },
     {
       "id": "26-Corredores Davivienda S.A.Comisionista De Bolsa-108266-501",
       "entidad_api": "Corredores Davivienda S.A.Comisionista De Bolsa",
-      "administradora": "Corredores Davivienda S.A.",
-      "admin_id": "t2-26_corredores_davivienda",
-      "tanda": 2,
+      "administradora": "Corredores Davivienda S.A.Comisionista De Bolsa",
+      "admin_id": null,
+      "tanda": null,
       "codigo_entidad": "26",
       "codigo_negocio": "108266",
       "nombre": "FONDO DE INVERSION COLECTIVA ABIERTO LIQUIDEZ DOLAR",
@@ -32651,7 +32679,7 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": "t2-26_corredores_davivienda",
+      "_admin_id": null,
       "ficha_url": null,
       "ficha_fecha": null
     },
@@ -33319,8 +33347,8 @@
       "id": "14-Btg Pactual-108638-401",
       "entidad_api": "Btg Pactual",
       "administradora": "Btg Pactual",
-      "admin_id": "t2-14_btg_pactual",
-      "tanda": 2,
+      "admin_id": null,
+      "tanda": null,
       "codigo_entidad": "14",
       "codigo_negocio": "108638",
       "nombre": "BTG PACTUAL ALTA DURACION COLOMBIA",
@@ -33371,7 +33399,7 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": "t2-14_btg_pactual",
+      "_admin_id": null,
       "ficha_url": null,
       "ficha_fecha": null
     },
@@ -33379,8 +33407,8 @@
       "id": "14-Btg Pactual-108638-403",
       "entidad_api": "Btg Pactual",
       "administradora": "Btg Pactual",
-      "admin_id": "t2-14_btg_pactual",
-      "tanda": 2,
+      "admin_id": null,
+      "tanda": null,
       "codigo_entidad": "14",
       "codigo_negocio": "108638",
       "nombre": "BTG PACTUAL ALTA DURACION COLOMBIA",
@@ -33431,7 +33459,7 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": "t2-14_btg_pactual",
+      "_admin_id": null,
       "ficha_url": null,
       "ficha_fecha": null
     },
@@ -33439,8 +33467,8 @@
       "id": "14-Btg Pactual-108638-405",
       "entidad_api": "Btg Pactual",
       "administradora": "Btg Pactual",
-      "admin_id": "t2-14_btg_pactual",
-      "tanda": 2,
+      "admin_id": null,
+      "tanda": null,
       "codigo_entidad": "14",
       "codigo_negocio": "108638",
       "nombre": "BTG PACTUAL ALTA DURACION COLOMBIA",
@@ -33491,7 +33519,7 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": "t2-14_btg_pactual",
+      "_admin_id": null,
       "ficha_url": null,
       "ficha_fecha": null
     },
@@ -33499,8 +33527,8 @@
       "id": "14-Btg Pactual-108638-501",
       "entidad_api": "Btg Pactual",
       "administradora": "Btg Pactual",
-      "admin_id": "t2-14_btg_pactual",
-      "tanda": 2,
+      "admin_id": null,
+      "tanda": null,
       "codigo_entidad": "14",
       "codigo_negocio": "108638",
       "nombre": "BTG PACTUAL ALTA DURACION COLOMBIA",
@@ -33551,7 +33579,7 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": "t2-14_btg_pactual",
+      "_admin_id": null,
       "ficha_url": null,
       "ficha_fecha": null
     },
@@ -33559,8 +33587,8 @@
       "id": "14-Btg Pactual-108638-502",
       "entidad_api": "Btg Pactual",
       "administradora": "Btg Pactual",
-      "admin_id": "t2-14_btg_pactual",
-      "tanda": 2,
+      "admin_id": null,
+      "tanda": null,
       "codigo_entidad": "14",
       "codigo_negocio": "108638",
       "nombre": "BTG PACTUAL ALTA DURACION COLOMBIA",
@@ -33611,7 +33639,7 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": "t2-14_btg_pactual",
+      "_admin_id": null,
       "ficha_url": null,
       "ficha_fecha": null
     },
@@ -33979,8 +34007,8 @@
       "id": "28-Credicorp Capital-110574-801",
       "entidad_api": "Credicorp Capital",
       "administradora": "Credicorp Capital",
-      "admin_id": "t2-28_credicorp_capital",
-      "tanda": 2,
+      "admin_id": null,
+      "tanda": null,
       "codigo_entidad": "28",
       "codigo_negocio": "110574",
       "nombre": "CREDICORP CAPITAL INNOVACIÓN LATAM",
@@ -34031,7 +34059,7 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": "t2-28_credicorp_capital",
+      "_admin_id": null,
       "ficha_url": null,
       "ficha_fecha": null
     },
@@ -34039,8 +34067,8 @@
       "id": "28-Credicorp Capital-110574-802",
       "entidad_api": "Credicorp Capital",
       "administradora": "Credicorp Capital",
-      "admin_id": "t2-28_credicorp_capital",
-      "tanda": 2,
+      "admin_id": null,
+      "tanda": null,
       "codigo_entidad": "28",
       "codigo_negocio": "110574",
       "nombre": "CREDICORP CAPITAL INNOVACIÓN LATAM",
@@ -34091,7 +34119,7 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": "t2-28_credicorp_capital",
+      "_admin_id": null,
       "ficha_url": null,
       "ficha_fecha": null
     },
@@ -34159,8 +34187,8 @@
       "id": "28-Credicorp Capital-112716-800",
       "entidad_api": "Credicorp Capital",
       "administradora": "Credicorp Capital",
-      "admin_id": "t2-28_credicorp_capital",
-      "tanda": 2,
+      "admin_id": null,
+      "tanda": null,
       "codigo_entidad": "28",
       "codigo_negocio": "112716",
       "nombre": "FCP CREDICORP CAPITAL DEUDA PRIVADA I",
@@ -34211,7 +34239,7 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": "t2-28_credicorp_capital",
+      "_admin_id": null,
       "ficha_url": null,
       "ficha_fecha": null
     },
@@ -34219,8 +34247,8 @@
       "id": "28-Credicorp Capital-112716-801",
       "entidad_api": "Credicorp Capital",
       "administradora": "Credicorp Capital",
-      "admin_id": "t2-28_credicorp_capital",
-      "tanda": 2,
+      "admin_id": null,
+      "tanda": null,
       "codigo_entidad": "28",
       "codigo_negocio": "112716",
       "nombre": "FCP CREDICORP CAPITAL DEUDA PRIVADA I",
@@ -34271,7 +34299,7 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": "t2-28_credicorp_capital",
+      "_admin_id": null,
       "ficha_url": null,
       "ficha_fecha": null
     },
@@ -34339,8 +34367,8 @@
       "id": "28-Credicorp Capital-113221-801",
       "entidad_api": "Credicorp Capital",
       "administradora": "Credicorp Capital",
-      "admin_id": "t2-28_credicorp_capital",
-      "tanda": 2,
+      "admin_id": null,
+      "tanda": null,
       "codigo_entidad": "28",
       "codigo_negocio": "113221",
       "nombre": "COMPARTIMENTO B - FCP DEUDA INFRAESTRUCTURA II SURA - CREDICORP CAPITAL",
@@ -34391,7 +34419,7 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": "t2-28_credicorp_capital",
+      "_admin_id": null,
       "ficha_url": null,
       "ficha_fecha": null
     },
@@ -34698,9 +34726,9 @@
     {
       "id": "26-Corredores Davivienda S.A.Comisionista De Bolsa-113658-501",
       "entidad_api": "Corredores Davivienda S.A.Comisionista De Bolsa",
-      "administradora": "Corredores Davivienda S.A.",
-      "admin_id": "t2-26_corredores_davivienda",
-      "tanda": 2,
+      "administradora": "Corredores Davivienda S.A.Comisionista De Bolsa",
+      "admin_id": null,
+      "tanda": null,
       "codigo_entidad": "26",
       "codigo_negocio": "113658",
       "nombre": "FONDO DE INVERSION COLECTIVA DIVERSIFICADO CONSERVADOR",
@@ -34751,7 +34779,7 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": "t2-26_corredores_davivienda",
+      "_admin_id": null,
       "ficha_url": null,
       "ficha_fecha": null
     },
@@ -34998,9 +35026,9 @@
     {
       "id": "26-Corredores Davivienda S.A.Comisionista De Bolsa-114910-501",
       "entidad_api": "Corredores Davivienda S.A.Comisionista De Bolsa",
-      "administradora": "Corredores Davivienda S.A.",
-      "admin_id": "t2-26_corredores_davivienda",
-      "tanda": 2,
+      "administradora": "Corredores Davivienda S.A.Comisionista De Bolsa",
+      "admin_id": null,
+      "tanda": null,
       "codigo_entidad": "26",
       "codigo_negocio": "114910",
       "nombre": "FONDO DE CAPITAL PRIVADO DAVIVIENDA CORREDORES - DEUDA COMPARTIMENTO DEUDA COLOMBIA I",
@@ -35051,16 +35079,16 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": "t2-26_corredores_davivienda",
+      "_admin_id": null,
       "ficha_url": null,
       "ficha_fecha": null
     },
     {
       "id": "26-Corredores Davivienda S.A.Comisionista De Bolsa-114910-502",
       "entidad_api": "Corredores Davivienda S.A.Comisionista De Bolsa",
-      "administradora": "Corredores Davivienda S.A.",
-      "admin_id": "t2-26_corredores_davivienda",
-      "tanda": 2,
+      "administradora": "Corredores Davivienda S.A.Comisionista De Bolsa",
+      "admin_id": null,
+      "tanda": null,
       "codigo_entidad": "26",
       "codigo_negocio": "114910",
       "nombre": "FONDO DE CAPITAL PRIVADO DAVIVIENDA CORREDORES - DEUDA COMPARTIMENTO DEUDA COLOMBIA I",
@@ -35111,7 +35139,7 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": "t2-26_corredores_davivienda",
+      "_admin_id": null,
       "ficha_url": null,
       "ficha_fecha": null
     },
@@ -40999,8 +41027,8 @@
       "id": "14-Btg Pactual-121580-403",
       "entidad_api": "Btg Pactual",
       "administradora": "Btg Pactual",
-      "admin_id": "t2-14_btg_pactual",
-      "tanda": 2,
+      "admin_id": null,
+      "tanda": null,
       "codigo_entidad": "14",
       "codigo_negocio": "121580",
       "nombre": "FIC BTG PACTUAL MGC EFICIENTE USD",
@@ -41051,7 +41079,7 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": "t2-14_btg_pactual",
+      "_admin_id": null,
       "ficha_url": null,
       "ficha_fecha": null
     },
@@ -41059,8 +41087,8 @@
       "id": "14-Btg Pactual-121580-501",
       "entidad_api": "Btg Pactual",
       "administradora": "Btg Pactual",
-      "admin_id": "t2-14_btg_pactual",
-      "tanda": 2,
+      "admin_id": null,
+      "tanda": null,
       "codigo_entidad": "14",
       "codigo_negocio": "121580",
       "nombre": "FIC BTG PACTUAL MGC EFICIENTE USD",
@@ -41111,7 +41139,7 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": "t2-14_btg_pactual",
+      "_admin_id": null,
       "ficha_url": null,
       "ficha_fecha": null
     },
@@ -41119,8 +41147,8 @@
       "id": "14-Btg Pactual-121580-502",
       "entidad_api": "Btg Pactual",
       "administradora": "Btg Pactual",
-      "admin_id": "t2-14_btg_pactual",
-      "tanda": 2,
+      "admin_id": null,
+      "tanda": null,
       "codigo_entidad": "14",
       "codigo_negocio": "121580",
       "nombre": "FIC BTG PACTUAL MGC EFICIENTE USD",
@@ -41171,7 +41199,7 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": "t2-14_btg_pactual",
+      "_admin_id": null,
       "ficha_url": null,
       "ficha_fecha": null
     },
@@ -42018,9 +42046,9 @@
     {
       "id": "26-Corredores Davivienda S.A.Comisionista De Bolsa-122444-501",
       "entidad_api": "Corredores Davivienda S.A.Comisionista De Bolsa",
-      "administradora": "Corredores Davivienda S.A.",
-      "admin_id": "t2-26_corredores_davivienda",
-      "tanda": 2,
+      "administradora": "Corredores Davivienda S.A.Comisionista De Bolsa",
+      "admin_id": null,
+      "tanda": null,
       "codigo_entidad": "26",
       "codigo_negocio": "122444",
       "nombre": "FONDO DE INVERSIÓN COLECTIVA FINCA RAÍZ INTERNACIONAL",
@@ -42071,16 +42099,16 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": "t2-26_corredores_davivienda",
+      "_admin_id": null,
       "ficha_url": null,
       "ficha_fecha": null
     },
     {
       "id": "26-Corredores Davivienda S.A.Comisionista De Bolsa-122444-502",
       "entidad_api": "Corredores Davivienda S.A.Comisionista De Bolsa",
-      "administradora": "Corredores Davivienda S.A.",
-      "admin_id": "t2-26_corredores_davivienda",
-      "tanda": 2,
+      "administradora": "Corredores Davivienda S.A.Comisionista De Bolsa",
+      "admin_id": null,
+      "tanda": null,
       "codigo_entidad": "26",
       "codigo_negocio": "122444",
       "nombre": "FONDO DE INVERSIÓN COLECTIVA FINCA RAÍZ INTERNACIONAL",
@@ -42131,7 +42159,7 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": "t2-26_corredores_davivienda",
+      "_admin_id": null,
       "ficha_url": null,
       "ficha_fecha": null
     },
@@ -42198,9 +42226,9 @@
     {
       "id": "26-Corredores Davivienda S.A.Comisionista De Bolsa-122582-501",
       "entidad_api": "Corredores Davivienda S.A.Comisionista De Bolsa",
-      "administradora": "Corredores Davivienda S.A.",
-      "admin_id": "t2-26_corredores_davivienda",
-      "tanda": 2,
+      "administradora": "Corredores Davivienda S.A.Comisionista De Bolsa",
+      "admin_id": null,
+      "tanda": null,
       "codigo_entidad": "26",
       "codigo_negocio": "122582",
       "nombre": "FONDO DE INVERSIÓN COLECTIVA CERRADO NOTA ESTRUCTURADA ORO CON CAPITAL PROTEGIDO",
@@ -42251,16 +42279,16 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": "t2-26_corredores_davivienda",
+      "_admin_id": null,
       "ficha_url": null,
       "ficha_fecha": null
     },
     {
       "id": "26-Corredores Davivienda S.A.Comisionista De Bolsa-122582-502",
       "entidad_api": "Corredores Davivienda S.A.Comisionista De Bolsa",
-      "administradora": "Corredores Davivienda S.A.",
-      "admin_id": "t2-26_corredores_davivienda",
-      "tanda": 2,
+      "administradora": "Corredores Davivienda S.A.Comisionista De Bolsa",
+      "admin_id": null,
+      "tanda": null,
       "codigo_entidad": "26",
       "codigo_negocio": "122582",
       "nombre": "FONDO DE INVERSIÓN COLECTIVA CERRADO NOTA ESTRUCTURADA ORO CON CAPITAL PROTEGIDO",
@@ -42311,16 +42339,16 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": "t2-26_corredores_davivienda",
+      "_admin_id": null,
       "ficha_url": null,
       "ficha_fecha": null
     },
     {
       "id": "26-Corredores Davivienda S.A.Comisionista De Bolsa-122687-501",
       "entidad_api": "Corredores Davivienda S.A.Comisionista De Bolsa",
-      "administradora": "Corredores Davivienda S.A.",
-      "admin_id": "t2-26_corredores_davivienda",
-      "tanda": 2,
+      "administradora": "Corredores Davivienda S.A.Comisionista De Bolsa",
+      "admin_id": null,
+      "tanda": null,
       "codigo_entidad": "26",
       "codigo_negocio": "122687",
       "nombre": "FONDO DE CAPITAL PRIVADO GRUPO PEGASUS COLOMBIA FONDO II -COMPARTIMENTO IRIS",
@@ -42371,16 +42399,16 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": "t2-26_corredores_davivienda",
+      "_admin_id": null,
       "ficha_url": null,
       "ficha_fecha": null
     },
     {
       "id": "26-Corredores Davivienda S.A.Comisionista De Bolsa-122687-502",
       "entidad_api": "Corredores Davivienda S.A.Comisionista De Bolsa",
-      "administradora": "Corredores Davivienda S.A.",
-      "admin_id": "t2-26_corredores_davivienda",
-      "tanda": 2,
+      "administradora": "Corredores Davivienda S.A.Comisionista De Bolsa",
+      "admin_id": null,
+      "tanda": null,
       "codigo_entidad": "26",
       "codigo_negocio": "122687",
       "nombre": "FONDO DE CAPITAL PRIVADO GRUPO PEGASUS COLOMBIA FONDO II -COMPARTIMENTO IRIS",
@@ -42431,7 +42459,7 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": "t2-26_corredores_davivienda",
+      "_admin_id": null,
       "ficha_url": null,
       "ficha_fecha": null
     },
@@ -42439,8 +42467,8 @@
       "id": "28-Credicorp Capital-122754-800",
       "entidad_api": "Credicorp Capital",
       "administradora": "Credicorp Capital",
-      "admin_id": "t2-28_credicorp_capital",
-      "tanda": 2,
+      "admin_id": null,
+      "tanda": null,
       "codigo_entidad": "28",
       "codigo_negocio": "122754",
       "nombre": "FCP DEUDA INFRAESTRUCTURA III CREDICORP CAPITAL SURA",
@@ -42491,7 +42519,7 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": "t2-28_credicorp_capital",
+      "_admin_id": null,
       "ficha_url": null,
       "ficha_fecha": null
     },
@@ -42499,8 +42527,8 @@
       "id": "28-Credicorp Capital-122754-801",
       "entidad_api": "Credicorp Capital",
       "administradora": "Credicorp Capital",
-      "admin_id": "t2-28_credicorp_capital",
-      "tanda": 2,
+      "admin_id": null,
+      "tanda": null,
       "codigo_entidad": "28",
       "codigo_negocio": "122754",
       "nombre": "FCP DEUDA INFRAESTRUCTURA III CREDICORP CAPITAL SURA",
@@ -42551,7 +42579,7 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": "t2-28_credicorp_capital",
+      "_admin_id": null,
       "ficha_url": null,
       "ficha_fecha": null
     },
@@ -42619,8 +42647,8 @@
       "id": "39-Fiduagraria S.A.-123120-769",
       "entidad_api": "Fiduagraria S.A.",
       "administradora": "Fiduagraria S.A.",
-      "admin_id": null,
-      "tanda": null,
+      "admin_id": "t3-39_fiduagraria",
+      "tanda": 3,
       "codigo_entidad": "39",
       "codigo_negocio": "123120",
       "nombre": "FONDO DE INVERSIÓN COLECTIVA EVOLUCIÓN 1525",
@@ -42671,7 +42699,7 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": null,
+      "_admin_id": "t3-39_fiduagraria",
       "ficha_url": null,
       "ficha_fecha": null
     },
@@ -42679,8 +42707,8 @@
       "id": "39-Fiduagraria S.A.-123120-772",
       "entidad_api": "Fiduagraria S.A.",
       "administradora": "Fiduagraria S.A.",
-      "admin_id": null,
-      "tanda": null,
+      "admin_id": "t3-39_fiduagraria",
+      "tanda": 3,
       "codigo_entidad": "39",
       "codigo_negocio": "123120",
       "nombre": "FONDO DE INVERSIÓN COLECTIVA EVOLUCIÓN 1525",
@@ -42731,7 +42759,7 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": null,
+      "_admin_id": "t3-39_fiduagraria",
       "ficha_url": null,
       "ficha_fecha": null
     },
@@ -42739,8 +42767,8 @@
       "id": "14-Btg Pactual-123256-501",
       "entidad_api": "Btg Pactual",
       "administradora": "Btg Pactual",
-      "admin_id": "t2-14_btg_pactual",
-      "tanda": 2,
+      "admin_id": null,
+      "tanda": null,
       "codigo_entidad": "14",
       "codigo_negocio": "123256",
       "nombre": "FONDO DE CAPITAL PRIVADO VISUM DESARROLLO LOGÍSTICO COLOMBIA COMPARTIMENTO VISUM DESARROLLO INMOBIL",
@@ -42791,7 +42819,7 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": "t2-14_btg_pactual",
+      "_admin_id": null,
       "ficha_url": null,
       "ficha_fecha": null
     },
@@ -42799,8 +42827,8 @@
       "id": "14-Btg Pactual-123256-502",
       "entidad_api": "Btg Pactual",
       "administradora": "Btg Pactual",
-      "admin_id": "t2-14_btg_pactual",
-      "tanda": 2,
+      "admin_id": null,
+      "tanda": null,
       "codigo_entidad": "14",
       "codigo_negocio": "123256",
       "nombre": "FONDO DE CAPITAL PRIVADO VISUM DESARROLLO LOGÍSTICO COLOMBIA COMPARTIMENTO VISUM DESARROLLO INMOBIL",
@@ -42851,7 +42879,7 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": "t2-14_btg_pactual",
+      "_admin_id": null,
       "ficha_url": null,
       "ficha_fecha": null
     },
@@ -42859,8 +42887,8 @@
       "id": "14-Btg Pactual-123256-503",
       "entidad_api": "Btg Pactual",
       "administradora": "Btg Pactual",
-      "admin_id": "t2-14_btg_pactual",
-      "tanda": 2,
+      "admin_id": null,
+      "tanda": null,
       "codigo_entidad": "14",
       "codigo_negocio": "123256",
       "nombre": "FONDO DE CAPITAL PRIVADO VISUM DESARROLLO LOGÍSTICO COLOMBIA COMPARTIMENTO VISUM DESARROLLO INMOBIL",
@@ -42911,7 +42939,7 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": "t2-14_btg_pactual",
+      "_admin_id": null,
       "ficha_url": null,
       "ficha_fecha": null
     },
@@ -43999,8 +44027,8 @@
       "id": "14-Btg Pactual-125072-501",
       "entidad_api": "Btg Pactual",
       "administradora": "Btg Pactual",
-      "admin_id": "t2-14_btg_pactual",
-      "tanda": 2,
+      "admin_id": null,
+      "tanda": null,
       "codigo_entidad": "14",
       "codigo_negocio": "125072",
       "nombre": "FONDO DE CAPITAL PRIVADO BPAC COMPARTIMENTO BPAC S-I",
@@ -44051,16 +44079,16 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": "t2-14_btg_pactual",
+      "_admin_id": null,
       "ficha_url": null,
       "ficha_fecha": null
     },
     {
       "id": "26-Corredores Davivienda S.A.Comisionista De Bolsa-125427-501",
       "entidad_api": "Corredores Davivienda S.A.Comisionista De Bolsa",
-      "administradora": "Corredores Davivienda S.A.",
-      "admin_id": "t2-26_corredores_davivienda",
-      "tanda": 2,
+      "administradora": "Corredores Davivienda S.A.Comisionista De Bolsa",
+      "admin_id": null,
+      "tanda": null,
       "codigo_entidad": "26",
       "codigo_negocio": "125427",
       "nombre": "FONDO DE INVERSIÓN COLECTIVA CERRADO CAPITAL PRIVADO INTERNACIONAL",
@@ -44111,16 +44139,16 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": "t2-26_corredores_davivienda",
+      "_admin_id": null,
       "ficha_url": null,
       "ficha_fecha": null
     },
     {
       "id": "26-Corredores Davivienda S.A.Comisionista De Bolsa-125427-502",
       "entidad_api": "Corredores Davivienda S.A.Comisionista De Bolsa",
-      "administradora": "Corredores Davivienda S.A.",
-      "admin_id": "t2-26_corredores_davivienda",
-      "tanda": 2,
+      "administradora": "Corredores Davivienda S.A.Comisionista De Bolsa",
+      "admin_id": null,
+      "tanda": null,
       "codigo_entidad": "26",
       "codigo_negocio": "125427",
       "nombre": "FONDO DE INVERSIÓN COLECTIVA CERRADO CAPITAL PRIVADO INTERNACIONAL",
@@ -44171,16 +44199,16 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": "t2-26_corredores_davivienda",
+      "_admin_id": null,
       "ficha_url": null,
       "ficha_fecha": null
     },
     {
       "id": "38-Fiduciaria Central S.A. Sigla Fiducentral S.A.-125474-557",
       "entidad_api": "Fiduciaria Central S.A. Sigla Fiducentral S.A.",
-      "administradora": "Fiduciaria Central S.A. Sigla Fiducentral S.A.",
-      "admin_id": null,
-      "tanda": null,
+      "administradora": "Fiduciaria Central S.A.",
+      "admin_id": "t3-38_fiduciaria_central",
+      "tanda": 3,
       "codigo_entidad": "38",
       "codigo_negocio": "125474",
       "nombre": "FONDO AXIOS",
@@ -44231,16 +44259,16 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": null,
+      "_admin_id": "t3-38_fiduciaria_central",
       "ficha_url": null,
       "ficha_fecha": null
     },
     {
       "id": "38-Fiduciaria Central S.A. Sigla Fiducentral S.A.-125474-558",
       "entidad_api": "Fiduciaria Central S.A. Sigla Fiducentral S.A.",
-      "administradora": "Fiduciaria Central S.A. Sigla Fiducentral S.A.",
-      "admin_id": null,
-      "tanda": null,
+      "administradora": "Fiduciaria Central S.A.",
+      "admin_id": "t3-38_fiduciaria_central",
+      "tanda": 3,
       "codigo_entidad": "38",
       "codigo_negocio": "125474",
       "nombre": "FONDO AXIOS",
@@ -44291,16 +44319,16 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": null,
+      "_admin_id": "t3-38_fiduciaria_central",
       "ficha_url": null,
       "ficha_fecha": null
     },
     {
       "id": "38-Fiduciaria Central S.A. Sigla Fiducentral S.A.-125474-559",
       "entidad_api": "Fiduciaria Central S.A. Sigla Fiducentral S.A.",
-      "administradora": "Fiduciaria Central S.A. Sigla Fiducentral S.A.",
-      "admin_id": null,
-      "tanda": null,
+      "administradora": "Fiduciaria Central S.A.",
+      "admin_id": "t3-38_fiduciaria_central",
+      "tanda": 3,
       "codigo_entidad": "38",
       "codigo_negocio": "125474",
       "nombre": "FONDO AXIOS",
@@ -44351,16 +44379,16 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": null,
+      "_admin_id": "t3-38_fiduciaria_central",
       "ficha_url": null,
       "ficha_fecha": null
     },
     {
       "id": "38-Fiduciaria Central S.A. Sigla Fiducentral S.A.-125474-562",
       "entidad_api": "Fiduciaria Central S.A. Sigla Fiducentral S.A.",
-      "administradora": "Fiduciaria Central S.A. Sigla Fiducentral S.A.",
-      "admin_id": null,
-      "tanda": null,
+      "administradora": "Fiduciaria Central S.A.",
+      "admin_id": "t3-38_fiduciaria_central",
+      "tanda": 3,
       "codigo_entidad": "38",
       "codigo_negocio": "125474",
       "nombre": "FONDO AXIOS",
@@ -44411,7 +44439,7 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": null,
+      "_admin_id": "t3-38_fiduciaria_central",
       "ficha_url": null,
       "ficha_fecha": null
     },
@@ -44539,8 +44567,8 @@
       "id": "28-Credicorp Capital-126291-501",
       "entidad_api": "Credicorp Capital",
       "administradora": "Credicorp Capital",
-      "admin_id": "t2-28_credicorp_capital",
-      "tanda": 2,
+      "admin_id": null,
+      "tanda": null,
       "codigo_entidad": "28",
       "codigo_negocio": "126291",
       "nombre": "CREDICORP CAPITAL ESTRUCTURADO XI",
@@ -44591,7 +44619,7 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": "t2-28_credicorp_capital",
+      "_admin_id": null,
       "ficha_url": null,
       "ficha_fecha": null
     },
@@ -44778,9 +44806,9 @@
     {
       "id": "26-Corredores Davivienda S.A.Comisionista De Bolsa-126370-501",
       "entidad_api": "Corredores Davivienda S.A.Comisionista De Bolsa",
-      "administradora": "Corredores Davivienda S.A.",
-      "admin_id": "t2-26_corredores_davivienda",
-      "tanda": 2,
+      "administradora": "Corredores Davivienda S.A.Comisionista De Bolsa",
+      "admin_id": null,
+      "tanda": null,
       "codigo_entidad": "26",
       "codigo_negocio": "126370",
       "nombre": "FONDO DE INVERSION COLECTIVA CERRADO EVOLUCION NOTA EUROPA 2027",
@@ -44831,16 +44859,16 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": "t2-26_corredores_davivienda",
+      "_admin_id": null,
       "ficha_url": null,
       "ficha_fecha": null
     },
     {
       "id": "26-Corredores Davivienda S.A.Comisionista De Bolsa-126370-502",
       "entidad_api": "Corredores Davivienda S.A.Comisionista De Bolsa",
-      "administradora": "Corredores Davivienda S.A.",
-      "admin_id": "t2-26_corredores_davivienda",
-      "tanda": 2,
+      "administradora": "Corredores Davivienda S.A.Comisionista De Bolsa",
+      "admin_id": null,
+      "tanda": null,
       "codigo_entidad": "26",
       "codigo_negocio": "126370",
       "nombre": "FONDO DE INVERSION COLECTIVA CERRADO EVOLUCION NOTA EUROPA 2027",
@@ -44891,7 +44919,7 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": "t2-26_corredores_davivienda",
+      "_admin_id": null,
       "ficha_url": null,
       "ficha_fecha": null
     },
@@ -45259,8 +45287,8 @@
       "id": "14-Btg Pactual-126766-502",
       "entidad_api": "Btg Pactual",
       "administradora": "Btg Pactual",
-      "admin_id": "t2-14_btg_pactual",
-      "tanda": 2,
+      "admin_id": null,
+      "tanda": null,
       "codigo_entidad": "14",
       "codigo_negocio": "126766",
       "nombre": "FONDO DE CAPITAL PRIVADO BPAC COMPARTIMENTO BPAC AEC",
@@ -45311,7 +45339,7 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": "t2-14_btg_pactual",
+      "_admin_id": null,
       "ficha_url": null,
       "ficha_fecha": null
     },
@@ -45319,8 +45347,8 @@
       "id": "14-Btg Pactual-126932-401",
       "entidad_api": "Btg Pactual",
       "administradora": "Btg Pactual",
-      "admin_id": "t2-14_btg_pactual",
-      "tanda": 2,
+      "admin_id": null,
+      "tanda": null,
       "codigo_entidad": "14",
       "codigo_negocio": "126932",
       "nombre": "FONDO DE INVERSIÓN COLECTIVA ABIERTO BTG PACTUAL SOLIDEZ",
@@ -45371,7 +45399,7 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": "t2-14_btg_pactual",
+      "_admin_id": null,
       "ficha_url": null,
       "ficha_fecha": null
     },
@@ -45379,8 +45407,8 @@
       "id": "14-Btg Pactual-126932-402",
       "entidad_api": "Btg Pactual",
       "administradora": "Btg Pactual",
-      "admin_id": "t2-14_btg_pactual",
-      "tanda": 2,
+      "admin_id": null,
+      "tanda": null,
       "codigo_entidad": "14",
       "codigo_negocio": "126932",
       "nombre": "FONDO DE INVERSIÓN COLECTIVA ABIERTO BTG PACTUAL SOLIDEZ",
@@ -45431,7 +45459,7 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": "t2-14_btg_pactual",
+      "_admin_id": null,
       "ficha_url": null,
       "ficha_fecha": null
     },
@@ -45439,8 +45467,8 @@
       "id": "14-Btg Pactual-126932-501",
       "entidad_api": "Btg Pactual",
       "administradora": "Btg Pactual",
-      "admin_id": "t2-14_btg_pactual",
-      "tanda": 2,
+      "admin_id": null,
+      "tanda": null,
       "codigo_entidad": "14",
       "codigo_negocio": "126932",
       "nombre": "FONDO DE INVERSIÓN COLECTIVA ABIERTO BTG PACTUAL SOLIDEZ",
@@ -45491,7 +45519,7 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": "t2-14_btg_pactual",
+      "_admin_id": null,
       "ficha_url": null,
       "ficha_fecha": null
     },
@@ -45499,8 +45527,8 @@
       "id": "14-Btg Pactual-126932-502",
       "entidad_api": "Btg Pactual",
       "administradora": "Btg Pactual",
-      "admin_id": "t2-14_btg_pactual",
-      "tanda": 2,
+      "admin_id": null,
+      "tanda": null,
       "codigo_entidad": "14",
       "codigo_negocio": "126932",
       "nombre": "FONDO DE INVERSIÓN COLECTIVA ABIERTO BTG PACTUAL SOLIDEZ",
@@ -45551,7 +45579,7 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": "t2-14_btg_pactual",
+      "_admin_id": null,
       "ficha_url": null,
       "ficha_fecha": null
     },
@@ -46158,9 +46186,9 @@
     {
       "id": "26-Corredores Davivienda S.A.Comisionista De Bolsa-127889-501",
       "entidad_api": "Corredores Davivienda S.A.Comisionista De Bolsa",
-      "administradora": "Corredores Davivienda S.A.",
-      "admin_id": "t2-26_corredores_davivienda",
-      "tanda": 2,
+      "administradora": "Corredores Davivienda S.A.Comisionista De Bolsa",
+      "admin_id": null,
+      "tanda": null,
       "codigo_entidad": "26",
       "codigo_negocio": "127889",
       "nombre": "FONDO DE INVERSIÓN COLECTIVA CERRADO IMPULSO IA CAPITAL PROTEGIDO",
@@ -46211,16 +46239,16 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": "t2-26_corredores_davivienda",
+      "_admin_id": null,
       "ficha_url": null,
       "ficha_fecha": null
     },
     {
       "id": "26-Corredores Davivienda S.A.Comisionista De Bolsa-127889-502",
       "entidad_api": "Corredores Davivienda S.A.Comisionista De Bolsa",
-      "administradora": "Corredores Davivienda S.A.",
-      "admin_id": "t2-26_corredores_davivienda",
-      "tanda": 2,
+      "administradora": "Corredores Davivienda S.A.Comisionista De Bolsa",
+      "admin_id": null,
+      "tanda": null,
       "codigo_entidad": "26",
       "codigo_negocio": "127889",
       "nombre": "FONDO DE INVERSIÓN COLECTIVA CERRADO IMPULSO IA CAPITAL PROTEGIDO",
@@ -46271,7 +46299,7 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": "t2-26_corredores_davivienda",
+      "_admin_id": null,
       "ficha_url": null,
       "ficha_fecha": null
     },
@@ -46398,9 +46426,9 @@
     {
       "id": "26-Corredores Davivienda S.A.Comisionista De Bolsa-128072-501",
       "entidad_api": "Corredores Davivienda S.A.Comisionista De Bolsa",
-      "administradora": "Corredores Davivienda S.A.",
-      "admin_id": "t2-26_corredores_davivienda",
-      "tanda": 2,
+      "administradora": "Corredores Davivienda S.A.Comisionista De Bolsa",
+      "admin_id": null,
+      "tanda": null,
       "codigo_entidad": "26",
       "codigo_negocio": "128072",
       "nombre": "FONDO DE CAPITAL PRIVADO GRUPO PEGASUS COLOMBIA FONDO II -COMPARTIMENTO DESARROLLO URBANO PEGASUS",
@@ -46451,16 +46479,16 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": "t2-26_corredores_davivienda",
+      "_admin_id": null,
       "ficha_url": null,
       "ficha_fecha": null
     },
     {
       "id": "26-Corredores Davivienda S.A.Comisionista De Bolsa-128072-502",
       "entidad_api": "Corredores Davivienda S.A.Comisionista De Bolsa",
-      "administradora": "Corredores Davivienda S.A.",
-      "admin_id": "t2-26_corredores_davivienda",
-      "tanda": 2,
+      "administradora": "Corredores Davivienda S.A.Comisionista De Bolsa",
+      "admin_id": null,
+      "tanda": null,
       "codigo_entidad": "26",
       "codigo_negocio": "128072",
       "nombre": "FONDO DE CAPITAL PRIVADO GRUPO PEGASUS COLOMBIA FONDO II -COMPARTIMENTO DESARROLLO URBANO PEGASUS",
@@ -46511,7 +46539,7 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": "t2-26_corredores_davivienda",
+      "_admin_id": null,
       "ficha_url": null,
       "ficha_fecha": null
     },
@@ -46819,8 +46847,8 @@
       "id": "39-Fiduagraria S.A.-128628-781",
       "entidad_api": "Fiduagraria S.A.",
       "administradora": "Fiduagraria S.A.",
-      "admin_id": null,
-      "tanda": null,
+      "admin_id": "t3-39_fiduagraria",
+      "tanda": 3,
       "codigo_entidad": "39",
       "codigo_negocio": "128628",
       "nombre": "FONDO DE INVERSIÓN COLECTIVA SINERGIA",
@@ -46871,7 +46899,7 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": null,
+      "_admin_id": "t3-39_fiduagraria",
       "ficha_url": null,
       "ficha_fecha": null
     },
@@ -46879,8 +46907,8 @@
       "id": "39-Fiduagraria S.A.-128628-782",
       "entidad_api": "Fiduagraria S.A.",
       "administradora": "Fiduagraria S.A.",
-      "admin_id": null,
-      "tanda": null,
+      "admin_id": "t3-39_fiduagraria",
+      "tanda": 3,
       "codigo_entidad": "39",
       "codigo_negocio": "128628",
       "nombre": "FONDO DE INVERSIÓN COLECTIVA SINERGIA",
@@ -46931,7 +46959,7 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": null,
+      "_admin_id": "t3-39_fiduagraria",
       "ficha_url": null,
       "ficha_fecha": null
     },
@@ -46939,8 +46967,8 @@
       "id": "39-Fiduagraria S.A.-128628-783",
       "entidad_api": "Fiduagraria S.A.",
       "administradora": "Fiduagraria S.A.",
-      "admin_id": null,
-      "tanda": null,
+      "admin_id": "t3-39_fiduagraria",
+      "tanda": 3,
       "codigo_entidad": "39",
       "codigo_negocio": "128628",
       "nombre": "FONDO DE INVERSIÓN COLECTIVA SINERGIA",
@@ -46991,7 +47019,7 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": null,
+      "_admin_id": "t3-39_fiduagraria",
       "ficha_url": null,
       "ficha_fecha": null
     },
@@ -47119,8 +47147,8 @@
       "id": "14-Btg Pactual-133954-401",
       "entidad_api": "Btg Pactual",
       "administradora": "Btg Pactual",
-      "admin_id": "t2-14_btg_pactual",
-      "tanda": 2,
+      "admin_id": null,
+      "tanda": null,
       "codigo_entidad": "14",
       "codigo_negocio": "133954",
       "nombre": "FONDO DE INVERSIÓN COLECTIVA ABIERTO CON PACTO DE PERMANENCIA BTG PACTUAL ORO",
@@ -47171,7 +47199,7 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": "t2-14_btg_pactual",
+      "_admin_id": null,
       "ficha_url": null,
       "ficha_fecha": null
     },
@@ -47179,8 +47207,8 @@
       "id": "14-Btg Pactual-133954-402",
       "entidad_api": "Btg Pactual",
       "administradora": "Btg Pactual",
-      "admin_id": "t2-14_btg_pactual",
-      "tanda": 2,
+      "admin_id": null,
+      "tanda": null,
       "codigo_entidad": "14",
       "codigo_negocio": "133954",
       "nombre": "FONDO DE INVERSIÓN COLECTIVA ABIERTO CON PACTO DE PERMANENCIA BTG PACTUAL ORO",
@@ -47231,7 +47259,7 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": "t2-14_btg_pactual",
+      "_admin_id": null,
       "ficha_url": null,
       "ficha_fecha": null
     },
@@ -47239,8 +47267,8 @@
       "id": "14-Btg Pactual-133954-501",
       "entidad_api": "Btg Pactual",
       "administradora": "Btg Pactual",
-      "admin_id": "t2-14_btg_pactual",
-      "tanda": 2,
+      "admin_id": null,
+      "tanda": null,
       "codigo_entidad": "14",
       "codigo_negocio": "133954",
       "nombre": "FONDO DE INVERSIÓN COLECTIVA ABIERTO CON PACTO DE PERMANENCIA BTG PACTUAL ORO",
@@ -47291,7 +47319,7 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": "t2-14_btg_pactual",
+      "_admin_id": null,
       "ficha_url": null,
       "ficha_fecha": null
     },
@@ -47299,8 +47327,8 @@
       "id": "28-Credicorp Capital-134023-501",
       "entidad_api": "Credicorp Capital",
       "administradora": "Credicorp Capital",
-      "admin_id": "t2-28_credicorp_capital",
-      "tanda": 2,
+      "admin_id": null,
+      "tanda": null,
       "codigo_entidad": "28",
       "codigo_negocio": "134023",
       "nombre": "CREDICORP CAPITAL ESTRUCTURADO XII",
@@ -47351,7 +47379,7 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": "t2-28_credicorp_capital",
+      "_admin_id": null,
       "ficha_url": null,
       "ficha_fecha": null
     },
@@ -48799,8 +48827,8 @@
       "id": "28-Credicorp Capital-136442-501",
       "entidad_api": "Credicorp Capital",
       "administradora": "Credicorp Capital",
-      "admin_id": "t2-28_credicorp_capital",
-      "tanda": 2,
+      "admin_id": null,
+      "tanda": null,
       "codigo_entidad": "28",
       "codigo_negocio": "136442",
       "nombre": "CREDICORP CAPITAL ESTRUCTURADO XIII",
@@ -48851,7 +48879,7 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": "t2-28_credicorp_capital",
+      "_admin_id": null,
       "ficha_url": null,
       "ficha_fecha": null
     },
@@ -49219,8 +49247,8 @@
       "id": "14-Btg Pactual-137094-501",
       "entidad_api": "Btg Pactual",
       "administradora": "Btg Pactual",
-      "admin_id": "t2-14_btg_pactual",
-      "tanda": 2,
+      "admin_id": null,
+      "tanda": null,
       "codigo_entidad": "14",
       "codigo_negocio": "137094",
       "nombre": "FONDO BURSÁTIL BTG PACTUAL TEVA EQUITY COLOMBIA",
@@ -49271,7 +49299,7 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": "t2-14_btg_pactual",
+      "_admin_id": null,
       "ficha_url": null,
       "ficha_fecha": null
     },
@@ -49279,8 +49307,8 @@
       "id": "14-Btg Pactual-137281-401",
       "entidad_api": "Btg Pactual",
       "administradora": "Btg Pactual",
-      "admin_id": "t2-14_btg_pactual",
-      "tanda": 2,
+      "admin_id": null,
+      "tanda": null,
       "codigo_entidad": "14",
       "codigo_negocio": "137281",
       "nombre": "FONDO DE INVERSION ABIERTO CON PACTO DE PERMANENCIA BTG PACTUAL ACCIONES BRASIL",
@@ -49331,7 +49359,7 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": "t2-14_btg_pactual",
+      "_admin_id": null,
       "ficha_url": null,
       "ficha_fecha": null
     },
@@ -49339,8 +49367,8 @@
       "id": "14-Btg Pactual-137281-402",
       "entidad_api": "Btg Pactual",
       "administradora": "Btg Pactual",
-      "admin_id": "t2-14_btg_pactual",
-      "tanda": 2,
+      "admin_id": null,
+      "tanda": null,
       "codigo_entidad": "14",
       "codigo_negocio": "137281",
       "nombre": "FONDO DE INVERSION ABIERTO CON PACTO DE PERMANENCIA BTG PACTUAL ACCIONES BRASIL",
@@ -49391,7 +49419,7 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": "t2-14_btg_pactual",
+      "_admin_id": null,
       "ficha_url": null,
       "ficha_fecha": null
     },
@@ -49399,8 +49427,8 @@
       "id": "14-Btg Pactual-137281-403",
       "entidad_api": "Btg Pactual",
       "administradora": "Btg Pactual",
-      "admin_id": "t2-14_btg_pactual",
-      "tanda": 2,
+      "admin_id": null,
+      "tanda": null,
       "codigo_entidad": "14",
       "codigo_negocio": "137281",
       "nombre": "FONDO DE INVERSION ABIERTO CON PACTO DE PERMANENCIA BTG PACTUAL ACCIONES BRASIL",
@@ -49451,7 +49479,7 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": "t2-14_btg_pactual",
+      "_admin_id": null,
       "ficha_url": null,
       "ficha_fecha": null
     },
@@ -49459,8 +49487,8 @@
       "id": "14-Btg Pactual-137281-501",
       "entidad_api": "Btg Pactual",
       "administradora": "Btg Pactual",
-      "admin_id": "t2-14_btg_pactual",
-      "tanda": 2,
+      "admin_id": null,
+      "tanda": null,
       "codigo_entidad": "14",
       "codigo_negocio": "137281",
       "nombre": "FONDO DE INVERSION ABIERTO CON PACTO DE PERMANENCIA BTG PACTUAL ACCIONES BRASIL",
@@ -49511,7 +49539,7 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": "t2-14_btg_pactual",
+      "_admin_id": null,
       "ficha_url": null,
       "ficha_fecha": null
     },
@@ -50299,8 +50327,8 @@
       "id": "14-Btg Pactual-138222-401",
       "entidad_api": "Btg Pactual",
       "administradora": "Btg Pactual",
-      "admin_id": "t2-14_btg_pactual",
-      "tanda": 2,
+      "admin_id": null,
+      "tanda": null,
       "codigo_entidad": "14",
       "codigo_negocio": "138222",
       "nombre": "FONDO DE INVERSION ABIERTO CON PACTO DE PERMANENCIA BTG PACTUAL BRASIL SOBERANO",
@@ -50351,7 +50379,7 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": "t2-14_btg_pactual",
+      "_admin_id": null,
       "ficha_url": null,
       "ficha_fecha": null
     },
@@ -50359,8 +50387,8 @@
       "id": "14-Btg Pactual-138222-402",
       "entidad_api": "Btg Pactual",
       "administradora": "Btg Pactual",
-      "admin_id": "t2-14_btg_pactual",
-      "tanda": 2,
+      "admin_id": null,
+      "tanda": null,
       "codigo_entidad": "14",
       "codigo_negocio": "138222",
       "nombre": "FONDO DE INVERSION ABIERTO CON PACTO DE PERMANENCIA BTG PACTUAL BRASIL SOBERANO",
@@ -50411,7 +50439,7 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": "t2-14_btg_pactual",
+      "_admin_id": null,
       "ficha_url": null,
       "ficha_fecha": null
     },
@@ -50419,8 +50447,8 @@
       "id": "14-Btg Pactual-138222-501",
       "entidad_api": "Btg Pactual",
       "administradora": "Btg Pactual",
-      "admin_id": "t2-14_btg_pactual",
-      "tanda": 2,
+      "admin_id": null,
+      "tanda": null,
       "codigo_entidad": "14",
       "codigo_negocio": "138222",
       "nombre": "FONDO DE INVERSION ABIERTO CON PACTO DE PERMANENCIA BTG PACTUAL BRASIL SOBERANO",
@@ -50471,7 +50499,7 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": "t2-14_btg_pactual",
+      "_admin_id": null,
       "ficha_url": null,
       "ficha_fecha": null
     },
@@ -50659,8 +50687,8 @@
       "id": "28-Credicorp Capital-138717-501",
       "entidad_api": "Credicorp Capital",
       "administradora": "Credicorp Capital",
-      "admin_id": "t2-28_credicorp_capital",
-      "tanda": 2,
+      "admin_id": null,
+      "tanda": null,
       "codigo_entidad": "28",
       "codigo_negocio": "138717",
       "nombre": "CREDICORP CAPITAL ESTRUCTURADO XIV",
@@ -50711,7 +50739,7 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": "t2-28_credicorp_capital",
+      "_admin_id": null,
       "ficha_url": null,
       "ficha_fecha": null
     },
@@ -50719,8 +50747,8 @@
       "id": "28-Credicorp Capital-138717-502",
       "entidad_api": "Credicorp Capital",
       "administradora": "Credicorp Capital",
-      "admin_id": "t2-28_credicorp_capital",
-      "tanda": 2,
+      "admin_id": null,
+      "tanda": null,
       "codigo_entidad": "28",
       "codigo_negocio": "138717",
       "nombre": "CREDICORP CAPITAL ESTRUCTURADO XIV",
@@ -50771,7 +50799,7 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": "t2-28_credicorp_capital",
+      "_admin_id": null,
       "ficha_url": null,
       "ficha_fecha": null
     },
@@ -51019,8 +51047,8 @@
       "id": "39-Fiduagraria S.A.-139054-793",
       "entidad_api": "Fiduagraria S.A.",
       "administradora": "Fiduagraria S.A.",
-      "admin_id": null,
-      "tanda": null,
+      "admin_id": "t3-39_fiduagraria",
+      "tanda": 3,
       "codigo_entidad": "39",
       "codigo_negocio": "139054",
       "nombre": "FONDO DE INVERSIÓN COLECTIVA HORIZONTE",
@@ -51071,7 +51099,7 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": null,
+      "_admin_id": "t3-39_fiduagraria",
       "ficha_url": null,
       "ficha_fecha": null
     },
@@ -51079,8 +51107,8 @@
       "id": "14-Btg Pactual-139111-407",
       "entidad_api": "Btg Pactual",
       "administradora": "Btg Pactual",
-      "admin_id": "t2-14_btg_pactual",
-      "tanda": 2,
+      "admin_id": null,
+      "tanda": null,
       "codigo_entidad": "14",
       "codigo_negocio": "139111",
       "nombre": "FONDO DE CAPITAL PRIVADO BTG PACTUAL ACTIVOS ALTERNATIVOS COMPARTIMENTO SPI",
@@ -51131,7 +51159,7 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": "t2-14_btg_pactual",
+      "_admin_id": null,
       "ficha_url": null,
       "ficha_fecha": null
     },
@@ -51139,8 +51167,8 @@
       "id": "14-Btg Pactual-139783-401",
       "entidad_api": "Btg Pactual",
       "administradora": "Btg Pactual",
-      "admin_id": "t2-14_btg_pactual",
-      "tanda": 2,
+      "admin_id": null,
+      "tanda": null,
       "codigo_entidad": "14",
       "codigo_negocio": "139783",
       "nombre": "FONDO DE CAPITAL PRIVADO ENERGIA COMPARTIMENTO ENERGIA I",
@@ -51191,7 +51219,7 @@
           "estado": "sin dato"
         }
       },
-      "_admin_id": "t2-14_btg_pactual",
+      "_admin_id": null,
       "ficha_url": null,
       "ficha_fecha": null
     }
@@ -51647,12 +51675,10 @@
       "hasta": "2026-12-30",
       "fondos_ultima_fecha": 2,
       "fondos_12m": 1,
-      "en_config": true,
-      "tanda": 2,
-      "sitio_oficial": "https://www.bbva.com.co",
-      "paginas_fichas": [
-        "https://www.bbva.com.co/content/dam/public-web/colombia/documents/home/prefooter/valores/market-money/fichas-tecnicas/"
-      ],
+      "en_config": false,
+      "tanda": null,
+      "sitio_oficial": null,
+      "paginas_fichas": [],
       "notas": "",
       "estado_fichas": "sin_configurar",
       "fichas_leidas": 0,
@@ -51712,12 +51738,10 @@
       "hasta": "2026-12-29",
       "fondos_ultima_fecha": 71,
       "fondos_12m": 25,
-      "en_config": true,
-      "tanda": 2,
-      "sitio_oficial": "https://www.btgpactual.com",
-      "paginas_fichas": [
-        "https://www.btgpactual.com/portal/page/biblioteca"
-      ],
+      "en_config": false,
+      "tanda": null,
+      "sitio_oficial": null,
+      "paginas_fichas": [],
       "notas": "",
       "estado_fichas": "sin_configurar",
       "fichas_leidas": 0,
@@ -51777,12 +51801,10 @@
       "hasta": "2026-12-30",
       "fondos_ultima_fecha": 1,
       "fondos_12m": 1,
-      "en_config": true,
-      "tanda": 2,
-      "sitio_oficial": "https://www.citivalores.com",
-      "paginas_fichas": [
-        "https://www.citivalores.com/fichas-tecnicas/"
-      ],
+      "en_config": false,
+      "tanda": null,
+      "sitio_oficial": null,
+      "paginas_fichas": [],
       "notas": "",
       "estado_fichas": "sin_configurar",
       "fichas_leidas": 0,
@@ -51835,19 +51857,17 @@
     },
     {
       "nombre": "Corredores Davivienda S.A.Comisionista De Bolsa",
-      "nombre_corto": "Corredores Davivienda S.A.",
+      "nombre_corto": "Corredores Davivienda S.A.Comisionista De Bolsa",
       "clave": "corredores davivienda s a comisionista de bolsa",
       "activa": true,
       "desde": "2016-01-01",
       "hasta": "2026-12-30",
       "fondos_ultima_fecha": 61,
       "fondos_12m": 42,
-      "en_config": true,
-      "tanda": 2,
-      "sitio_oficial": "https://www.davivienda.com",
-      "paginas_fichas": [
-        "https://www.davivienda.com/fichas-tecnicas/"
-      ],
+      "en_config": false,
+      "tanda": null,
+      "sitio_oficial": null,
+      "paginas_fichas": [],
       "notas": "",
       "estado_fichas": "sin_configurar",
       "fichas_leidas": 0,
@@ -51907,12 +51927,10 @@
       "hasta": "2026-12-30",
       "fondos_ultima_fecha": 65,
       "fondos_12m": 29,
-      "en_config": true,
-      "tanda": 2,
-      "sitio_oficial": "https://www.credicorpcapital.com",
-      "paginas_fichas": [
-        "https://www.credicorpcapital.com/fichas/"
-      ],
+      "en_config": false,
+      "tanda": null,
+      "sitio_oficial": null,
+      "paginas_fichas": [],
       "notas": "",
       "estado_fichas": "sin_configurar",
       "fichas_leidas": 0,
@@ -51972,10 +51990,12 @@
       "hasta": "2026-12-30",
       "fondos_ultima_fecha": 13,
       "fondos_12m": 2,
-      "en_config": false,
-      "tanda": null,
-      "sitio_oficial": null,
-      "paginas_fichas": [],
+      "en_config": true,
+      "tanda": 3,
+      "sitio_oficial": "https://www.credicorpcapital.com.co",
+      "paginas_fichas": [
+        "https://www.credicorpcapital.com.co/fichas-tecnicas/"
+      ],
       "notas": "",
       "estado_fichas": "sin_configurar",
       "fichas_leidas": 0,
@@ -52035,10 +52055,12 @@
       "hasta": "2026-12-30",
       "fondos_ultima_fecha": 23,
       "fondos_12m": 6,
-      "en_config": false,
-      "tanda": null,
-      "sitio_oficial": null,
-      "paginas_fichas": [],
+      "en_config": true,
+      "tanda": 3,
+      "sitio_oficial": "https://www.fiduagraria.com",
+      "paginas_fichas": [
+        "https://www.fiduagraria.com/fichas-tecnicas/"
+      ],
       "notas": "",
       "estado_fichas": "sin_configurar",
       "fichas_leidas": 0,
@@ -52098,10 +52120,12 @@
       "hasta": "2026-12-21",
       "fondos_ultima_fecha": 0,
       "fondos_12m": 85,
-      "en_config": false,
-      "tanda": null,
-      "sitio_oficial": null,
-      "paginas_fichas": [],
+      "en_config": true,
+      "tanda": 3,
+      "sitio_oficial": "https://www.fiduaval.com",
+      "paginas_fichas": [
+        "https://www.fiduaval.com/fichas/"
+      ],
       "notas": "",
       "estado_fichas": "sin_configurar",
       "fichas_leidas": 0,
@@ -52154,22 +52178,24 @@
     },
     {
       "nombre": "Fiduciaria Bancolombia S.A. Sociedad Fiduciaria",
-      "nombre_corto": "Fiduciaria Bancolombia S.A. Sociedad Fiduciaria",
+      "nombre_corto": "Fiduciaria Bancolombia S.A. Soc",
       "clave": "fiduciaria bancolombia s a sociedad fiduciaria",
       "activa": true,
       "desde": "2016-01-01",
       "hasta": "2026-12-21",
       "fondos_ultima_fecha": 0,
       "fondos_12m": 33,
-      "en_config": false,
-      "tanda": null,
-      "sitio_oficial": null,
-      "paginas_fichas": [],
+      "en_config": true,
+      "tanda": 3,
+      "sitio_oficial": "https://www.bancolombia.com",
+      "paginas_fichas": [
+        "https://www.bancolombia.com/fichas-tecnicas/"
+      ],
       "notas": "",
-      "estado_fichas": "sin_configurar",
-      "fichas_leidas": 0,
+      "estado_fichas": "ok",
+      "fichas_leidas": 1,
       "fallos": 0,
-      "actualizado_fichas": null,
+      "actualizado_fichas": "2027-01-01T23:33:51Z",
       "resumen": {
         "comision": {
           "valor": null,
@@ -52280,17 +52306,19 @@
     },
     {
       "nombre": "Fiduciaria Central S.A. Sigla Fiducentral S.A.",
-      "nombre_corto": "Fiduciaria Central S.A. Sigla Fiducentral S.A.",
+      "nombre_corto": "Fiduciaria Central S.A.",
       "clave": "fiduciaria central s a sigla fiducentral s a",
       "activa": true,
       "desde": "2016-01-01",
       "hasta": "2026-12-30",
       "fondos_ultima_fecha": 33,
       "fondos_12m": 16,
-      "en_config": false,
-      "tanda": null,
-      "sitio_oficial": null,
-      "paginas_fichas": [],
+      "en_config": true,
+      "tanda": 3,
+      "sitio_oficial": "https://www.fiduciariacentral.com",
+      "paginas_fichas": [
+        "https://www.fiduciariacentral.com/fichas/"
+      ],
       "notas": "",
       "estado_fichas": "sin_configurar",
       "fichas_leidas": 0,

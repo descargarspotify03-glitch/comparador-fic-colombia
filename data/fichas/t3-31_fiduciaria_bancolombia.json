@@ -1,0 +1,101 @@
+{
+  "id": "t3-31_fiduciaria_bancolombia",
+  "administradora": "Fiduciaria Bancolombia S.A. Sociedad Fiduciaria",
+  "etiqueta": "Fiduciaria Bancolombia S.A. Soc",
+  "tanda": 3,
+  "sitio_oficial": "https://www.bancolombia.com",
+  "paginas_fichas": [
+    "https://www.bancolombia.com/fichas-tecnicas/"
+  ],
+  "notas": "",
+  "actualizado": "2027-01-01T23:33:51Z",
+  "estado": "ok",
+  "fichas_encontradas": 6,
+  "fichas_leidas": 1,
+  "fallos": 0,
+  "pdfs": [
+    {
+      "url": "https://www.bancolombia.com/wcm/connect/www.bancolombia.com-26918/e514da7e-069c-43b1-baad-98df0e0a4d8b/Compensacion-y-Resarcimiento-Pagina-Web-Bancolombia.pdf?MOD=AJPERES&CVID=pgIvdFX",
+      "contexto": "enlace de ficha",
+      "fecha_descarga": "2027-01-01",
+      "fecha_dato": "2025-01-02",
+      "estado": "ok",
+      "campos": {
+        "comision": {
+          "valor": null,
+          "texto": "sin dato",
+          "evidencia": null,
+          "estado": "sin dato"
+        },
+        "categoria": {
+          "valor": null,
+          "texto": "sin dato",
+          "evidencia": null,
+          "estado": "sin dato"
+        },
+        "riesgo": {
+          "valor": null,
+          "texto": "sin dato",
+          "evidencia": null,
+          "estado": "sin dato"
+        },
+        "plazo": {
+          "valor": null,
+          "texto": "sin dato",
+          "evidencia": null,
+          "estado": "sin dato"
+        },
+        "inversion_minima": {
+          "valor": null,
+          "texto": "sin dato",
+          "evidencia": null,
+          "estado": "sin dato"
+        },
+        "_url": "https://www.bancolombia.com/wcm/connect/www.bancolombia.com-26918/e514da7e-069c-43b1-baad-98df0e0a4d8b/Compensacion-y-Resarcimiento-Pagina-Web-Bancolombia.pdf?MOD=AJPERES&CVID=pgIvdFX",
+        "_fecha_dato": "2025-01-02"
+      }
+    }
+  ],
+  "resumen": {
+    "comision": {
+      "valor": null,
+      "texto": "sin dato",
+      "evidencia": null,
+      "estado": "sin dato",
+      "url": null,
+      "fecha_dato": null
+    },
+    "categoria": {
+      "valor": null,
+      "texto": "sin dato",
+      "evidencia": null,
+      "estado": "sin dato",
+      "url": null,
+      "fecha_dato": null
+    },
+    "riesgo": {
+      "valor": null,
+      "texto": "sin dato",
+      "evidencia": null,
+      "estado": "sin dato",
+      "url": null,
+      "fecha_dato": null
+    },
+    "plazo": {
+      "valor": null,
+      "texto": "sin dato",
+      "evidencia": null,
+      "estado": "sin dato",
+      "url": null,
+      "fecha_dato": null
+    },
+    "inversion_minima": {
+      "valor": null,
+      "texto": "sin dato",
+      "evidencia": null,
+      "estado": "sin dato",
+      "url": null,
+      "fecha_dato": null
+    }
+  }
+}
