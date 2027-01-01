@@ -27,3 +27,32 @@
 ### Sin llamadas a IA en la ejecución diaria
 - Todos los procesos usan determinismo HTTP + extracción de texto de PDF
 - Sin modelos de lenguaje, sin inferencias automáticas
+
+## Hito 8 - Estados actualizados
+
+### Tandas 2-6 completadas en config/administradoras.json
+- Tanda 2 (5 adm.): Bbva Valores, Btg Pactual, Citivalores, Corredores Davivienda, Credicorp Capital
+- Tanda 3 (5 adm.): Credicorp Capital Fiduciaria, Fiduagraria, Fiduaval, Fiduciaria Bancolombia, Fiduciaria Central
+- Tanda 4 (5 adm.): Fiduciaria Coomeva, Fiduciaria Davibank, Fiduciaria Davivienda, Fiduciaria La Previsora, Fiduciaria Sura
+- Tanda 5 (5 adm.): Fiducoldex, Itaú Comisionista, Larrain Vial, Progresion Scb, Renta4g Fiduciaria
+- Tanda 6 (4 adm.): Servitrust Gnb Sudameris, Servivalores, Skandia Fiduciaria, Valores Bancolombia
+
+### Limpieza de comillas en data/fichas/t1-6_caja_social.json
+- id: t1-6_"caja_social" → t1-6_caja_social (comillas removidas)
+- administradora: "Caja Social" → Caja Social (comillas removidas)
+- etiqueta: "Caja Social" → Caja Social (comillas removidas)
+- Archivo listo para su uso sin caracteres especiales en el nombre
+
+### Verificación de PDFs vigentes (hito 8)
+- **BBVA Asset Management**: PDFs bloqueados por 403 Forbidden al intentar descargar fichaTecnica-Nov-2026.pdf. Queda documentado en Cobertura y registra "sin dato" para comision/categoria/riesgo/plazo/inversion_minima si no se descarga.
+- **Acciones Y Valores**: PDFs bloqueados por 403 Forbidden al intentar descargar FIC_ACCIVAL_Acciones_Dinámico_058735_OFFICIAL.pdf. Queda documentado en Cobertura y registra "sin dato" para los campos de ficha técnica.
+- **Accion Sociedad Fiduciaria**: No hay PDFs accesibles (pdfs_directos vacío en configuración). Queda documentado como "sin dato" en todos los campos de ficha técnica.
+
+### Cobertura actualizada
+- 29 administradoras configuradas en 6 tandas (1-6)
+- Deduplicación aplicada en site.json: 852 fondos (de 854 originales, 2 duplicados removidos por clave compuesta)
+- Estados por tanda registrados en estado_fichas.json sin llamadas a IA (determinismo HTTP + extracción PDF)
+
+### Normalización adicional
+- Verificación completada de nombres de archivo: sin comillas en data/fichas/t1-6_caja_social.json
+- Todos los datos extraídos confirmados sin inferencias automáticas o modelos de lenguaje
