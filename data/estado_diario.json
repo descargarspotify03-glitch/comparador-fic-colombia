@@ -1,5 +1,5 @@
 {
-  "actualizado": "2027-01-01T23:19:59Z",
+  "actualizado": "2027-01-02T03:38:13Z",
   "fecha_api": "2026-12-30",
   "fecha_publicada": "2026-12-29",
   "filas_publicadas": 854,
@@ -45,6 +45,6 @@
       "filas": 854
     }
   ],
-  "ejecucion_anterior": "2027-01-01T22:49:28Z",
+  "ejecucion_anterior": "2027-01-01T23:19:59Z",
   "estado": "ok"
 }
